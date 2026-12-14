@@ -345,9 +345,9 @@ function closeModal(){ $("#pageModal").hidden = true; document.body.style.overfl
 
 document.addEventListener("DOMContentLoaded", function(){
     var deepLink = /[?&]article=(\d+)/.exec(location.search || "");
+  var catLink = /[?&]category=([^&]+)/.exec(location.search || "");
   captureSidebarAdHome();
   renderHome();
-  var catLink = /[?&]category=([^&]+)/.exec(location.search || "");
   if(deepLink && ARTICLES.some(function(x){ return x.id === +deepLink[1]; })){ openArticle(+deepLink[1]); }
   else if(catLink){ try{ openCategory(decodeURIComponent(catLink[1].replace(/\+/g," "))); }catch(e){} }
   document.querySelectorAll("[data-nav='home']").forEach(function(el){
