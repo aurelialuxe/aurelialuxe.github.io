@@ -279,7 +279,7 @@ function openCategory(cat){
   $("#catEyebrow").textContent = cat + " · " + CATEGORIES[cat].banner;
   $("#catTitle").textContent = cat;
   $("#catDesc").textContent = CATEGORIES[cat].desc;
-  renderGrid($("#categoryGridArticles"), ARTICLES.filter(function(a){ return a.category===cat; }));
+  renderGrid($("#categoryGridArticles"), ARTICLES.filter(function(a){ return a.category===cat; }).sort(function(a,b){ return b.id - a.id; }));
   showView("categoryView");
   document.querySelectorAll(".main-nav a").forEach(function(a){ a.classList.toggle("active", a.getAttribute("data-cat")===cat); });
 }
