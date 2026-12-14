@@ -45,10 +45,26 @@ var CATEGORIES = {
 };
 var CAT_ORDER = Object.keys(CATEGORIES);
 
-function imgTag(src, alt, cls){
-  return '<img src="'+src+'" alt="'+(alt||"")+'" loading="lazy"'+(cls?' class="'+cls+'"':"")+' onerror="this.onerror=null;this.src=\''+FALLBACK_IMG+'\'">';
-}
 function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function escAttr(s){ return esc(s).replace(/"/g,"&quot;"); }
+/* Right-size Unsplash images per slot (cards were loading 1200px files),
+   lazy-load below the fold, eager + high priority only for the hero. */
+function imgTag(src, alt, cls, opts){
+  opts = opts || {};
+  if(opts.w && /images\.unsplash\.com/.test(src)) src = src.replace(/([?&])w=\d+/, "$1w=" + opts.w);
+  return '<img src="'+escAttr(src)+'" alt="'+escAttr(alt||"")+'" decoding="async" '
+    + (opts.eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"')
+    + (opts.w ? ' width="'+opts.w+'"' : "") + (opts.h ? ' height="'+opts.h+'"' : "")
+    + (cls?' class="'+cls+'"':"")+' onerror="this.onerror=null;this.src=\''+FALLBACK_IMG+'\'">';
+}
+function catURL(c){ return "/?category=" + encodeURIComponent(c); }
+/* One H1 per view: banner is the H1 on home/category, a plain styled
+   line on article pages where the article title is the H1. */
+function setBannerTag(tag){
+  var el = $("#bannerTitle"); if(!el || el.tagName.toLowerCase() === tag) return;
+  var n = document.createElement(tag); n.id = el.id; n.className = el.className; n.textContent = el.textContent;
+  el.parentNode.replaceChild(n, el);
+}
 
 function applyTheme(cat){
   var t = cat ? CATEGORIES[cat].theme : {accent:"#C5A059",accent2:"#8C6D2F",soft:"#F5EEDD",bg:"#FAF8F5",navy:"#0F172A"};
@@ -65,20 +81,103 @@ function showView(id){
   window.scrollTo({top:0, behavior:"smooth"});
 }
 function cardHTML(a){
-  return '<article class="card" data-article="'+a.id+'" tabindex="0" role="button" aria-label="'+esc(a.title)+'">'
-    + '<div class="card-img-wrap">'+imgTag(a.image, a.title)+'</div>'
+  return '<a class="card" href="/?article='+a.id+'" data-article="'+a.id+'" aria-label="'+escAttr(a.title)+'">'
+    + '<div class="card-img-wrap">'+imgTag(a.image, a.title, null, {w:700,h:438})+'</div>'
     + '<div class="card-body"><span class="pill">'+esc(a.category)+'</span><h3>'+esc(a.title)+'</h3>'
     + '<p>'+esc(a.excerpt)+'</p>'
     + '<div class="card-meta"><span>'+esc(a.date)+' · '+a.sections.length+' sections</span><span class="read-time">'+esc(a.readTime)+'</span></div>'
-    + '<span class="read-more">Read More →</span></div></article>';
+    + '<span class="read-more">Read More →</span></div></a>';
 }
 function bindCards(container){
   container.querySelectorAll("[data-article]").forEach(function(el){
-    el.addEventListener("click", function(){ openArticle(+el.getAttribute("data-article")); });
-    el.addEventListener("keydown", function(e){ if(e.key==="Enter") openArticle(+el.getAttribute("data-article")); });
+    el.addEventListener("click", function(e){
+      if(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return; /* let real link open new tab */
+      e.preventDefault(); openArticle(+el.getAttribute("data-article"));
+    });
   });
 }
 function renderGrid(el, list){ el.innerHTML = list.map(cardHTML).join(""); bindCards(el); }
+
+/* Per-article SEO: every ?article=N gets its own title, description,
+   canonical, Open Graph and Article JSON-LD; other views restore the
+   homepage defaults from index.html. */
+var SITE_URL = "https://aurelialuxe.github.io/";
+var HOME_SEO = null;
+function metaEl(sel, create){
+  var el = document.querySelector(sel);
+  if(!el && create){ el = document.createElement(create.tag); Object.keys(create.attrs).forEach(function(k){ el.setAttribute(k, create.attrs[k]); }); document.head.appendChild(el); }
+  return el;
+}
+function setMeta(sel, create, val){ var el = metaEl(sel, create); if(el) el.setAttribute(create && create.tag==="link" ? "href" : "content", val); }
+function metaDesc(s){ s = String(s||""); if(s.length <= 160) return s; s = s.slice(0,157); return s.slice(0, s.lastIndexOf(" ")) + "…"; }
+function setSEO(a, cat){
+  if(!HOME_SEO){
+    HOME_SEO = { title: document.title,
+      desc: (document.querySelector('meta[name="description"]')||{}).content || "",
+      ogTitle: (document.querySelector('meta[property="og:title"]')||{}).content || document.title,
+      ogDesc: (document.querySelector('meta[property="og:description"]')||{}).content || "",
+      ogImg: (document.querySelector('meta[property="og:image"]')||{}).content || "" };
+  }
+  var old = document.getElementById("article-jsonld"); if(old) old.remove();
+  if(!a && cat && CATEGORIES[cat]){
+    var curl = SITE_URL + "?category=" + encodeURIComponent(cat);
+    var cdesc = metaDesc(cat + " articles on Aurelia Luxe — " + CATEGORIES[cat].desc);
+    document.title = cat + " Articles, Tips & Trends | Aurelia Luxe";
+    setMeta('meta[name="description"]', null, cdesc);
+    setMeta('meta[property="og:type"]', null, "website");
+    setMeta('meta[property="og:title"]', null, document.title);
+    setMeta('meta[property="og:description"]', null, cdesc);
+    setMeta('meta[property="og:image"]', null, CATEGORIES[cat].img);
+    setMeta('meta[property="og:url"]', {tag:"meta",attrs:{property:"og:url"}}, curl);
+    setMeta('meta[name="twitter:title"]', null, document.title);
+    setMeta('meta[name="twitter:description"]', null, cdesc);
+    setMeta('meta[name="twitter:image"]', null, CATEGORIES[cat].img);
+    setMeta('link[rel="canonical"]', {tag:"link",attrs:{rel:"canonical"}}, curl);
+    return;
+  }
+  if(!a){
+    document.title = HOME_SEO.title;
+    setMeta('meta[name="description"]', null, HOME_SEO.desc);
+    setMeta('meta[property="og:type"]', null, "website");
+    setMeta('meta[property="og:title"]', null, HOME_SEO.ogTitle);
+    setMeta('meta[property="og:description"]', null, HOME_SEO.ogDesc);
+    setMeta('meta[property="og:image"]', null, HOME_SEO.ogImg);
+    setMeta('meta[property="og:url"]', {tag:"meta",attrs:{property:"og:url"}}, SITE_URL);
+    setMeta('meta[name="twitter:title"]', null, HOME_SEO.ogTitle);
+    setMeta('meta[name="twitter:description"]', null, HOME_SEO.ogDesc);
+    setMeta('meta[name="twitter:image"]', null, HOME_SEO.ogImg);
+    setMeta('link[rel="canonical"]', {tag:"link",attrs:{rel:"canonical"}}, SITE_URL);
+    return;
+  }
+  var url = SITE_URL + "?article=" + a.id;
+  var img = /^https?:/.test(a.image) ? a.image : SITE_URL + a.image;
+  document.title = a.title + " | Aurelia Luxe";
+  setMeta('meta[name="description"]', null, metaDesc(a.excerpt));
+  setMeta('meta[property="og:type"]', null, "article");
+  setMeta('meta[property="og:title"]', null, a.title);
+  setMeta('meta[property="og:description"]', null, a.excerpt);
+  setMeta('meta[property="og:image"]', null, img);
+  setMeta('meta[property="og:url"]', {tag:"meta",attrs:{property:"og:url"}}, url);
+  setMeta('meta[name="twitter:title"]', null, a.title);
+  setMeta('meta[name="twitter:description"]', null, metaDesc(a.excerpt));
+  setMeta('meta[name="twitter:image"]', null, img);
+  setMeta('link[rel="canonical"]', {tag:"link",attrs:{rel:"canonical"}}, url);
+  var d = new Date(a.date);
+  var ld = document.createElement("script"); ld.type = "application/ld+json"; ld.id = "article-jsonld";
+  ld.textContent = JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"Article",
+    headline:a.title, description:a.excerpt, image:img, url:url, mainEntityOfPage:url,
+    articleSection:a.category, inLanguage:"en-US",
+    datePublished:isNaN(d) ? a.date : d.toISOString().slice(0,10),
+    author:{"@type":"Person",name:"Victoria Sterling"},
+    dateModified:isNaN(d) ? a.date : d.toISOString().slice(0,10),
+    publisher:{"@type":"Organization",name:"Aurelia Luxe",url:SITE_URL}},
+    {"@type":"BreadcrumbList",itemListElement:[
+      {"@type":"ListItem",position:1,name:"Home",item:SITE_URL},
+      {"@type":"ListItem",position:2,name:a.category,item:SITE_URL+"?category="+encodeURIComponent(a.category)},
+      {"@type":"ListItem",position:3,name:a.title,item:url}]}]});
+  document.head.appendChild(ld);
+}
+
 
 /* Shareable per-article URLs: ?article=N opens that article, and opening
    an article updates the URL (replaceState, no reload). Category and home
@@ -88,6 +187,9 @@ function syncArticleURL(id){
     var u = id ? (location.pathname + "?article=" + id) : location.pathname;
     history.replaceState(null, "", u);
   }catch(e){ /* file:// or restricted contexts: URL sync is best-effort */ }
+}
+function syncCategoryURL(cat){
+  try{ history.replaceState(null, "", location.pathname + "?category=" + encodeURIComponent(cat)); }catch(e){}
 }
 function openArticleFromURL(){
   try{
@@ -136,6 +238,8 @@ function moveSidebarAdIntoArticle(){
   }
 }
 function renderHome(){
+  setBannerTag("h1");
+  setSEO(null);
   dockSidebarAd();
   syncArticleURL(null);
   applyTheme(null);
@@ -143,30 +247,33 @@ function renderHome(){
   var featured = ARTICLES.slice(0,3);
   var f = featured[0];
   $("#heroSection").innerHTML =
-    '<div class="hero-feature" data-article="'+f.id+'">'+imgTag(f.image, f.title)
-    + '<div class="hero-text"><span class="pill">'+esc(f.category)+' · Featured</span><h2>'+esc(f.title)+'</h2><p>'+esc(f.excerpt)+'</p><span class="read-more">Read the story →</span></div></div>'
+    '<a class="hero-feature" href="/?article='+f.id+'" data-article="'+f.id+'">'+imgTag(f.image, f.title, null, {w:1200,h:750,eager:true})
+    + '<div class="hero-text"><span class="pill">'+esc(f.category)+' · Featured</span><h2>'+esc(f.title)+'</h2><p>'+esc(f.excerpt)+'</p><span class="read-more">Read the story →</span></div></a>'
     + '<div class="hero-side">' + featured.slice(1).map(function(a){
-        return '<div class="hero-mini" data-article="'+a.id+'">'+imgTag(a.image, a.title)+'<div><span class="pill">'+esc(a.category)+'</span><h3>'+esc(a.title)+'</h3><p>'+esc(a.date)+' · '+esc(a.readTime)+'</p></div></div>';
+        return '<a class="hero-mini" href="/?article='+a.id+'" data-article="'+a.id+'">'+imgTag(a.image, a.title, null, {w:400,h:367})+'<div><span class="pill">'+esc(a.category)+'</span><h3>'+esc(a.title)+'</h3><p>'+esc(a.date)+' · '+esc(a.readTime)+'</p></div></a>';
       }).join("") + '</div>';
   bindCards($("#heroSection"));
   $("#categoryGrid").innerHTML = CAT_ORDER.map(function(c){
     var n = ARTICLES.filter(function(a){ return a.category===c; }).length;
-    return '<button class="cat-card" data-cat="'+esc(c)+'">'+imgTag(CATEGORIES[c].img, c)
-      + '<span class="cat-info"><span class="cat-count">'+n+' stories</span><h3>'+esc(c)+'</h3><p>'+esc(CATEGORIES[c].desc)+'</p></span></button>';
+    return '<a class="cat-card" href="'+catURL(c)+'" data-cat="'+escAttr(c)+'">'+imgTag(CATEGORIES[c].img, c+" articles on Aurelia Luxe", null, {w:700,h:438})
+      + '<span class="cat-info"><span class="cat-count">'+n+' stories</span><h3>'+esc(c)+'</h3><p>'+esc(CATEGORIES[c].desc)+'</p></span></a>';
   }).join("");
   $("#categoryGrid").querySelectorAll("[data-cat]").forEach(function(el){
-    el.addEventListener("click", function(){ openCategory(el.getAttribute("data-cat")); });
+    el.addEventListener("click", function(e){ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button) return; e.preventDefault(); openCategory(el.getAttribute("data-cat")); });
   });
   var trending = ARTICLES.slice().sort(function(a,b){ return b.id - a.id; });
   renderGrid($("#trendingGrid"), trending);
   $("#feedCount").textContent = ARTICLES.length + " editor-picked stories across " + CAT_ORDER.length + " categories.";
-  var foot = $("#footerCats"); foot.innerHTML = CAT_ORDER.map(function(c){ return '<li><a href="#" data-cat="'+esc(c)+'">'+esc(c)+'</a></li>'; }).join("");
-  foot.querySelectorAll("[data-cat]").forEach(function(el){ el.addEventListener("click", function(e){ e.preventDefault(); openCategory(el.getAttribute("data-cat")); }); });
+  var foot = $("#footerCats"); foot.innerHTML = CAT_ORDER.map(function(c){ return '<li><a href="'+catURL(c)+'" data-cat="'+escAttr(c)+'">'+esc(c)+'</a></li>'; }).join("");
+  foot.querySelectorAll("[data-cat]").forEach(function(el){ el.addEventListener("click", function(e){ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button) return; e.preventDefault(); openCategory(el.getAttribute("data-cat")); }); });
 }
 
 function openCategory(cat){
+  if(!CATEGORIES[cat]) return;
+  setBannerTag("h1");
+  setSEO(null, cat);
   dockSidebarAd();
-  syncArticleURL(null);
+  syncCategoryURL(cat);
   applyTheme(cat);
   setBanner(cat, CATEGORIES[cat].banner, CATEGORIES[cat].desc);
   $("#catEyebrow").textContent = cat + " · " + CATEGORIES[cat].banner;
@@ -179,6 +286,8 @@ function openCategory(cat){
 
 function openArticle(id){
   var a = ARTICLES.find(function(x){ return x.id===id; }); if(!a) return;
+  setBannerTag("p");
+  setSEO(a);
   applyTheme(a.category);
   setBanner(a.category, CATEGORIES[a.category].banner, CATEGORIES[a.category].desc);
   $("#artCat").textContent = a.category;
@@ -189,24 +298,27 @@ function openArticle(id){
   var html = '<p class="lead"><strong>'+esc(a.excerpt)+'</strong></p><p>'+esc(a.intro||"")+'</p>';
   a.sections.forEach(function(s, i){
     html += '<h2>'+esc(s.h)+'</h2>';
-    if(s.image){ html += '<figure>'+imgTag(s.image, s.h)+'<figcaption>'+esc(s.caption||s.h)+'</figcaption></figure>'; }
+    if(s.image){ html += '<figure>'+imgTag(s.image, s.caption||s.h, null, {w:900,h:506})+'<figcaption>'+esc(s.caption||s.h)+'</figcaption></figure>'; }
     html += '<p>'+esc(s.text)+'</p>';
     if(s.bullets && s.bullets.length){ html += '<ul>' + s.bullets.map(function(b){ return '<li>'+esc(b)+'</li>'; }).join("") + '</ul>'; }
   });
+  html += '<p class="art-more">More to read: <a href="'+catURL(a.category)+'">'+esc(a.category)+' articles</a> · <a href="articles.html">All Aurelia Luxe articles</a></p>';
   /* Dock the ad out of the article first: setting innerHTML below would
      destroy it if it is still inside #artBody from a previous article. */
   dockSidebarAd();
   $("#artBody").innerHTML = html;
   /* Then move the same single ad node into the middle of this article. */
   moveSidebarAdIntoArticle();
-  var related = ARTICLES.filter(function(x){ return x.category===a.category && x.id!==a.id; }).slice(0,3);
-  if(related.length < 3){ related = related.concat(ARTICLES.filter(function(x){ return x.category!==a.category; }).slice(0, 3-related.length)); }
+  var related = ARTICLES.filter(function(x){ return x.category===a.category && x.id!==a.id; }).slice(0,6);
+  if(related.length < 6){ related = related.concat(ARTICLES.filter(function(x){ return x.category!==a.category && x.id!==a.id; }).slice(0, 6-related.length)); }
   renderGrid($("#relatedGrid"), related);
   showView("articleView");
   syncArticleURL(id);
 }
 
 function doSearch(q){
+  setBannerTag("h1");
+  setSEO(null);
   dockSidebarAd();
   q = q.trim().toLowerCase();
   if(!q){ renderHome(); showView("homeView"); return; }
@@ -235,12 +347,14 @@ document.addEventListener("DOMContentLoaded", function(){
     var deepLink = /[?&]article=(\d+)/.exec(location.search || "");
   captureSidebarAdHome();
   renderHome();
-  if(deepLink){ openArticle(+deepLink[1]); } // deep link: ?article=N opens that article
+  var catLink = /[?&]category=([^&]+)/.exec(location.search || "");
+  if(deepLink && ARTICLES.some(function(x){ return x.id === +deepLink[1]; })){ openArticle(+deepLink[1]); }
+  else if(catLink){ try{ openCategory(decodeURIComponent(catLink[1].replace(/\+/g," "))); }catch(e){} }
   document.querySelectorAll("[data-nav='home']").forEach(function(el){
-    el.addEventListener("click", function(e){ e.preventDefault(); renderHome(); showView("homeView"); });
+    el.addEventListener("click", function(e){ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button) return; e.preventDefault(); renderHome(); showView("homeView"); });
   });
   document.querySelectorAll(".main-nav [data-cat]").forEach(function(el){
-    el.addEventListener("click", function(e){ e.preventDefault(); openCategory(el.getAttribute("data-cat")); });
+    el.addEventListener("click", function(e){ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button) return; e.preventDefault(); openCategory(el.getAttribute("data-cat")); });
   });
   $("#backHomeBtn").addEventListener("click", function(){ renderHome(); showView("homeView"); });
   $("#backFromArticleBtn").addEventListener("click", function(){ renderHome(); showView("homeView"); });

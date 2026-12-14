@@ -1,18 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Aurelia Luxe — Luxury Lifestyle, Fashion, Beauty & Stories</title>
-<meta name="description" content="Aurelia Luxe is a royal editorial magazine covering fashion, viral Reddit stories, games, home decor, wedding dresses, nail art, hair tips, skin glow and healthy weight loss — curated for a USA audience.">
-<meta name="keywords" content="fashion, wedding dresses, nail art, hair tips, skin glow, weight loss, home decor, games, reddit stories, lifestyle magazine">
+<meta name="description" content="Aurelia Luxe: fashion, viral Reddit stories, games, home decor, wedding dresses, beauty and wellness — a royal editorial magazine for USA readers.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#0F172A">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="Aurelia Luxe — Luxury Lifestyle, Fashion, Beauty & Stories">
 <meta property="og:description" content="Royal editorial magazine: fashion, beauty, stories, trends and wellness — crafted for a USA audience.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=80">
 <meta property="og:site_name" content="Aurelia Luxe">
+<meta property="og:url" content="https://aurelialuxe.github.io/">
+<link rel="canonical" href="https://aurelialuxe.github.io/">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aurelia Luxe — Luxury Lifestyle, Fashion, Beauty & Stories">
+<meta name="twitter:description" content="Royal editorial magazine: fashion, beauty, stories, trends and wellness — crafted for a USA audience.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=80">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://aurelialuxe.github.io/#website","url":"https://aurelialuxe.github.io/","name":"Aurelia Luxe","inLanguage":"en-US","publisher":{"@id":"https://aurelialuxe.github.io/#organization"}},{"@type":"Organization","@id":"https://aurelialuxe.github.io/#organization","name":"Aurelia Luxe","url":"https://aurelialuxe.github.io/","email":"hello@aurelialuxe.com","founder":{"@type":"Person","name":"Victoria Sterling"}}]}</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23C5A059'>A</text></svg>">
+<link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -21,21 +30,21 @@
 <body data-theme="default">
 <header class="site-header" id="top">
   <div class="header-inner">
-    <a class="logo" href="#" data-nav="home" aria-label="Aurelia Luxe home">
+    <a class="logo" href="/" data-nav="home" aria-label="Aurelia Luxe home">
       <span class="logo-mark">A</span>
       <span class="logo-text">Aurelia <em>Luxe</em></span>
     </a>
     <nav class="main-nav" id="mainNav" aria-label="Categories">
-      <a href="#" data-nav="home">Home</a>
-      <a href="#" data-cat="Fashion">Fashion</a>
-      <a href="#" data-cat="Reddit Story">Reddit Story</a>
-      <a href="#" data-cat="Games">Games</a>
-      <a href="#" data-cat="Home Decor">Home Decor</a>
-      <a href="#" data-cat="Wedding Dress">Wedding Dress</a>
-      <a href="#" data-cat="Viral Nails Ideas">Nails</a>
-      <a href="#" data-cat="Hair Tips">Hair</a>
-      <a href="#" data-cat="Skin Glow">Skin Glow</a>
-      <a href="#" data-cat="Lose Weight">Lose Weight</a>
+      <a href="/" data-nav="home">Home</a>
+      <a href="/?category=Fashion" data-cat="Fashion">Fashion</a>
+      <a href="/?category=Reddit%20Story" data-cat="Reddit Story">Reddit Story</a>
+      <a href="/?category=Games" data-cat="Games">Games</a>
+      <a href="/?category=Home%20Decor" data-cat="Home Decor">Home Decor</a>
+      <a href="/?category=Wedding%20Dress" data-cat="Wedding Dress">Wedding Dress</a>
+      <a href="/?category=Viral%20Nails%20Ideas" data-cat="Viral Nails Ideas">Nails</a>
+      <a href="/?category=Hair%20Tips" data-cat="Hair Tips">Hair</a>
+      <a href="/?category=Skin%20Glow" data-cat="Skin Glow">Skin Glow</a>
+      <a href="/?category=Lose%20Weight" data-cat="Lose Weight">Lose Weight</a>
     </nav>
     <div class="header-actions">
       <input type="search" id="searchInput" placeholder="Search stories, trends, tips…" aria-label="Search articles" autocomplete="off">
@@ -138,7 +147,7 @@
       <span class="pill" id="artCat"></span>
       <h1 id="artTitle"></h1>
       <p class="art-meta"><span id="artDate"></span> · <span id="artRead"></span> · By <strong>Victoria Sterling</strong>, Chief Editor</p>
-      <img id="artImage" class="art-hero-img" alt="">
+      <img id="artImage" class="art-hero-img" alt="" width="1200" height="675" decoding="async" fetchpriority="high">
       <div class="art-body" id="artBody"></div>
       <div class="art-footer">
         <p>Written by the <strong>Aurelia Luxe Editorial Team</strong> — researched, fact-checked and styled for readers across the United States.</p>
@@ -164,9 +173,11 @@
     <div class="footer-col">
       <h3>Editorial</h3>
       <ul>
-        <li><a href="#" data-page="contact">Contact Us</a></li>
-        <li><a href="#" data-page="privacy">Privacy Policy</a></li>
-        <li><a href="#" data-page="disclaimer">Disclaimer</a></li>
+        <li><a href="articles.html">All Articles</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
         <li><a href="mailto:hello@aurelialuxe.com">hello@aurelialuxe.com</a></li>
       </ul>
     </div>

@@ -4443,6 +4443,126 @@ window.ARTICLES = [
     "image": "images/fashion-fall-combos-hero.jpg",
     "date": "Dec 8, 2026",
     "readTime": "8 min read"
+  },
+  {
+    "id": 49,
+    "category": "Fashion",
+    "title": "10 Stunning Red Christmas Party Dresses for Women That Steal the Show",
+    "excerpt": "Red velvet, sequins, white faux fur and a Gatsby fringe dress: ten classy Christmas party dresses for women in a royal red and white combination, for every holiday invite.",
+    "intro": "December in America is party season, and the dress everyone is searching for is red. Christmas party dress, red velvet dress, holiday dress, sequin cocktail dress and even 1920s cocktail dresses surge every year as invitations land for office parties, candlelit dinners, galas and New Year's Eve. The most elegant way to wear the trend is a royal red and white combination: rich red velvet, satin or sequins softened with white faux fur, cream wraps, long white gloves or a winter-white gown with a red bow. It looks festive in photographs, expensive in person, and far more classy than a costume. These ten Christmas dresses for women cover every dress code, from a polished blazer dress for work to a column gown for a gala, with the shoes, tights and layers that keep you warm on a real December night. Choose by invitation first, then let texture do the work.",
+    "sections": [
+      {
+        "h": "1. Red Velvet Midi Dress With a White Faux-Fur Wrap",
+        "text": "A red velvet dress is the classic Christmas party dress for a reason. Velvet catches candlelight, a midi hem works at almost every invite, and sleeves or a wrap mean you are warm while everyone else is shivering in a slip dress. The white faux-fur wrap is what makes it royal rather than ordinary, framing the face and turning a simple silhouette into an entrance. Finish with gold heels, a small clutch and earrings that catch the light. This is the dress to choose when the invitation says festive or cocktail and you want compliments without trying too hard.",
+        "bullets": [
+          "Best for: cocktail parties, holiday dinners and winter weddings.",
+          "Warmth trick: sheer thermal tights and a lined velvet dress handle a cold walk from the car."
+        ],
+        "image": "images/fashion-christmas-dress-01.jpg",
+        "caption": "A red velvet midi dress with a white faux-fur wrap and gold heels."
+      },
+      {
+        "h": "2. Long-Sleeve Red Sequin Cocktail Dress",
+        "text": "Sequins win the photograph, and long sleeves make them classy. A red sequin cocktail dress with a clean neckline and a knee or midi hem sparkles under every Christmas light without needing a single extra accessory. Keep hair sleek or in soft waves, choose nude or metallic heels, and skip the necklace so the dress stays the jewelry. If a full sequin dress feels like a lot, look for burgundy sequins, which read richer and more expensive in low light than bright red. This is your New Year's Eve and late party dress, made for dancing.",
+        "bullets": [
+          "Let sequins be the only sparkle: simple clutch, small earrings, no glitter shoes.",
+          "Check the lining, because unlined sequins scratch and catch on tights."
+        ],
+        "image": "images/fashion-christmas-dress-02.jpg",
+        "caption": "A long-sleeve red sequin cocktail dress at a holiday party."
+      },
+      {
+        "h": "3. White Satin Gown With a Dramatic Red Bow",
+        "text": "Everyone else will be in red or black, which is exactly why a winter-white satin gown with a dramatic red bow steals the room. The white feels like fresh snow and old Hollywood, the red sash or bow gives it Christmas, and satin makes the whole thing glow in photographs. Keep the silhouette long and clean, add red heels and a red lip if you love one, and carry a small gold or cream clutch. For a gala, a formal dinner or a winter ball, this is the most regal dress in the list.",
+        "bullets": [
+          "Winter white, not blue-white, is the shade that looks expensive against red.",
+          "A bow at the waist or shoulder shapes the dress without a belt."
+        ],
+        "image": "images/fashion-christmas-dress-03.jpg",
+        "caption": "A white satin gown with a red bow and red heels."
+      },
+      {
+        "h": "4. Burgundy Velvet Off-Shoulder Dress and White Stole",
+        "text": "Moody burgundy has replaced bright red in the most elegant holiday wardrobes, and an off-shoulder velvet midi shows why. The neckline frames the collarbones, the velvet looks rich rather than loud, and a white faux-fur stole over the arms adds warmth and drama in one move. Wear it with black or gold heels and hair swept to one side. Burgundy also survives past Christmas beautifully, so the same dress works for January dinners, a winter wedding or Valentine's Day, which makes it the smartest buy here.",
+        "bullets": [
+          "Best for: date night, candlelit dinner and dressy cocktail parties.",
+          "A stole worn over the arms looks more elegant than a coat you carry all night."
+        ],
+        "image": "images/fashion-christmas-dress-04.jpg",
+        "caption": "A burgundy velvet off-shoulder dress with a white faux-fur stole."
+      },
+      {
+        "h": "5. Red Satin Slip Dress Under a White Faux-Fur Coat",
+        "text": "A red satin slip midi is simple, fluid and quietly glamorous, and a white faux-fur coat over it is the oldest party trick in the book because it always works. The coat gives you an entrance, the slip gives you the rest of the evening. Choose a bias cut that skims rather than clings, add strappy gold heels in a warm venue or elegant ankle boots and tights when it is freezing, and keep jewelry delicate. Satin in cranberry, cherry or wine all photograph beautifully against white fur and Christmas lights.",
+        "bullets": [
+          "Bias-cut satin moves with you and is kinder after dinner than a stiff cut.",
+          "Take the coat off at the table; the contrast is the whole look."
+        ],
+        "image": "images/fashion-christmas-dress-05.jpg",
+        "caption": "A red satin slip dress under a white faux-fur coat."
+      },
+      {
+        "h": "6. 1920s Red Fringe Cocktail Dress With Long Gloves",
+        "text": "The surprise party trend this season is the 1920s cocktail dress, and in red with long white gloves it is pure Gatsby glamour without looking like a costume. Fringe moves when you dance, a straight or gently shaped silhouette flatters almost everyone, and gloves instantly make a knee-length dress feel formal. Add T-strap or pointed heels, a small beaded clutch and soft waves. Skip the feather headband unless the party asks for it; the dress and gloves already tell the story. Perfect for themed parties, New Year's Eve and anyone who wants to dance.",
+        "bullets": [
+          "Fringe at the hem moves most; fringe everywhere can overwhelm a petite frame.",
+          "Long white gloves are warm, elegant and hide a plain manicure."
+        ],
+        "image": "images/fashion-christmas-dress-06.jpg",
+        "caption": "A 1920s red fringe cocktail dress with long white gloves."
+      },
+      {
+        "h": "7. White Feather-Trim Dress With Red Heels",
+        "text": "Feather trim is the festive detail editors keep choosing instead of more sequins, and a white cocktail dress with feathers at the hem or cuffs looks like snow made glamorous. Red heels and a red clutch give it Christmas in two small, confident hits of color. Keep the dress shape simple, because feathers are already the decoration, and choose a length you can sit and dance in comfortably. This is the dress for a fashion party, a gallery evening or any room where everyone else will be in black.",
+        "bullets": [
+          "Feathers at the cuff or hem photograph better than feathers all over.",
+          "Red shoes plus a red bag is enough; do not add a red coat as well."
+        ],
+        "image": "images/fashion-christmas-dress-07.jpg",
+        "caption": "A white feather-trim cocktail dress with red heels and clutch."
+      },
+      {
+        "h": "8. Red Blazer Dress for the Office Christmas Party",
+        "text": "The office party asks you to look festive and still be taken seriously on Monday, and a red blazer dress solves it in one piece. Tailoring keeps it polished, red makes it Christmas, and black tights with pointed pumps or ankle boots keep it appropriate and warm. A white silk top or camisole detail at the neckline softens the look and keeps the red and white combination. Add gold hoops and a structured bag. Double-breasted cuts feel powerful, belted cuts feel feminine, and both go straight from desk to dinner.",
+        "bullets": [
+          "Best for: work parties, client dinners and daytime holiday events.",
+          "Opaque tights and a hem you can sit in are the whole secret."
+        ],
+        "image": "images/fashion-christmas-dress-08.jpg",
+        "caption": "A red blazer dress with black tights for an office Christmas party."
+      },
+      {
+        "h": "9. Deep Red Lace Corset Midi Dress",
+        "text": "Lace is the romantic way to do a Christmas dress, and a deep red lace corset midi with a cream wrap is made for candlelit dinners and date night. The corset structure shapes the waist, lace softens it, and a midi hem keeps it classy. Look for lace over a nude or matching lining, a neckline you are comfortable in all evening, and straps or sleeves that stay where you put them. Gold jewelry and nude or gold heels finish it. This dress needs no sparkle at all; texture and fit do everything.",
+        "bullets": [
+          "Fit matters more than price with lace, so check the waist and bust first.",
+          "A cream or white wrap is warmer and softer than a black coat over lace."
+        ],
+        "image": "images/fashion-christmas-dress-09.jpg",
+        "caption": "A deep red lace corset midi dress with a cream wrap at dinner."
+      },
+      {
+        "h": "10. Red Halter Column Gown With a White Shawl",
+        "text": "For a gala, a winter ball or the most formal night of your December, a red halter column maxi gown is the entrance dress. A long clean column makes you look taller, a halter neckline shows the shoulders elegantly, and a white faux-fur shawl over the arms gives you warmth for the red carpet, the cab and the cold hall. Keep hair up or sleek, choose long earrings instead of a necklace, and let the gown be the event. In photographs against a Christmas tree, nothing else comes close.",
+        "bullets": [
+          "Best for: galas, formal Christmas balls and New Year's Eve.",
+          "Hem the gown to your actual heels so the column stays clean."
+        ],
+        "image": "images/fashion-christmas-dress-10.jpg",
+        "caption": "A red halter column gown with a white faux-fur shawl by a Christmas tree."
+      },
+      {
+        "h": "How to Choose Your Christmas Party Dress",
+        "text": "Read the invitation first. Festive or holiday attire means velvet, satin or a little sparkle; cocktail means a midi or elegant mini in a rich fabric; black tie means the long gown. Then think about the real evening: sitting, eating, dancing, standing outside for a cab in December. Tights, a wrap or faux-fur coat, and shoes you can stand in for three hours will make you look more elegant than any trend, because comfort reads as confidence. Keep to red, white and one metal, let one texture lead, and your Christmas dress will look royal in every photograph.",
+        "bullets": [
+          "Office: red blazer dress. Cocktails: velvet or sequins. Gala: column gown.",
+          "Red, white and one metal only, so the combination stays classy.",
+          "Warm layers hidden underneath beat shivering in a thinner dress."
+        ]
+      }
+    ],
+    "image": "images/fashion-christmas-dress-hero.jpg",
+    "date": "Dec 14, 2026",
+    "readTime": "8 min read"
   }
-
 ];
