@@ -57,6 +57,8 @@ function imgTag(src, alt, cls, opts){
     + (opts.w ? ' width="'+opts.w+'"' : "") + (opts.h ? ' height="'+opts.h+'"' : "")
     + (cls?' class="'+cls+'"':"")+' onerror="this.onerror=null;this.src=\''+FALLBACK_IMG+'\'">';
 }
+var ARTICLE_SLUGS = {"1": "top-10-pubg-mobile-tips-to-win-more-chicken-dinners-in-2026", "2": "resident-evil-5-things-every-player-should-know", "3": "top-10-free-fire-tips-that-will-instantly-improve-your-rank", "4": "top-10-gta-6-details-every-fan-is-talking-about-right-now", "5": "top-7-most-played-games-in-the-usa-in-2026-and-why-everyone", "6": "top-10-wedding-dress-trends-us-brides-are-loving-in-2026", "7": "how-to-find-your-dream-wedding-dress-a-5-step-guide-for-us", "8": "top-10-bridesmaid-dress-ideas-your-whole-party-will-love", "9": "wedding-dress-shopping-mistakes-5-things-brides-always", "10": "top-7-affordable-wedding-dresses-that-look-designer", "11": "top-10-nail-art-designs-going-viral-in-the-usa-right-now", "12": "top-10-latest-style-and-color-combinations-taking-over", "13": "top-10-kitchen-decor-ideas-that-make-your-kitchen-look", "14": "aita-for-refusing-to-give-my-sister-my-kidney-the-viral", "15": "gel-vs-regular-polish-5-things-your-nail-tech-wants", "16": "top-10-fashion-mistakes-to-avoid-stylist-tips-that-save", "17": "simple-room-looks-10-best-color-combinations-for-every-room", "18": "aita-for-uninviting-my-sister-from-my-wedding-after-she", "19": "top-10-winter-nail-colors-you-will-see-everywhere", "20": "how-to-look-royal-on-a-low-budget-5-secrets-of-effortless", "21": "top-10-vintage-style-room-ideas-for-a-timeless-romantic-home", "22": "top-10-most-viral-aita-stories-on-reddit-right-now", "23": "diy-nails-at-home-5-salon-secrets-for-a-perfect-manicure", "24": "top-10-best-casual-dressing-ideas-for-effortless-everyday", "25": "top-10-modern-farmhouse-living-room-ideas-americans-love", "26": "my-husband-demanded-an-open-marriage-reddit-told-me-to-run", "27": "top-7-nail-shapes-and-which-one-suits-your-hands-best", "28": "top-7-quiet-luxury-outfits-that-are-quietly-taking-over", "29": "aita-for-refusing-to-let-my-mother-in-law-move-into-our-home", "30": "top-10-hair-care-tips-for-healthy-shiny-hair-in-2026", "31": "how-to-grow-long-hair-fast-5-science-backed-tips-that-work", "32": "top-10-hairstyles-trending-in-the-usa-right-now", "33": "hair-color-trends-2026-5-shades-everyone-is-asking-for", "34": "top-7-curly-hair-tips-that-change-everything", "35": "top-10-glass-skin-routine-steps-for-dewy-glowing-skin", "36": "the-5-step-morning-skincare-routine-that-actually-works", "37": "top-10-best-serums-for-glowing-skin-in-2026", "38": "acne-prone-skin-5-gentle-habits-that-clear-skin", "39": "top-7-natural-face-masks-for-instant-glow-at-home", "40": "top-10-sustainable-weight-loss-habits-that-actually-work", "41": "how-to-lose-belly-fat-5-proven-steps-backed-by-science", "42": "top-10-healthy-breakfast-ideas-for-weight-loss", "43": "intermittent-fasting-for-beginners-5-rules-to-start-safely", "44": "top-7-low-calorie-dinners-that-still-feel-like-a-treat", "45": "top-20-living-room-ideas-for-a-home-that-feels-brand-new", "46": "im-pregnant-married-and-having-an-affair-with-my-neighbor", "47": "tifu-by-getting-in-the-shower-with-my-future-mother-in-law", "48": "20-fall-color-combinations-that-will-instantly-make", "49": "10-stunning-red-christmas-party-dresses-for-women"};
+function articlePath(a){ var s = ARTICLE_SLUGS[a.id]; return s ? ("/" + s + "/") : ("/?article=" + a.id); }
 function catURL(c){ return "/?category=" + encodeURIComponent(c); }
 /* One H1 per view: banner is the H1 on home/category, a plain styled
    line on article pages where the article title is the H1. */
@@ -81,7 +83,7 @@ function showView(id){
   window.scrollTo({top:0, behavior:"smooth"});
 }
 function cardHTML(a){
-  return '<a class="card" href="/?article='+a.id+'" data-article="'+a.id+'" aria-label="'+escAttr(a.title)+'">'
+  return '<a class="card" href="'+articlePath(a)+'" data-article="'+a.id+'" aria-label="'+escAttr(a.title)+'">'
     + '<div class="card-img-wrap">'+imgTag(a.image, a.title, null, {w:700,h:438})+'</div>'
     + '<div class="card-body"><span class="pill">'+esc(a.category)+'</span><h3>'+esc(a.title)+'</h3>'
     + '<p>'+esc(a.excerpt)+'</p>'
@@ -149,7 +151,7 @@ function setSEO(a, cat){
     setMeta('link[rel="canonical"]', {tag:"link",attrs:{rel:"canonical"}}, SITE_URL);
     return;
   }
-  var url = SITE_URL + "?article=" + a.id;
+  var url = SITE_URL.replace(/\/$/, "") + articlePath(a);
   var img = /^https?:/.test(a.image) ? a.image : SITE_URL + a.image;
   document.title = a.title + " | Aurelia Luxe";
   setMeta('meta[name="description"]', null, metaDesc(a.excerpt));
@@ -184,7 +186,7 @@ function setSEO(a, cat){
    views keep the plain homepage URL. */
 function syncArticleURL(id){
   try{
-    var u = id ? (location.pathname + "?article=" + id) : location.pathname;
+    var u = id ? articlePath({id: id}) : location.pathname;
     history.replaceState(null, "", u);
   }catch(e){ /* file:// or restricted contexts: URL sync is best-effort */ }
 }
@@ -247,10 +249,10 @@ function renderHome(){
   var featured = ARTICLES.slice(0,3);
   var f = featured[0];
   $("#heroSection").innerHTML =
-    '<a class="hero-feature" href="/?article='+f.id+'" data-article="'+f.id+'">'+imgTag(f.image, f.title, null, {w:1200,h:750,eager:true})
+    '<a class="hero-feature" href="'+articlePath(f)+'" data-article="'+f.id+'">'+imgTag(f.image, f.title, null, {w:1200,h:750,eager:true})
     + '<div class="hero-text"><span class="pill">'+esc(f.category)+' · Featured</span><h2>'+esc(f.title)+'</h2><p>'+esc(f.excerpt)+'</p><span class="read-more">Read the story →</span></div></a>'
     + '<div class="hero-side">' + featured.slice(1).map(function(a){
-        return '<a class="hero-mini" href="/?article='+a.id+'" data-article="'+a.id+'">'+imgTag(a.image, a.title, null, {w:400,h:367})+'<div><span class="pill">'+esc(a.category)+'</span><h3>'+esc(a.title)+'</h3><p>'+esc(a.date)+' · '+esc(a.readTime)+'</p></div></a>';
+        return '<a class="hero-mini" href="'+articlePath(a)+'" data-article="'+a.id+'">'+imgTag(a.image, a.title, null, {w:400,h:367})+'<div><span class="pill">'+esc(a.category)+'</span><h3>'+esc(a.title)+'</h3><p>'+esc(a.date)+' · '+esc(a.readTime)+'</p></div></a>';
       }).join("") + '</div>';
   bindCards($("#heroSection"));
   $("#categoryGrid").innerHTML = CAT_ORDER.map(function(c){
