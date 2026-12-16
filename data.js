@@ -4132,89 +4132,89 @@ window.ARTICLES = [
     "image": "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=1200&q=80",
     "date": "Dec 4, 2026",
     "readTime": "12 min read"
-  }  ,
-{
-  "id": 46,
-  "category": "Reddit Story",
-  "title": "I'm Pregnant, Married, and Having an Affair With My Neighbor",
-  "excerpt": "She is 28 weeks pregnant, married for four years, and in love with the kind neighbor next door — the viral Reddit confession about an abusive marriage, a forbidden affair, and a plan to finally leave.",
-  "intro": "This is the confession that stopped Reddit mid-scroll. A 28-year-old stay-at-home mom, 28 weeks pregnant with her second baby, married for four years and together with her husband for eight, wrote that she is having an affair with her neighbor — and that she does not feel guilty toward her husband at all. Not because cheating is right. She says it plainly: she does not believe in cheating, and she is ashamed of doing something she knows is wrong. But after years of insults, control, and being hurt by the man she married, she says the neighbor is the first person who showed her what kindness actually looks like. Here is her story, paraphrased with names changed, exactly as it unfolded.",
-  "sections": [
-    {
-      "h": "The Marriage I Thought I Had",
-      "text": "In the beginning, he swept her off her feet. That is how she tells it, and how so many women in the comments said their own stories began. He spoiled her. He made her feel like love was supposed to feel — flowers, attention, big promises, the feeling of being chosen. She married him after four years together, believing she had found the person she would build a life with. She did not see the warning signs then, and she is honest about that now. The little insults, the controlling streak, the way his temper could turn a normal question into a fight — all of it arrived so slowly that she barely noticed it happening. It was never one dramatic moment. It was a hundred small ones, spread across years, each one easy to explain away on its own. By the time she understood what her marriage had become, she was already a mother, already a stay-at-home mom, and already far from the life she had imagined.",
-      "bullets": [
-        "He spoiled her in the beginning, and she believed she had found real love.",
-        "The insults and control arrived so slowly that she barely noticed them until years later."
-      ],
-      "image": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=1200&q=80",
-      "caption": "The Marriage I Thought I Had"
-    },
-    {
-      "h": "How It Changed, Slowly",
-      "text": "Now, she says, her husband does not like her, let alone love her. He wants her around for what she can do for him: sex when he wants it, carrying and birthing his children, cooking his meals, keeping his house in order, handling every household need, and looking nice beside him when he needs someone for that. He has never said any of this outright, she writes — he does not have to. It is obvious in how he treats her. He critiques her appearance and the way she does chores. If she asks him an innocent question, he answers in the harshest, cruelest tone, as if she asked the stupidest question he has ever heard, or as if she were accusing him of something terrible. Just that day, he told her not to speak, and to act as if she did not exist. He helps with nothing at home, and she has learned not to even ask anymore, because asking only brings eye rolls, attitude, and a fresh insult about something she did not do to his standards.",
-      "bullets": [
-        "He critiques her appearance and her chores, and answers innocent questions with cruelty.",
-        "He told her not to speak, and to act as if she did not exist."
-      ],
-      "image": "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=1200&q=80",
-      "caption": "How It Changed, Slowly"
-    },
-    {
-      "h": "Trapped at Home",
-      "text": "After their first baby was born, he persuaded her to become a stay-at-home mom. She liked the idea at first — she wanted to be home with her daughter. But things got worse after that, and she realized she was trapped. She had gone into it with little money or savings of her own, and she has never had a job since moving there. She lives states away from her family, her connections in the area are slim, and her husband, she says, seems to know everyone — people in every line of work, influential people around where they live. He has told her he will make her life a living hell if she tries to leave him, and that he will do whatever it takes to get custody of their children. She is scared of what he will do. And he has hurt her physically, on many occasions. The most recent was the week before Christmas, when he got mad at something she said and dragged her harshly by the wrist from the living room into the kitchen, gripping her so tight he left finger-shaped bruises on her wrist.",
-      "bullets": [
-        "She became a stay-at-home mom and realized too late that she had no money or savings of her own.",
-        "He has threatened to make her life hell and fight for custody if she tries to leave."
-      ],
-      "image": "https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?auto=format&fit=crop&w=1200&q=80",
-      "caption": "Trapped at Home"
-    },
-    {
-      "h": "The Neighbor Next Door",
-      "text": "The neighbor is in his early thirties, an attorney — not the divorce kind — who works remotely from home some of the time. Their backyards sit right next to each other, and it started with casual talk across the fence. She spends a lot of time outside with her three-year-old daughter, because she has thrown herself into landscaping their bare backyard, and learning to garden has given her some kind of solace. Eventually they started crossing into each other's yards. He was more natural with her daughter than the girl's own father is — her father yells when she cries and says it is her mother's job to handle it. Just the other day, she writes, her daughter was playing on the living room floor while her husband sat there, and when she asked him where the girl had gone, he said he did not know, that was her job. The neighbor, by contrast, picked up on what was happening in their home right away. He had heard the yelling. He had heard the way her husband spoke to her outside, and before he even knew her, he stepped in to defend her.",
-      "bullets": [
-        "It started with casual talk across the fence between their backyards.",
-        "He stepped in to defend her against her husband before he even knew her."
-      ],
-      "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
-      "caption": "The Neighbor Next Door"
-    },
-    {
-      "h": "The Day We Crossed the Line",
-      "text": "For months, they were only friends — and he became her only confidant, the only person who knew what was really going on behind closed doors. He had girlfriends in that time, two of whom she met, and she admits she felt jealous, even though she told herself she was only jealous of the idea that they had the chance to be with a wonderful man, while she had made the mistake of getting stuck with the man she married. Sometimes they went places together during the day while her husband was at work — never in the car, because that felt like crossing a line, only walking to the park or a coffee shop nearby, always with her daughter along, which somehow made it feel innocent. And it was innocent, even after she developed feelings for him. Then one Saturday afternoon, they kissed in his kitchen. They both immediately said it was a bad idea and that it should not go further. He worried about what would happen to her if her husband found out. But the feelings were already there, and so was the comparison she could no longer unsee: one man who made her feel small, and one who made her feel safe.",
-      "bullets": [
-        "They walked to the park and coffee shops together, always with her daughter along.",
-        "One Saturday afternoon they kissed in his kitchen — and both immediately said it was a bad idea."
-      ],
-      "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
-      "caption": "The Day We Crossed the Line"
-    },
-    {
-      "h": "The Baby, the Guilt, and the Truth",
-      "text": "Her husband then decided it was a good time to have another baby, even though he barely helps with the one they already have. She did not want another baby — she knew she would be doing all the work again, and that they should not be bringing another child into this mess. But she obeyed. She stopped taking her birth control, hating herself for it, because he has a way of getting her to do what he wants, and she feels like a shell of herself, like she does not even know who she is or how to speak with her own voice anymore. She got pregnant within about two months, and every time she took a test she prayed it would be negative. She was devastated when it was positive. The baby is not her neighbor's — they did not have sex for the first time until after she was pregnant, when she was around three months along, and he had begged her not to give in to her husband. After she got pregnant, he became more caring, more protective, more of a safe place. She says she has never felt anything like being with him, not even when her marriage was supposedly good. He has told her he wishes it was his baby she was carrying, and she wishes that too.",
-      "bullets": [
-        "She did not want another baby, but she gave in to her husband's pressure.",
-        "The baby is her husband's — she and her neighbor were not physical until after she was pregnant."
-      ],
-      "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80",
-      "caption": "The Baby, the Guilt, and the Truth"
-    },
-    {
-      "h": "What Reddit Said — and My Resolution for 2026",
-      "text": "The comments did not judge her the way she feared they would. Readers told her the same thing, over and over: the affair is not the real story here — the abuse is. They told her that a husband who drags his pregnant wife by the wrist, who tells her not to speak, who threatens her over custody, is not a husband she owes loyalty to, and that her guilt should sit with what was done to her, not with the one kind thing she found for herself. They urged her to talk to a domestic violence hotline, to document everything, to quietly gather her documents and money, and to speak to a divorce attorney — the neighbor even offered to connect her with help. She has told herself that 2026 will be the year she gets divorced, and she hopes she will follow through this time. She has come close several times over the past two years, she writes, but always got too scared and was pulled back in. Her New Year's resolution is to get a divorce. Millions of readers are rooting for her to keep it — and for her, and her children, to finally be safe.",
-      "bullets": [
-        "Readers told her the abuse, not the affair, is the real story here.",
-        "Her New Year's resolution is to get a divorce in 2026 — and to finally be safe."
-      ],
-      "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80",
-      "caption": "What Reddit Said — and My Resolution for 2026"
-    }
-  ],
-  "image": "images/reddit-46-pregnant-neighbor.jpg",
-  "date": "Dec 7, 2026",
-  "readTime": "9 min read"
-},
+  },
+  {
+    "id": 46,
+    "category": "Reddit Story",
+    "title": "I'm Pregnant, Married, and Having an Affair With My Neighbor",
+    "excerpt": "She is 28 weeks pregnant, married for four years, and in love with the kind neighbor next door — the viral Reddit confession about an abusive marriage, a forbidden affair, and a plan to finally leave.",
+    "intro": "This is the confession that stopped Reddit mid-scroll. A 28-year-old stay-at-home mom, 28 weeks pregnant with her second baby, married for four years and together with her husband for eight, wrote that she is having an affair with her neighbor — and that she does not feel guilty toward her husband at all. Not because cheating is right. She says it plainly: she does not believe in cheating, and she is ashamed of doing something she knows is wrong. But after years of insults, control, and being hurt by the man she married, she says the neighbor is the first person who showed her what kindness actually looks like. Here is her story, paraphrased with names changed, exactly as it unfolded.",
+    "sections": [
+      {
+        "h": "The Marriage I Thought I Had",
+        "text": "In the beginning, he swept her off her feet. That is how she tells it, and how so many women in the comments said their own stories began. He spoiled her. He made her feel like love was supposed to feel — flowers, attention, big promises, the feeling of being chosen. She married him after four years together, believing she had found the person she would build a life with. She did not see the warning signs then, and she is honest about that now. The little insults, the controlling streak, the way his temper could turn a normal question into a fight — all of it arrived so slowly that she barely noticed it happening. It was never one dramatic moment. It was a hundred small ones, spread across years, each one easy to explain away on its own. By the time she understood what her marriage had become, she was already a mother, already a stay-at-home mom, and already far from the life she had imagined.",
+        "bullets": [
+          "He spoiled her in the beginning, and she believed she had found real love.",
+          "The insults and control arrived so slowly that she barely noticed them until years later."
+        ],
+        "image": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=1200&q=80",
+        "caption": "The Marriage I Thought I Had"
+      },
+      {
+        "h": "How It Changed, Slowly",
+        "text": "Now, she says, her husband does not like her, let alone love her. He wants her around for what she can do for him: sex when he wants it, carrying and birthing his children, cooking his meals, keeping his house in order, handling every household need, and looking nice beside him when he needs someone for that. He has never said any of this outright, she writes — he does not have to. It is obvious in how he treats her. He critiques her appearance and the way she does chores. If she asks him an innocent question, he answers in the harshest, cruelest tone, as if she asked the stupidest question he has ever heard, or as if she were accusing him of something terrible. Just that day, he told her not to speak, and to act as if she did not exist. He helps with nothing at home, and she has learned not to even ask anymore, because asking only brings eye rolls, attitude, and a fresh insult about something she did not do to his standards.",
+        "bullets": [
+          "He critiques her appearance and her chores, and answers innocent questions with cruelty.",
+          "He told her not to speak, and to act as if she did not exist."
+        ],
+        "image": "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=1200&q=80",
+        "caption": "How It Changed, Slowly"
+      },
+      {
+        "h": "Trapped at Home",
+        "text": "After their first baby was born, he persuaded her to become a stay-at-home mom. She liked the idea at first — she wanted to be home with her daughter. But things got worse after that, and she realized she was trapped. She had gone into it with little money or savings of her own, and she has never had a job since moving there. She lives states away from her family, her connections in the area are slim, and her husband, she says, seems to know everyone — people in every line of work, influential people around where they live. He has told her he will make her life a living hell if she tries to leave him, and that he will do whatever it takes to get custody of their children. She is scared of what he will do. And he has hurt her physically, on many occasions. The most recent was the week before Christmas, when he got mad at something she said and dragged her harshly by the wrist from the living room into the kitchen, gripping her so tight he left finger-shaped bruises on her wrist.",
+        "bullets": [
+          "She became a stay-at-home mom and realized too late that she had no money or savings of her own.",
+          "He has threatened to make her life hell and fight for custody if she tries to leave."
+        ],
+        "image": "https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Trapped at Home"
+      },
+      {
+        "h": "The Neighbor Next Door",
+        "text": "The neighbor is in his early thirties, an attorney — not the divorce kind — who works remotely from home some of the time. Their backyards sit right next to each other, and it started with casual talk across the fence. She spends a lot of time outside with her three-year-old daughter, because she has thrown herself into landscaping their bare backyard, and learning to garden has given her some kind of solace. Eventually they started crossing into each other's yards. He was more natural with her daughter than the girl's own father is — her father yells when she cries and says it is her mother's job to handle it. Just the other day, she writes, her daughter was playing on the living room floor while her husband sat there, and when she asked him where the girl had gone, he said he did not know, that was her job. The neighbor, by contrast, picked up on what was happening in their home right away. He had heard the yelling. He had heard the way her husband spoke to her outside, and before he even knew her, he stepped in to defend her.",
+        "bullets": [
+          "It started with casual talk across the fence between their backyards.",
+          "He stepped in to defend her against her husband before he even knew her."
+        ],
+        "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+        "caption": "The Neighbor Next Door"
+      },
+      {
+        "h": "The Day We Crossed the Line",
+        "text": "For months, they were only friends — and he became her only confidant, the only person who knew what was really going on behind closed doors. He had girlfriends in that time, two of whom she met, and she admits she felt jealous, even though she told herself she was only jealous of the idea that they had the chance to be with a wonderful man, while she had made the mistake of getting stuck with the man she married. Sometimes they went places together during the day while her husband was at work — never in the car, because that felt like crossing a line, only walking to the park or a coffee shop nearby, always with her daughter along, which somehow made it feel innocent. And it was innocent, even after she developed feelings for him. Then one Saturday afternoon, they kissed in his kitchen. They both immediately said it was a bad idea and that it should not go further. He worried about what would happen to her if her husband found out. But the feelings were already there, and so was the comparison she could no longer unsee: one man who made her feel small, and one who made her feel safe.",
+        "bullets": [
+          "They walked to the park and coffee shops together, always with her daughter along.",
+          "One Saturday afternoon they kissed in his kitchen — and both immediately said it was a bad idea."
+        ],
+        "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+        "caption": "The Day We Crossed the Line"
+      },
+      {
+        "h": "The Baby, the Guilt, and the Truth",
+        "text": "Her husband then decided it was a good time to have another baby, even though he barely helps with the one they already have. She did not want another baby — she knew she would be doing all the work again, and that they should not be bringing another child into this mess. But she obeyed. She stopped taking her birth control, hating herself for it, because he has a way of getting her to do what he wants, and she feels like a shell of herself, like she does not even know who she is or how to speak with her own voice anymore. She got pregnant within about two months, and every time she took a test she prayed it would be negative. She was devastated when it was positive. The baby is not her neighbor's — they did not have sex for the first time until after she was pregnant, when she was around three months along, and he had begged her not to give in to her husband. After she got pregnant, he became more caring, more protective, more of a safe place. She says she has never felt anything like being with him, not even when her marriage was supposedly good. He has told her he wishes it was his baby she was carrying, and she wishes that too.",
+        "bullets": [
+          "She did not want another baby, but she gave in to her husband's pressure.",
+          "The baby is her husband's — she and her neighbor were not physical until after she was pregnant."
+        ],
+        "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80",
+        "caption": "The Baby, the Guilt, and the Truth"
+      },
+      {
+        "h": "What Reddit Said — and My Resolution for 2026",
+        "text": "The comments did not judge her the way she feared they would. Readers told her the same thing, over and over: the affair is not the real story here — the abuse is. They told her that a husband who drags his pregnant wife by the wrist, who tells her not to speak, who threatens her over custody, is not a husband she owes loyalty to, and that her guilt should sit with what was done to her, not with the one kind thing she found for herself. They urged her to talk to a domestic violence hotline, to document everything, to quietly gather her documents and money, and to speak to a divorce attorney — the neighbor even offered to connect her with help. She has told herself that 2026 will be the year she gets divorced, and she hopes she will follow through this time. She has come close several times over the past two years, she writes, but always got too scared and was pulled back in. Her New Year's resolution is to get a divorce. Millions of readers are rooting for her to keep it — and for her, and her children, to finally be safe.",
+        "bullets": [
+          "Readers told her the abuse, not the affair, is the real story here.",
+          "Her New Year's resolution is to get a divorce in 2026 — and to finally be safe."
+        ],
+        "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80",
+        "caption": "What Reddit Said — and My Resolution for 2026"
+      }
+    ],
+    "image": "images/reddit-46-pregnant-neighbor.jpg",
+    "date": "Dec 7, 2026",
+    "readTime": "9 min read"
+  },
   {
     "id": 47,
     "category": "Reddit Story",
@@ -4292,11 +4292,11 @@ window.ARTICLES = [
     "category": "Fashion",
     "title": "20 Fall Color Combinations That Will Instantly Make Your Outfit Look Regal, Polished, and Expensive",
     "excerpt": "From old-money neutrals to regal jewel tones, these 20 fall color combinations make any outfit look instantly more expensive.",
-    "intro": "The fastest way to look regal this fall is not a bigger budget \u2014 it is the right color combination. Two colors, chosen well, can make a simple coat and trousers look like quiet luxury, while the wrong pairing can flatten even the most expensive pieces. These 20 combinations are the ones stylists return to every autumn: warm neutrals that whisper old money, jewel tones with the history of royalty, earthy pairings from the autumn landscape, and a few unexpected combinations straight off a designer runway. Every pairing works because the colors balance each other \u2014 a rich tone anchored by a calm neutral, or two deep tones sharing the same mood. Try them with pieces you already own, add the right texture and metal, and your fall wardrobe will look polished and expensive.",
+    "intro": "The fastest way to look regal this fall is not a bigger budget — it is the right color combination. Two colors, chosen well, can make a simple coat and trousers look like quiet luxury, while the wrong pairing can flatten even the most expensive pieces. These 20 combinations are the ones stylists return to every autumn: warm neutrals that whisper old money, jewel tones with the history of royalty, earthy pairings from the autumn landscape, and a few unexpected combinations straight off a designer runway. Every pairing works because the colors balance each other — a rich tone anchored by a calm neutral, or two deep tones sharing the same mood. Try them with pieces you already own, add the right texture and metal, and your fall wardrobe will look polished and expensive.",
     "sections": [
       {
         "h": "The \"Old Money\" Neutrals",
-        "text": "Monochromatic and tonal neutrals create a seamless, elongated silhouette that screams quiet luxury. Nothing here shouts \u2014 the wealth is in the restraint, the fabric quality, and the way each tone melts into the next."
+        "text": "Monochromatic and tonal neutrals create a seamless, elongated silhouette that screams quiet luxury. Nothing here shouts — the wealth is in the restraint, the fabric quality, and the way each tone melts into the next."
       },
       {
         "h": "1. Camel & Cream (Winter White)",
@@ -4306,19 +4306,19 @@ window.ARTICLES = [
       },
       {
         "h": "2. Chocolate Brown & Beige",
-        "text": "Dark espresso brown feels softer and richer than harsh black, and pairing it with oatmeal or sand tones creates depth without overpowering the eye. This is the combination for days when you want to look grounded and polished at once \u2014 a chocolate coat over a beige knit, or espresso trousers with a sand-colored sweater, always looks considered.",
+        "text": "Dark espresso brown feels softer and richer than harsh black, and pairing it with oatmeal or sand tones creates depth without overpowering the eye. This is the combination for days when you want to look grounded and polished at once — a chocolate coat over a beige knit, or espresso trousers with a sand-colored sweater, always looks considered.",
         "image": "images/fashion-combo-02.jpg",
         "caption": "Dark espresso brown softened with oatmeal and sand beige tones."
       },
       {
         "h": "3. Charcoal Grey & Ivory",
-        "text": "A cool-toned alternative to camel and cream. Charcoal wool paired with soft ivory silk or cashmere feels sharp, architectural, and refined \u2014 the kind of outfit that looks at home in a boardroom or a gallery opening. Keep the lines clean and let the contrast between the deep grey and the pale ivory do the talking.",
+        "text": "A cool-toned alternative to camel and cream. Charcoal wool paired with soft ivory silk or cashmere feels sharp, architectural, and refined — the kind of outfit that looks at home in a boardroom or a gallery opening. Keep the lines clean and let the contrast between the deep grey and the pale ivory do the talking.",
         "image": "images/fashion-combo-03.jpg",
         "caption": "Charcoal grey wool with soft ivory silk and cashmere."
       },
       {
         "h": "4. Cognac (Tan) & Off-White",
-        "text": "Cognac leather accessories \u2014 bags, boots, belts \u2014 against an all-cream outfit instantly anchor the look and make it look curated. The warm tan breaks up the cream without competing with it, and the leather adds texture and richness. This is one of the easiest ways to make a simple cream outfit look like it was styled by a professional.",
+        "text": "Cognac leather accessories — bags, boots, belts — against an all-cream outfit instantly anchor the look and make it look curated. The warm tan breaks up the cream without competing with it, and the leather adds texture and richness. This is one of the easiest ways to make a simple cream outfit look like it was styled by a professional.",
         "image": "images/fashion-combo-04.jpg",
         "caption": "All-cream outfit anchored with cognac leather accessories."
       },
@@ -4334,7 +4334,7 @@ window.ARTICLES = [
       },
       {
         "h": "6. Burgundy (Oxblood) & Camel",
-        "text": "Perhaps the ultimate fall power combo. The richness of deep wine red balances the classic warmth of camel perfectly \u2014 a burgundy coat over camel trousers, or a camel coat with a burgundy knit underneath. It is confident, warm, and unmistakably autumn, and it flatters almost every skin tone.",
+        "text": "Perhaps the ultimate fall power combo. The richness of deep wine red balances the classic warmth of camel perfectly — a burgundy coat over camel trousers, or a camel coat with a burgundy knit underneath. It is confident, warm, and unmistakably autumn, and it flatters almost every skin tone.",
         "image": "images/fashion-combo-06.jpg",
         "caption": "Deep burgundy oxblood balanced with classic camel."
       },
@@ -4346,13 +4346,13 @@ window.ARTICLES = [
       },
       {
         "h": "8. Navy Blue & Burgundy",
-        "text": "Both are deep, authoritative colors. Together, they create a moody, collegiate-meets-aristocratic aesthetic \u2014 think navy tailoring with a burgundy scarf, or a burgundy coat over a navy dress. The two darks share the same depth, so they never clash; they simply look serious, rich, and expensive.",
+        "text": "Both are deep, authoritative colors. Together, they create a moody, collegiate-meets-aristocratic aesthetic — think navy tailoring with a burgundy scarf, or a burgundy coat over a navy dress. The two darks share the same depth, so they never clash; they simply look serious, rich, and expensive.",
         "image": "images/fashion-combo-08.jpg",
         "caption": "Deep navy blue paired with rich burgundy."
       },
       {
         "h": "9. Plum (Aubergine) & Charcoal Grey",
-        "text": "Deep purple has long been the literal color of royalty. Muting it with slate or charcoal grey keeps it modern and wearable for daytime \u2014 a plum coat over grey trousers, or a grey knit with a plum skirt. The purple gives the outfit its regal character, and the grey keeps it grounded and sophisticated.",
+        "text": "Deep purple has long been the literal color of royalty. Muting it with slate or charcoal grey keeps it modern and wearable for daytime — a plum coat over grey trousers, or a grey knit with a plum skirt. The purple gives the outfit its regal character, and the grey keeps it grounded and sophisticated.",
         "image": "images/fashion-combo-09.jpg",
         "caption": "Royal plum aubergine muted with charcoal grey."
       },
@@ -4364,29 +4364,29 @@ window.ARTICLES = [
       },
       {
         "h": "Rich Earthy Pairings",
-        "text": "Inspired by autumn landscapes, these combinations feel organic, grounded, and timeless \u2014 the colors of falling leaves, forest floors, and harvest fields."
+        "text": "Inspired by autumn landscapes, these combinations feel organic, grounded, and timeless — the colors of falling leaves, forest floors, and harvest fields."
       },
       {
         "h": "11. Olive Green & Cream",
-        "text": "Olive acts like a neutral in the fall. Softening its utilitarian edge with creamy whites makes it look feminine and upscale \u2014 an olive coat over a cream knit, or cream trousers with an olive sweater. The cream lifts the olive out of workwear territory and into quiet luxury.",
+        "text": "Olive acts like a neutral in the fall. Softening its utilitarian edge with creamy whites makes it look feminine and upscale — an olive coat over a cream knit, or cream trousers with an olive sweater. The cream lifts the olive out of workwear territory and into quiet luxury.",
         "image": "images/fashion-combo-11.jpg",
         "caption": "Olive green softened with creamy whites."
       },
       {
         "h": "12. Rust (Terracotta) & Navy Blue",
-        "text": "Opposite on the color wheel, burnt orange and deep navy create a striking, balanced contrast that feels intentional and artistic. A rust sweater with navy trousers, or a navy coat over a terracotta dress, looks like a deliberate color story rather than an accident \u2014 and that intention is exactly what reads as expensive.",
+        "text": "Opposite on the color wheel, burnt orange and deep navy create a striking, balanced contrast that feels intentional and artistic. A rust sweater with navy trousers, or a navy coat over a terracotta dress, looks like a deliberate color story rather than an accident — and that intention is exactly what reads as expensive.",
         "image": "images/fashion-combo-12.jpg",
         "caption": "Burnt rust terracotta in striking contrast with deep navy."
       },
       {
         "h": "13. Mustard / Ochre & Chocolate Brown",
-        "text": "Deep golden-yellow tones bring out the warmth in dark brown, evoking vintage 1970s European luxury. A mustard knit with chocolate trousers, or an ochre scarf against a brown coat, feels rich and nostalgic at once \u2014 the kind of pairing that looks like it belongs in an old photograph from Milan or Paris.",
+        "text": "Deep golden-yellow tones bring out the warmth in dark brown, evoking vintage 1970s European luxury. A mustard knit with chocolate trousers, or an ochre scarf against a brown coat, feels rich and nostalgic at once — the kind of pairing that looks like it belongs in an old photograph from Milan or Paris.",
         "image": "images/fashion-combo-13.jpg",
         "caption": "Deep mustard ochre warming up chocolate brown."
       },
       {
         "h": "14. Forest Green & Cognac",
-        "text": "Reminiscent of British countryside equestrian style \u2014 think tweed, leather riding boots, and heritage coats. Forest green with cognac leather is a pairing built on texture as much as color, and it looks best with natural fabrics: wool, tweed, suede, and polished leather boots.",
+        "text": "Reminiscent of British countryside equestrian style — think tweed, leather riding boots, and heritage coats. Forest green with cognac leather is a pairing built on texture as much as color, and it looks best with natural fabrics: wool, tweed, suede, and polished leather boots.",
         "image": "images/fashion-combo-14.jpg",
         "caption": "Forest green with cognac leather, heritage countryside style."
       },
@@ -4398,29 +4398,29 @@ window.ARTICLES = [
       },
       {
         "h": "Unexpected & High-Fashion Combos",
-        "text": "Pairing soft pastels or muted shades with heavy autumn tones creates an editorial, designer-styled look \u2014 fresh, fashion-forward, and deliberately styled."
+        "text": "Pairing soft pastels or muted shades with heavy autumn tones creates an editorial, designer-styled look — fresh, fashion-forward, and deliberately styled."
       },
       {
         "h": "16. Blush Pink & Burgundy",
-        "text": "Staying within the same color family \u2014 light red and pink with dark red \u2014 creates harmony while keeping the look soft and romantic. A blush blouse under a burgundy coat, or a burgundy skirt with a pale pink knit, feels feminine and expensive without ever looking sweet or saccharine.",
+        "text": "Staying within the same color family — light red and pink with dark red — creates harmony while keeping the look soft and romantic. A blush blouse under a burgundy coat, or a burgundy skirt with a pale pink knit, feels feminine and expensive without ever looking sweet or saccharine.",
         "image": "images/fashion-combo-16.jpg",
         "caption": "Soft blush pink in harmony with deep burgundy."
       },
       {
         "h": "17. Powder Blue & Chocolate Brown",
-        "text": "An underrated luxury pairing. The icy coolness of pale blue makes rich brown look extra decadent \u2014 a powder blue shirt under a chocolate coat, or a blue knit with brown trousers. The contrast between cool and warm is what makes this combination feel so refined and unexpected.",
+        "text": "An underrated luxury pairing. The icy coolness of pale blue makes rich brown look extra decadent — a powder blue shirt under a chocolate coat, or a blue knit with brown trousers. The contrast between cool and warm is what makes this combination feel so refined and unexpected.",
         "image": "images/fashion-combo-17.jpg",
         "caption": "Icy powder blue making chocolate brown look decadent."
       },
       {
         "h": "18. Sage Green & Taupe",
-        "text": "Muted, dusty tones look inherently calming and expensive because they lack harsh synthetic brightness. Sage and taupe together feel soft, serene, and quietly luxurious \u2014 perfect for relaxed tailoring, knit dresses, and oversized coats in natural fabrics.",
+        "text": "Muted, dusty tones look inherently calming and expensive because they lack harsh synthetic brightness. Sage and taupe together feel soft, serene, and quietly luxurious — perfect for relaxed tailoring, knit dresses, and oversized coats in natural fabrics.",
         "image": "images/fashion-combo-18.jpg",
         "caption": "Muted sage green with calming taupe."
       },
       {
         "h": "19. Marigold & Charcoal",
-        "text": "A pop of warm saffron or marigold under a sharp grey blazer adds vibrancy without looking loud. The charcoal gives the marigold structure and the marigold gives the charcoal life \u2014 a combination that works beautifully for the office, where one bright note is all you need.",
+        "text": "A pop of warm saffron or marigold under a sharp grey blazer adds vibrancy without looking loud. The charcoal gives the marigold structure and the marigold gives the charcoal life — a combination that works beautifully for the office, where one bright note is all you need.",
         "image": "images/fashion-combo-19.jpg",
         "caption": "Warm marigold under a sharp charcoal blazer."
       },
@@ -4432,7 +4432,7 @@ window.ARTICLES = [
       },
       {
         "h": "3 Golden Rules to Make Any Color Combo Look Expensive",
-        "text": "The combinations above do the heavy lifting, but three rules decide whether any of them truly looks expensive. First, mix your textures: pair smooth fabrics like silk, satin, and leather with textured ones like ribbed knit, tweed, suede, and wool. Second, stick to the 3-color rule: never wear more than three colors at once, excluding metallics. And third, match your metals to your undertones: warm palettes \u2014 camel, brown, olive, burgundy \u2014 shine with gold, while cool palettes \u2014 charcoal, navy, plum, icy blue \u2014 look sharpest with silver or platinum.",
+        "text": "The combinations above do the heavy lifting, but three rules decide whether any of them truly looks expensive. First, mix your textures: pair smooth fabrics like silk, satin, and leather with textured ones like ribbed knit, tweed, suede, and wool. Second, stick to the 3-color rule: never wear more than three colors at once, excluding metallics. And third, match your metals to your undertones: warm palettes — camel, brown, olive, burgundy — shine with gold, while cool palettes — charcoal, navy, plum, icy blue — look sharpest with silver or platinum.",
         "bullets": [
           "Mix Your Textures: pair smooth fabrics (silk, satin, leather) with textured ones (ribbed knit, tweed, suede, wool).",
           "Stick to the 3-Color Rule: never wear more than three colors at once, excluding metallics like gold and silver.",
@@ -4564,5 +4564,416 @@ window.ARTICLES = [
     "image": "images/fashion-christmas-dress-hero.jpg",
     "date": "Dec 14, 2026",
     "readTime": "8 min read"
+  },
+  {
+    "id": 50,
+    "category": "Fashion",
+    "title": "10 Stunning New Year's Eve Outfits for Women 2026 That Turn Heads",
+    "excerpt": "Gold sequins, black velvet, silver satin and burgundy wrap dresses: ten stunning New Year's Eve outfits for women in 2026, with the shoes, bags and layers that finish every look.",
+    "intro": "If you are searching for New Year's Eve outfits for women that actually turn heads, start with texture. Sequins, velvet, satin and metallics catch candlelight and camera flash in a way plain fabric never will, which is why the best New Year party outfits for women in 2026 are built around one shining piece and calm, expensive-looking styling everywhere else. These ten looks cover every invitation, from a rooftop countdown and a black-tie gala to a house party where you still want to look like the best-dressed woman in the room. Each outfit includes who it suits, which shoes and bag to pair, and how to stay warm on a real December 31 night, so you can choose by dress code first and let the sparkle do the rest.",
+    "image": "images/nye-outfits-01.jpg",
+    "date": "Dec 16, 2026",
+    "readTime": "9 min read",
+    "sections": [
+      {
+        "h": "1. Gold Sequin Mini Dress With Long Sleeves",
+        "text": "A gold sequin mini is the classic New Year's Eve outfit for women for a reason: it reads festive from across the room and photographs like jewelry. Long sleeves balance the short hem, so the dress looks classy rather than costume-like, and they keep you warm between the car and the party. Keep everything else quiet: nude or gold strappy heels, a small hard clutch, and earrings instead of a necklace, because the neckline is already doing the talking. Sleek hair, either a low bun or straight glossy lengths, makes the sequins look expensive.",
+        "bullets": [
+          "Best for: cocktail parties, rooftop countdowns and club nights.",
+          "Suits: hourglass and straight figures; the sleeves flatter arms beautifully.",
+          "Warmth trick: sheer thermal tights in your skin tone disappear in photos."
+        ],
+        "image": "images/nye-outfits-01.jpg",
+        "caption": "A gold sequin mini dress with long sleeves and gold heels for New Year's Eve."
+      },
+      {
+        "h": "2. Black Velvet Gown With an Elegant Slit",
+        "text": "Nothing looks more expensive on December 31 than black velvet. The fabric absorbs light instead of reflecting it, so a floor-length velvet gown with one elegant slit looks regal in person and slimming in every photo. Silver heels and a silver clutch lift the black without fighting it, and a red lip turns the whole look into old Hollywood. This is the outfit to choose when the invitation says black tie, gala or formal, and you want to be remembered as the most elegant woman there rather than the sparkliest.",
+        "bullets": [
+          "Best for: galas, formal dinners and black-tie parties.",
+          "Suits: tall and curvy figures; the slit gives movement and shows the shoe.",
+          "Styling tip: keep jewelry silver and minimal, one statement earring is enough."
+        ],
+        "image": "images/nye-outfits-02.jpg",
+        "caption": "A black velvet floor-length gown with an elegant slit and silver heels."
+      },
+      {
+        "h": "3. Silver Metallic Satin Slip Midi Dress",
+        "text": "Silver is the color of the countdown, and a metallic satin slip midi is the modern way to wear it. The bias cut skims rather than clings, the midi length works with heels or elegant flats, and the liquid shine looks stunning under string lights. Add strappy silver heels, a crystal clutch and soft waves. If the night is cold, a cropped faux-fur jacket in white or grey turns this into a complete winter party outfit without hiding the dress. It is also the easiest look here to rewear for weddings and birthdays all year.",
+        "bullets": [
+          "Best for: cocktail parties, dinner parties and wedding-guest looks.",
+          "Suits: pear and hourglass shapes; bias satin glides over hips.",
+          "Color tip: silver flatters cool skin tones; warm tones can choose champagne."
+        ],
+        "image": "images/nye-outfits-03.jpg",
+        "caption": "A silver metallic satin slip midi dress with strappy silver heels."
+      },
+      {
+        "h": "4. Burgundy Satin Wrap Midi Dress",
+        "text": "Burgundy is the rich, grown-up alternative to red, and a satin wrap midi in wine tones looks luxurious on every skin tone. The wrap waist defines your shape, the V-neckline lengthens the torso, and the midi hem keeps it appropriate for family parties and elegant dinners alike. Gold earrings and nude heels warm the color up, while a cream wrap or long camel coat makes the entrance. If sequins feel like too much but you still want to glow at midnight, this is your dress.",
+        "bullets": [
+          "Best for: family parties, elegant dinners and office celebrations.",
+          "Suits: almost every body type; the adjustable wrap waist is very forgiving.",
+          "Pair with: gold jewelry, nude heels and a small burgundy or gold clutch."
+        ],
+        "image": "images/nye-outfits-04.jpg",
+        "caption": "A burgundy satin wrap midi dress with gold earrings and nude heels."
+      },
+      {
+        "h": "5. Emerald Sequin Jumpsuit With a Gold Belt",
+        "text": "For women who would rather dance than manage a dress all night, an emerald sequin jumpsuit is the answer. Jewel-green sequins look festive without being predictable, the wide leg moves beautifully, and a gold belt marks the waist so the silhouette stays feminine. You get pockets, comfort and full coverage, yet the outfit still sparkles more than most dresses in the room. Finish with gold heels and a sleek ponytail. It is also the warmest option on this list, which matters for outdoor countdowns and fireworks.",
+        "bullets": [
+          "Best for: house parties, dancing and outdoor countdowns.",
+          "Suits: tall and athletic figures; the belt creates a waist on straighter shapes.",
+          "Comfort win: no hem to hold, no straps to adjust, all night."
+        ],
+        "image": "images/nye-outfits-05.jpg",
+        "caption": "An emerald green sequin jumpsuit with a gold belt and heels."
+      },
+      {
+        "h": "6. White Cocktail Dress With Feather Trim",
+        "text": "In a sea of black and gold, a white cocktail dress with feather trim is the outfit everyone remembers. The feathers move when you walk and dance, the white glows under party lights, and silver heels keep the palette icy and expensive. This look photographs beautifully against dark party backgrounds, which is why it is a favorite for New Year's Eve pictures. Keep makeup soft and glowy rather than heavy, and let the dress be the statement. A white faux-fur wrap completes the winter-angel effect on arrival.",
+        "bullets": [
+          "Best for: cocktail parties, photos and fashion-forward crowds.",
+          "Suits: petite figures especially; the feather hem adds playful volume.",
+          "Care tip: choose feathers only on the hem so the dress stays easy to sit in."
+        ],
+        "image": "images/nye-outfits-06.jpg",
+        "caption": "A white cocktail dress with feather trim and silver heels."
+      },
+      {
+        "h": "7. Red Satin Column Gown With a Draped Neckline",
+        "text": "A red satin column gown is pure confidence. The long, clean line makes you look taller, the draped neckline frames the face, and true red is the color cameras love most at midnight. Gold clutch, gold heels and simple gold hoops are all the accessories this dress needs. Because the silhouette is so simple, fit is everything: the gown should skim, not squeeze, and a small train or back slit helps you walk and dance. Choose this when you want the room to notice you the moment you arrive.",
+        "bullets": [
+          "Best for: galas, formal parties and red-carpet style entrances.",
+          "Suits: tall, hourglass and column figures.",
+          "Beauty pairing: classic red lip or nude gloss, never both bold eye and bold lip."
+        ],
+        "image": "images/nye-outfits-07.jpg",
+        "caption": "A red satin column gown with a draped neckline and gold clutch."
+      },
+      {
+        "h": "8. Deep Purple Tulle Midi Dress",
+        "text": "Purple is the underrated jewel tone of New Year's Eve, and a deep violet tulle midi looks romantic, festive and different from every black dress in the room. Layers of tulle give movement and a princess silhouette without a full ballgown, while a sparkling bodice keeps it party-ready. Silver heels and crystal earrings brighten the deep color. This is a wonderful choice for women who love feminine dresses and want color that flatters both warm and cool skin tones in evening light.",
+        "bullets": [
+          "Best for: cocktail parties, romantic dinners and winter weddings.",
+          "Suits: pear shapes; volume in the skirt balances the shoulders.",
+          "Styling tip: a fitted bodice is key so tulle looks elegant, not costume-like."
+        ],
+        "image": "images/nye-outfits-08.jpg",
+        "caption": "A deep purple tulle midi dress with a sparkling bodice."
+      },
+      {
+        "h": "9. Champagne Fringe Flapper Dress",
+        "text": "Channel the original party decade with a champagne fringe dress inspired by the 1920s. Every step and dance move sets the fringe swinging, which makes this the most fun outfit on the list and a guaranteed conversation starter. T-strap heels, a beaded clutch and soft finger-wave inspired hair complete the Gatsby mood without turning it into a costume. Champagne tones flatter warm skin beautifully and look softer than bright gold in photos. If your party has a theme or a dance floor, this is the dress.",
+        "bullets": [
+          "Best for: themed parties, dancing and Gatsby-style celebrations.",
+          "Suits: straight and athletic figures; fringe adds movement and curves.",
+          "Keep it classy: modern makeup and simple jewelry stop it looking like fancy dress."
+        ],
+        "image": "images/nye-outfits-09.jpg",
+        "caption": "A champagne gold fringe flapper-style cocktail dress with T-strap heels."
+      },
+      {
+        "h": "10. Navy Sequin Blazer Dress",
+        "text": "A navy sequin blazer dress is the power outfit of New Year's Eve. The tailored shoulders and lapels look sharp and expensive, the sequins make it unmistakably a party piece, and navy is softer and more original than black. Black pointed heels, a black clutch and a sleek low ponytail keep the look polished. It works for office parties that turn into countdowns, rooftop bars and any venue where you want to look like you own the room. Buttoned up it is elegant; with a camisole underneath it becomes more relaxed.",
+        "bullets": [
+          "Best for: office parties, rooftop bars and smart venues.",
+          "Suits: hourglass and straight figures; tailoring defines the waist.",
+          "Warmth win: sleeves and structure make it one of the warmest party dresses."
+        ],
+        "image": "images/nye-outfits-10.jpg",
+        "caption": "A navy blue sequin blazer dress with black heels and clutch."
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "category": "Fashion",
+    "title": "Sequin Tops and Trousers: 7 Chic New Year Party Outfit Ideas",
+    "excerpt": "Silver sequin tops with black wide-leg trousers, gold camisoles with cream tailoring and emerald sparkle with white pants: seven chic New Year party outfit ideas built on sequin tops and trousers.",
+    "intro": "The smartest New Year party outfit ideas for women in 2026 are not dresses at all. A sequin top with tailored trousers gives you all the sparkle of a party dress with the comfort, warmth and rewear value of separates, and it looks effortlessly chic in photos. Stylists love the formula because you can tune it to any dress code: silver sequins with black wide-leg trousers for a cocktail bar, a gold camisole with cream tailoring for an elegant dinner, or emerald sparkle with white pants for a fresh, fashion-forward countdown look. These seven combinations show exactly which trousers, shoes and bags make a sequin top look expensive, so you can build a New Year's Eve outfit you will wear again long after January.",
+    "image": "images/sequin-trousers-01.jpg",
+    "date": "Dec 16, 2026",
+    "readTime": "7 min read",
+    "sections": [
+      {
+        "h": "1. Silver Sequin Top With Black Wide-Leg Trousers",
+        "text": "This is the foolproof formula. A silver sequin top does all the festive work, while black wide-leg trousers keep the outfit grounded, elegant and slimming. The wide leg balances the shine on top and moves beautifully when you walk or dance. Pointed black or silver heels peek out from under the hem, and a small black clutch finishes it. Tuck the top in fully or do a front tuck to show the waistband. If you buy one New Year party outfit this year, make it this one, because both pieces work separately all year.",
+        "bullets": [
+          "Best for: cocktail bars, house parties and dinner celebrations.",
+          "Suits: every body type; wide-leg trousers lengthen the legs with heels.",
+          "Fit tip: trousers should almost touch the floor over your heels."
+        ],
+        "image": "images/sequin-trousers-01.jpg",
+        "caption": "A silver sequin top with black wide-leg trousers and pointed heels."
+      },
+      {
+        "h": "2. Gold Sequin Camisole With Cream Tailored Trousers",
+        "text": "Gold and cream is the softest, most expensive-looking color combination for New Year's Eve. A gold sequin camisole glows against cream tailored trousers, and the light palette stands out in a room full of black outfits. Nude heels keep the leg line long, and delicate gold jewelry echoes the top without competing. On a cold night, throw a cream blazer or long camel coat over your shoulders for arrival photos. This outfit suits women who want sparkle that feels elegant and feminine rather than loud.",
+        "bullets": [
+          "Best for: elegant dinners, hotel parties and photos.",
+          "Suits: warm skin tones especially; gold brings out golden undertones.",
+          "Layer tip: a cream blazer over the camisole makes it office-party ready."
+        ],
+        "image": "images/sequin-trousers-02.jpg",
+        "caption": "A gold sequin camisole top with cream tailored trousers."
+      },
+      {
+        "h": "3. Black Sequin Top With Faux-Leather Trousers",
+        "text": "Black on black with two different textures is the cool-girl New Year outfit. A black sequin top sparkles under party lights while faux-leather trousers add edge and structure, so the look feels fashion-forward rather than plain. Silver heels and silver earrings are the contrast that makes it pop. Keep makeup a little stronger here, a smoky eye or red lip, because the outfit can handle it. This combination is also wonderfully warm and comfortable for a long night of standing, dancing and countdown crowds.",
+        "bullets": [
+          "Best for: club nights, rooftop parties and edgy venues.",
+          "Suits: hourglass and straight figures; leather trousers smooth the silhouette.",
+          "Texture rule: matte trousers with shiny top always looks intentional."
+        ],
+        "image": "images/sequin-trousers-03.jpg",
+        "caption": "A black sequin top with black faux-leather trousers and silver heels."
+      },
+      {
+        "h": "4. Emerald Sequin Top With White Wide-Leg Trousers",
+        "text": "Emerald and white is fresh, jewel-toned and unforgettable. The deep green sequins look rich against crisp white wide-leg trousers, and gold heels and clutch warm the combination up. White trousers in winter are a stylist secret: they look expensive, photograph beautifully against dark party backgrounds, and make every color on top look richer. Choose trousers in a heavier crepe so they hang smoothly and stay warm. This is the outfit for women who want color at midnight without wearing a dress.",
+        "bullets": [
+          "Best for: house parties, dinner parties and fashion crowds.",
+          "Suits: pear and hourglass shapes; the bright trousers balance sparkle on top.",
+          "Care tip: choose lined white trousers so they stay opaque under flash."
+        ],
+        "image": "images/sequin-trousers-04.jpg",
+        "caption": "An emerald green sequin top with white wide-leg trousers."
+      },
+      {
+        "h": "5. Burgundy Sequin Top With Black Satin Trousers",
+        "text": "Burgundy sequins are the grown-up sparkle: deep, wine-toned and flattering on every skin tone. Paired with black satin trousers, the outfit has two soft shines that look luxurious together, especially in candlelight. A gold clutch and gold heels add warmth, and loose waves keep it romantic. Satin trousers drape like a skirt but let you move, sit and dance freely, which makes this a perfect dinner-party outfit. If red feels too bright and black feels too plain, burgundy is your middle ground.",
+        "bullets": [
+          "Best for: candlelit dinners, family parties and elegant venues.",
+          "Suits: all skin tones; burgundy is universally flattering in evening light.",
+          "Pair with: gold accessories, never silver, to keep the warmth."
+        ],
+        "image": "images/sequin-trousers-05.jpg",
+        "caption": "A burgundy sequin top with black satin trousers and a gold clutch."
+      },
+      {
+        "h": "6. Rose Gold Sequin Top With Ivory Trousers",
+        "text": "Rose gold is the romantic metallic, softer than yellow gold and warmer than silver. A rose gold sequin top with ivory tailored trousers creates a glowing, feminine New Year outfit that looks stunning in photos and suits women who find bright gold too much. Nude heels and pearl or rose-gold earrings keep the palette harmonious. The light trousers make the whole look feel fresh and expensive, and both pieces rewear easily for birthdays, dinners and wedding events through the year.",
+        "bullets": [
+          "Best for: romantic dinners, house parties and photos.",
+          "Suits: fair to medium skin tones; rose gold adds a healthy glow.",
+          "Makeup pairing: rosy blush and nude-pink lip echo the top beautifully."
+        ],
+        "image": "images/sequin-trousers-06.jpg",
+        "caption": "A rose gold sequin top with ivory tailored trousers."
+      },
+      {
+        "h": "7. Navy Sequin Top With Charcoal Tailored Trousers",
+        "text": "Navy sequins with charcoal trousers is the understated, expensive-looking option for women who love dark colors but want something more original than black. The blue sparkle reads almost like a night sky, and charcoal tailoring keeps it sharp and modern. Silver heels and a silver clutch brighten the deep tones, while a sleek bun shows off statement earrings. This outfit moves easily from an office celebration to a midnight countdown, and the trousers will become a workwear staple long after the party.",
+        "bullets": [
+          "Best for: office parties, smart bars and elegant countdowns.",
+          "Suits: straight and hourglass figures; tailoring defines the waist.",
+          "Styling tip: silver accessories lift navy better than gold."
+        ],
+        "image": "images/sequin-trousers-07.jpg",
+        "caption": "A navy sequin top with charcoal grey tailored trousers."
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "category": "Fashion",
+    "title": "Velvet and Satin New Year's Eve Dresses in Burgundy, Gold and Purple",
+    "excerpt": "Burgundy velvet midis, gold satin slip gowns and deep purple wrap dresses: the most elegant velvet and satin New Year's Eve dresses for 2026 in rich jewel tones.",
+    "intro": "The most elegant New Year's Eve dresses for 2026 are not covered in sequins. Velvet and satin in deep jewel tones, burgundy, gold and purple, look richer, feel warmer and photograph more luxuriously than all-over sparkle, which is why stylists reach for them when the invitation says elegant. Velvet absorbs candlelight for a soft, regal glow, while satin reflects it in a liquid shine that moves with you. These six dresses show how to wear both fabrics in the three colors that flatter almost every woman in evening light, with the shoes, bags and jewelry that complete each look for galas, dinners and midnight countdowns.",
+    "image": "images/velvet-satin-01.jpg",
+    "date": "Dec 16, 2026",
+    "readTime": "7 min read",
+    "sections": [
+      {
+        "h": "1. Burgundy Velvet Midi Dress With Long Sleeves",
+        "text": "A burgundy velvet midi with long sleeves is the warmest elegant dress you can wear on December 31. The deep wine color looks regal in candlelight, the velvet pile gives a soft glow no other fabric can copy, and sleeves mean you are comfortable while everyone else hunts for a wrap. Gold heels and gold earrings warm the burgundy beautifully. The midi length works for family parties, elegant dinners and winter weddings alike, so this dress earns its place in your wardrobe far beyond one night.",
+        "bullets": [
+          "Best for: family parties, dinners and winter weddings.",
+          "Suits: every body type; velvet with a defined waist is very forgiving.",
+          "Warmth win: long sleeves plus midi hem is the cosiest party combination."
+        ],
+        "image": "images/velvet-satin-01.jpg",
+        "caption": "A burgundy velvet midi dress with long sleeves and gold heels."
+      },
+      {
+        "h": "2. Gold Satin Slip Gown With a Cowl Neckline",
+        "text": "A gold satin slip gown is liquid light. The bias cut drapes over the body, the cowl neckline frames the face softly, and the metallic gold shine makes you glow in every midnight photo. Keep accessories minimal: gold strappy heels, a small clutch and delicate earrings, because the fabric is the jewelry. If the venue is cold, a cream faux-fur wrap over the shoulders looks intentional and luxurious. This is the dress for women who want red-carpet elegance without a single sequin.",
+        "bullets": [
+          "Best for: galas, formal dinners and hotel ballrooms.",
+          "Suits: hourglass and column figures; bias satin follows your shape.",
+          "Fit tip: satin shows every line, so choose smooth underwear or a slip."
+        ],
+        "image": "images/velvet-satin-02.jpg",
+        "caption": "A gold satin slip gown with a draped cowl neckline."
+      },
+      {
+        "h": "3. Deep Purple Velvet Wrap Dress",
+        "text": "Purple velvet is the most underrated party fabric. The deep violet pile shifts between plum and royal purple as you move, and the wrap silhouette defines the waist while the V-neckline lengthens the torso. Silver earrings and silver heels brighten the dark color, and a silver clutch ties it together. Purple flatters both warm and cool skin tones in evening light, and it stands out gracefully in a room of black and gold dresses. Choose this when you want color that feels regal rather than bright.",
+        "bullets": [
+          "Best for: cocktail parties, romantic dinners and elegant venues.",
+          "Suits: pear and hourglass shapes; the wrap waist is adjustable and flattering.",
+          "Color pairing: silver accessories keep purple cool and expensive."
+        ],
+        "image": "images/velvet-satin-03.jpg",
+        "caption": "A deep purple velvet wrap dress with silver earrings."
+      },
+      {
+        "h": "4. Burgundy Satin One-Shoulder Column Dress",
+        "text": "One shoulder, one long clean line, one rich color: a burgundy satin column dress is modern minimalism at its most elegant. The asymmetric neckline draws the eye up to your face, the column skirt makes you look taller, and burgundy satin has a deep shine that looks expensive in flash photography. Gold clutch, gold heels and a single statement earring on the bare-shoulder side complete it. Hair swept to one side shows off the neckline. This is the dress for gallery parties, smart restaurants and fashion-forward crowds.",
+        "bullets": [
+          "Best for: smart venues, gallery parties and elegant countdowns.",
+          "Suits: tall and column figures; the long line elongates.",
+          "Styling tip: skip the necklace, the neckline is the feature."
+        ],
+        "image": "images/velvet-satin-04.jpg",
+        "caption": "A burgundy satin column dress with a one-shoulder neckline."
+      },
+      {
+        "h": "5. Gold Velvet Mini Dress With Puff Sleeves",
+        "text": "Gold velvet is softer and richer than gold sequins, and a mini dress with puff sleeves turns it into a playful, fashion-forward party look. The sleeves balance the short hem so the dress stays classy, and the velvet pile glows warmly under party lights. Black heels and a black clutch ground the gold, while a sleek ponytail keeps the silhouette clean. This is a wonderful choice for younger parties, rooftop bars and any night where you plan to dance until the countdown and beyond.",
+        "bullets": [
+          "Best for: rooftop bars, club nights and dancing.",
+          "Suits: petite and straight figures; puff sleeves add shape on top.",
+          "Balance rule: short hem plus covered arms always looks intentional."
+        ],
+        "image": "images/velvet-satin-05.jpg",
+        "caption": "A gold velvet mini dress with puff sleeves and black heels."
+      },
+      {
+        "h": "6. Deep Purple Satin Midi Dress With a Wrap Waist",
+        "text": "A deep purple satin midi combines the two best things about party dressing: jewel color and liquid shine. The wrap waist defines your shape, the midi hem keeps it elegant for dinners and family parties, and the satin moves beautifully when you walk. A gold clutch and gold heels warm the purple, while soft waves keep it romantic. Because the color is deep rather than bright, this dress rewears perfectly for winter weddings, birthdays and anniversary dinners all season.",
+        "bullets": [
+          "Best for: dinners, family parties and winter weddings.",
+          "Suits: hourglass and pear shapes; the wrap waist highlights the middle.",
+          "Rewear value: one of the most versatile dresses in this guide."
+        ],
+        "image": "images/velvet-satin-06.jpg",
+        "caption": "A deep purple satin midi dress with a wrap waist and gold clutch."
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "category": "Fashion",
+    "title": "What to Wear on New Year's Eve: 10 Elegant Outfits for Every Party",
+    "excerpt": "Rooftop countdowns, house parties, galas and candlelit dinners: exactly what to wear on New Year's Eve for every kind of party, with ten elegant outfits matched to the invitation.",
+    "intro": "Deciding what to wear on New Year's Eve is really one question: what kind of party is it? A rooftop countdown, a cosy house party, a black-tie gala and a candlelit dinner each need a different outfit, and the women who look best dressed on December 31 are the ones who matched their look to the invitation instead of just choosing the sparkliest dress. This guide walks through ten elegant New Year's Eve outfits by party type, from a black sequin dress for city lights to a cream knit dress for a family gathering, with the shoes, layers and bags that make each one work in real winter weather. Find your invitation below and you will know exactly what to wear.",
+    "image": "images/what-to-wear-nye-10.jpg",
+    "date": "Dec 16, 2026",
+    "readTime": "9 min read",
+    "sections": [
+      {
+        "h": "1. Rooftop Party: Black Sequin Cocktail Dress",
+        "text": "Rooftop countdowns mean city lights, cold air and photos against the skyline, so a black sequin cocktail dress is perfect: it sparkles against the dark background and never looks overdressed. Add a cropped faux-fur jacket for the outdoor moments, strappy heels you can stand in for hours, and a clutch with a wrist strap so your hands are free for a glass at midnight. Keep hair sleek, because rooftop wind ruins loose curls. This is the classic New Year's Eve outfit for a reason.",
+        "bullets": [
+          "Best for: rooftop bars, skyline parties and outdoor countdowns.",
+          "Layer: cropped faux-fur jacket, warm without hiding the dress.",
+          "Shoe tip: block heels are safer than stilettos on rooftop decking."
+        ],
+        "image": "images/what-to-wear-nye-01.jpg",
+        "caption": "A black sequin cocktail dress at a rooftop New Year's Eve party."
+      },
+      {
+        "h": "2. House Party: Cream Sweater With a Satin Midi Skirt",
+        "text": "For a house party, comfort is elegance. A soft cream sweater with a champagne satin midi skirt looks festive, feels cosy on a sofa, and lets you eat, sit and dance without adjusting anything. The satin skirt brings the party shine while the knit keeps it relaxed and warm. Add gold earrings, heeled ankle boots or elegant flats, and a red lip to lift the neutral palette. This is what to wear on New Year's Eve when the invitation is at a friend's home and you still want to look like you made an effort.",
+        "bullets": [
+          "Best for: house parties and relaxed gatherings.",
+          "Suits: every body type; tuck the sweater front to show the waist.",
+          "Color tip: cream and champagne together always look expensive."
+        ],
+        "image": "images/what-to-wear-nye-02.jpg",
+        "caption": "A cream sweater with a champagne satin midi skirt at a house party."
+      },
+      {
+        "h": "3. Gala: Champagne Floor-Length Gown",
+        "text": "When the invitation says gala or black tie, only a floor-length gown will do. Champagne with a sparkling bodice is the most flattering gala color: softer than gold, warmer than silver, and glowing in ballroom light. Keep jewelry classic, diamond-style earrings and a small clutch, and choose heels you can genuinely walk in, because gowns plus stairs plus champagne is a combination to respect. A long coat or faux-fur wrap for arrival completes the entrance. This is your red-carpet moment of the year, enjoy it.",
+        "bullets": [
+          "Best for: galas, balls and black-tie celebrations.",
+          "Suits: tall and hourglass figures; a defined waist flatters most shapes.",
+          "Fit tip: hem should skim the floor over your heels, not pool."
+        ],
+        "image": "images/what-to-wear-nye-03.jpg",
+        "caption": "A champagne floor-length gala gown with a sparkling bodice."
+      },
+      {
+        "h": "4. Dinner Party: Burgundy Midi Dress",
+        "text": "A candlelit dinner party calls for rich color and a dress you can sit in comfortably for hours. A burgundy midi is perfect: the wine tone glows in candlelight, the midi length looks elegant at the table, and sleeves or a wrap keep you warm between courses. Gold earrings and nude heels finish it, and because burgundy is deep rather than bright, it photographs beautifully across a dinner table. This is the outfit that earns compliments from the host and looks right in every group photo.",
+        "bullets": [
+          "Best for: dinner parties and elegant restaurant celebrations.",
+          "Suits: all body types; choose a wrap or fit-and-flare shape for comfort.",
+          "Table tip: avoid long dangling sleeves that dip into plates and glasses."
+        ],
+        "image": "images/what-to-wear-nye-04.jpg",
+        "caption": "A burgundy midi dress at an elegant candlelit dinner party."
+      },
+      {
+        "h": "5. Club Night: Silver Sequin Mini Dress",
+        "text": "For a club or late-night party, a silver sequin mini dress is the uniform for good reason: it catches every light, moves with the music and looks incredible in flash photos. Balance the short hem with long sleeves or a higher neckline so the look stays classy, and choose block heels or heeled boots you can dance in until 2 a.m. A crossbody mini bag keeps your hands free and your phone safe. Sleek hair and glossy makeup complete the midnight look.",
+        "bullets": [
+          "Best for: clubs, late parties and dancing until late.",
+          "Suits: petite and straight figures; sequins add curves and shine.",
+          "Bag tip: crossbody beats clutch when the dance floor is crowded."
+        ],
+        "image": "images/what-to-wear-nye-05.jpg",
+        "caption": "A silver sequin mini dress under glamorous party lights."
+      },
+      {
+        "h": "6. Office Party: Tailored Blazer Dress",
+        "text": "An office New Year's party needs polish first and sparkle second. A tailored black blazer dress is sharp, appropriate and still unmistakably festive, especially with silver heels and statement earrings. The structure flatters every figure, the length is safe for sitting and standing with colleagues, and you can go straight from desk to countdown with just a lipstick change. If your office is creative, choose the blazer dress in navy sequins instead. Either way, you will look like the most put-together woman in the room.",
+        "bullets": [
+          "Best for: office celebrations and smart work parties.",
+          "Suits: hourglass and straight figures; tailoring defines the waist.",
+          "Desk-to-party trick: swap flats for heels and add earrings at 6 p.m."
+        ],
+        "image": "images/what-to-wear-nye-06.jpg",
+        "caption": "A tailored black blazer dress at a polished office party."
+      },
+      {
+        "h": "7. Outdoor Countdown: Long Coat Over a Sparkling Dress",
+        "text": "Watching fireworks or a public countdown outdoors means your coat is half the outfit, so make it beautiful. A long camel coat over a sparkling dress looks expensive, keeps you genuinely warm, and reveals the party dress the moment you step inside. Add heeled boots instead of stilettos for cold pavements, thermal tights, and gloves you can remove for photos. Camel over gold or black sparkle is a classic combination that looks like a fashion editorial on a snowy street.",
+        "bullets": [
+          "Best for: fireworks, public countdowns and snowy city nights.",
+          "Layer rule: the coat should be as elegant as the dress under it.",
+          "Shoe tip: heeled ankle boots beat stilettos on cold streets."
+        ],
+        "image": "images/what-to-wear-nye-07.jpg",
+        "caption": "A long camel coat over a sparkling dress on a snowy city street."
+      },
+      {
+        "h": "8. Cocktail Bar: Emerald Satin Dress",
+        "text": "A chic cocktail bar calls for jewel color and a silhouette that looks good seated on a bar stool. An emerald satin cocktail dress is rich, flattering and different from the black dresses around you, and the satin shine glows in low bar lighting. Gold heels and a gold clutch warm the green, and soft waves keep it glamorous. Choose a length that stays elegant when you sit, around the knee or just below, and a neckline you do not have to adjust all night.",
+        "bullets": [
+          "Best for: cocktail bars, hotel lounges and smart dates.",
+          "Suits: hourglass and pear shapes; satin drapes beautifully.",
+          "Seated tip: test the hem sitting down before you leave home."
+        ],
+        "image": "images/what-to-wear-nye-08.jpg",
+        "caption": "An emerald green satin cocktail dress at a chic cocktail bar."
+      },
+      {
+        "h": "9. Family Gathering: Cream Knit Midi Dress",
+        "text": "A family New Year gathering wants warmth, elegance and a dress you can hug, cook and play with children in. A cream knit midi dress is soft, flattering and quietly luxurious, especially with gold earrings and heeled boots. The knit fabric skims rather than clings, the midi length is practical, and cream looks fresh and expensive in family photos. Add a red lip or gold jewelry so it still feels like a celebration, not just a cosy day at home.",
+        "bullets": [
+          "Best for: family gatherings and home celebrations.",
+          "Suits: every body type; choose a belted knit to define the waist.",
+          "Photo tip: cream glows in warm indoor light and flatters all skin tones."
+        ],
+        "image": "images/what-to-wear-nye-09.jpg",
+        "caption": "A cream knit midi dress at a warm family New Year gathering."
+      },
+      {
+        "h": "10. Midnight Countdown: Gold Sequin Dress and Confetti",
+        "text": "If there is one moment to dress for, it is midnight itself: confetti falling, glasses raised, cameras flashing. A gold sequin dress is made for that photograph. It sparkles in every light, suits the celebration, and looks joyful rather than formal. Choose a length you can dance and hug in, heels you trust, and hair that survives the countdown. When the clock strikes twelve and the confetti falls, you will be the woman in gold at the center of the picture, exactly as New Year's Eve should look.",
+        "bullets": [
+          "Best for: countdown parties, photos and dancing at midnight.",
+          "Suits: hourglass and straight figures; gold flatters warm skin tones.",
+          "Photo tip: gold sequins plus flash equals the best party pictures."
+        ],
+        "image": "images/what-to-wear-nye-10.jpg",
+        "caption": "A gold sequin dress celebrating the midnight countdown with confetti."
+      }
+    ]
   }
 ];
