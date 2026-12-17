@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (45 articles, 5 per category).
+/* Aurelia Luxe — article data (57 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -4973,6 +4973,406 @@ window.ARTICLES = [
         ],
         "image": "images/what-to-wear-nye-10.jpg",
         "caption": "A gold sequin dress celebrating the midnight countdown with confetti."
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "category": "Wedding Dress",
+    "title": "Winter Wedding Guest Dresses 2026: 8 Elegant Velvet and Satin Looks for Women",
+    "excerpt": "Burgundy velvet, emerald satin, navy velvet and jewel-tone gowns: eight elegant winter wedding guest dresses for women in 2026, with shoes, layers and dress-code tips for December to February weddings.",
+    "intro": "Searching for winter wedding guest dresses that look elegant and keep you warm? The best winter wedding guest dresses for women in 2026 use rich fabrics like velvet and satin in deep jewel tones: burgundy, emerald, navy, plum and chocolate brown. These colors photograph beautifully in candlelight, suit formal and cocktail dress codes, and never compete with the bride. Below are eight winter wedding guest outfit ideas for every invitation, from a black-tie ballroom to a snowy church ceremony, each with the shoes, coat and jewelry that finish the look without freezing on the way in.",
+    "image": "images/wedding-guest-01.jpg",
+    "date": "Dec 17, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Burgundy Velvet Wrap Midi Dress",
+        "text": "A burgundy velvet wrap midi is the safest and most flattering winter wedding guest dress of 2026. Velvet catches candlelight softly, the wrap waist defines your shape, and long sleeves solve the cold-weather problem in one piece. Pair it with gold block heels you can stand in for hours, a small gold clutch and drop earrings. Burgundy reads festive without looking like a Christmas costume, which is exactly the balance a December wedding asks for.",
+        "bullets": [
+          "Best for: cocktail and semi-formal winter weddings.",
+          "Suits: hourglass, pear and straight figures; the wrap flatters every waist.",
+          "Warmth trick: a long camel or black wool coat over the top looks deliberate, not hidden."
+        ],
+        "image": "images/wedding-guest-01.jpg",
+        "caption": "A burgundy velvet wrap midi dress with gold heels at a winter wedding."
+      },
+      {
+        "h": "2. Emerald Satin Cowl-Neck Maxi Dress",
+        "text": "Emerald satin is made for winter evenings. The cowl neckline drapes elegantly, the maxi length suits formal dress codes, and the deep green glows against warm indoor lighting and flash photography. Wear your hair up or in soft waves so the neckline stays visible, add gold strappy heels and keep jewelry minimal. If the invitation says black tie or formal, this emerald gown is the winter wedding guest dress that looks expensive from across the room.",
+        "bullets": [
+          "Best for: black-tie and formal evening weddings.",
+          "Suits: tall and hourglass figures; bias satin skims beautifully.",
+          "Avoid: pale shades near white, which can look bridal in photos."
+        ],
+        "image": "images/wedding-guest-02.jpg",
+        "caption": "An emerald satin cowl-neck maxi dress at a winter wedding reception."
+      },
+      {
+        "h": "3. Navy Velvet A-Line Midi With Knee-High Boots",
+        "text": "Navy velvet is the calm, elegant alternative to red and green, and an A-line midi shape is comfortable from ceremony to last dance. Knee-high boots are the smart winter move: they keep legs warm on icy pavements, look polished under a midi hem, and save you from sinking stilettos on wet grass. Add a structured clutch and silver earrings. This is the winter wedding guest outfit for a church ceremony or a daytime celebration where you still want to look dressed up.",
+        "bullets": [
+          "Best for: church ceremonies and daytime winter weddings.",
+          "Suits: pear and apple figures; A-line balances hips gracefully.",
+          "Shoe tip: closed-toe block heels or heeled boots beat thin stilettos in winter."
+        ],
+        "image": "images/wedding-guest-03.jpg",
+        "caption": "A navy velvet A-line midi dress with knee-high boots at a snowy wedding."
+      },
+      {
+        "h": "4. Black Sequin Long-Sleeve Midi Dress",
+        "text": "Black sequins bring the party, while the dark color and long sleeves keep the dress wedding-appropriate. A sequin midi reflects dance-floor light in every photo and needs almost no jewelry: small studs, a champagne clutch and black pointed heels are enough. Choose a fit that skims rather than clings, and let the sparkle do the talking. For a New Year or holiday-season wedding, this is the guest dress that feels celebratory without stealing focus from the couple.",
+        "bullets": [
+          "Best for: holiday and New Year weddings, evening receptions.",
+          "Suits: straight and hourglass figures; long sleeves flatter arms.",
+          "Styling: keep hair sleek so sequins stay the statement."
+        ],
+        "image": "images/wedding-guest-04.jpg",
+        "caption": "A black sequin long-sleeve midi dress for a formal winter wedding."
+      },
+      {
+        "h": "5. Deep Plum Satin Wrap Gown",
+        "text": "Plum is burgundy's sophisticated sister and one of the strongest winter colors of 2026. A plum satin wrap gown with gold jewelry looks regal in a ballroom and photographs richly against winter decor. The wrap silhouette adjusts to your body, so it is comfortable through dinner and dancing. Add gold heels, a deep berry lip and soft waves. If you want a jewel tone that feels fresh rather than expected, plum is the winter wedding guest dress color to choose this season.",
+        "bullets": [
+          "Best for: formal and black-tie optional weddings.",
+          "Suits: every body type; wrap styles are universally flattering.",
+          "Color tip: plum pairs best with gold, not silver."
+        ],
+        "image": "images/wedding-guest-05.jpg",
+        "caption": "A deep plum satin wrap gown with gold jewelry at a winter wedding."
+      },
+      {
+        "h": "6. Forest Green Velvet Jumpsuit",
+        "text": "Not a dress person? A forest green velvet jumpsuit is the modern winter wedding guest outfit. Velvet makes it formal, the wide leg moves beautifully, and you will be warmer and more comfortable than in a short dress. Style it with gold heels, a metallic clutch and statement earrings. Jumpsuits are fully accepted at cocktail and semi-formal weddings now, and deep green keeps the look seasonal and elegant rather than casual.",
+        "bullets": [
+          "Best for: cocktail, semi-formal and modern city weddings.",
+          "Suits: tall and straight figures; wide legs elongate.",
+          "Fit tip: the waist should sit at your natural waist, never lower."
+        ],
+        "image": "images/wedding-guest-06.jpg",
+        "caption": "A forest green velvet jumpsuit as an elegant winter wedding guest look."
+      },
+      {
+        "h": "7. Chocolate Brown Velvet Maxi Dress",
+        "text": "Chocolate brown is the new black for winter 2026, and a chocolate velvet maxi dress proves why. It is softer than black, richer on camera, and pairs beautifully with gold jewelry and warm makeup. Long sleeves or a wrap bodice keep it wedding-appropriate, while the maxi length handles formal dress codes. Add a cream faux-fur stole for arrival photos. This is the understated, expensive-looking choice for women who prefer quiet elegance over sparkle.",
+        "bullets": [
+          "Best for: formal, semi-formal and evening weddings.",
+          "Suits: all skin tones; chocolate warms every complexion.",
+          "Layer: cream or camel faux fur looks luxurious over brown velvet."
+        ],
+        "image": "images/wedding-guest-07.jpg",
+        "caption": "A chocolate brown velvet maxi dress at a warm winter wedding reception."
+      },
+      {
+        "h": "8. Sapphire Satin Midi With a Faux Fur Stole",
+        "text": "Sapphire blue satin with a faux fur stole is pure winter glamour. The jewel-blue dress stands out in a sea of black, and the stole is both your warmth layer and your statement accessory for arrival and outdoor photos. Silver heels and crystal earrings complete the icy, elegant palette. Plan your coat as part of the outfit, not an afterthought: at a winter wedding, the layer everyone sees first should look as intentional as the dress underneath.",
+        "bullets": [
+          "Best for: evening, cocktail and winter wonderland weddings.",
+          "Suits: hourglass and pear figures; satin midi skims hips.",
+          "Photo tip: jewel tones glow under warm indoor lighting."
+        ],
+        "image": "images/wedding-guest-08.jpg",
+        "caption": "A sapphire blue satin midi dress with a faux fur stole at a snowy wedding."
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "category": "Hair Tips",
+    "title": "Holiday Party Hairstyles 2026: 8 Easy Velvet Bow, Sleek Bun and Soft Wave Ideas",
+    "excerpt": "Velvet bows, sleek low buns, half-up half-down styles and Hollywood waves: eight easy holiday party hairstyles for women in 2026 that take fifteen minutes and last all night.",
+    "intro": "Looking for easy holiday party hairstyles that look expensive but take fifteen minutes? In 2026 the biggest party hair trends are velvet bows, half-up half-down styles, sleek low buns and soft Hollywood waves. These eight holiday hairstyles for women work for office parties, Christmas dinners and New Year's Eve, suit beginners, and last all night with two simple tricks: style on second-day hair, and match the hairstyle to your neckline, updos for high necks and waves for strapless dresses. Here is exactly how to do each look at home.",
+    "image": "images/holiday-hair-02.jpg",
+    "date": "Dec 17, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Sleek Low Bun",
+        "text": "The sleek low bun is the most elegant holiday party hairstyle and suits almost every outfit, from velvet dresses to sequin tops. Part your hair in the center, smooth it back with a little gel or hair oil, twist into a low bun at the nape and pin. It shows off earrings and necklines, survives dancing, and looks polished in every photo. Add a red lip and gold hoops and you are party-ready in ten minutes.",
+        "bullets": [
+          "Best for: formal parties, velvet and high-neck dresses.",
+          "Time: about 10 minutes, beginner friendly.",
+          "Lasting tip: finish with strong-hold spray and a toothbrush for flyaways."
+        ],
+        "image": "images/holiday-hair-01.jpg",
+        "caption": "A sleek low bun holiday party hairstyle with a burgundy dress."
+      },
+      {
+        "h": "2. Velvet Bow Half-Up Hairstyle",
+        "text": "Hair bows are the biggest accessory trend of the 2026 holiday season, and the velvet bow half-up is the look of the moment. Pull the top section of hair back, secure it with a small elastic, then clip a black or burgundy velvet bow over the elastic. Curl the remaining lengths into soft waves. It is romantic, festive and photographs beautifully from behind, which matters at parties. This hairstyle turns a simple dress into a complete holiday outfit.",
+        "bullets": [
+          "Best for: Christmas parties, family dinners, romantic dresses.",
+          "Time: about 12 minutes including waves.",
+          "Bow tip: burgundy or black velvet looks expensive; avoid shiny satin."
+        ],
+        "image": "images/holiday-hair-02.jpg",
+        "caption": "A half-up half-down hairstyle with a black velvet bow and soft waves."
+      },
+      {
+        "h": "3. Soft Hollywood Waves",
+        "text": "Soft Hollywood waves are timeless glamour: deep side part, glossy S-shaped waves swept over one shoulder. Curl large sections away from the face with a wide-barrel iron, let them cool completely, then brush through gently with a paddle brush for that smooth, expensive finish. This hairstyle pairs perfectly with satin and strapless dresses and makes simple makeup look red-carpet. It is the holiday party hairstyle to choose when your dress is classic and you want the hair to shine.",
+        "bullets": [
+          "Best for: black-tie parties, satin and strapless dresses.",
+          "Time: about 20 minutes; cooling time matters most.",
+          "Gloss tip: a drop of hair oil on ends, never on roots."
+        ],
+        "image": "images/holiday-hair-03.jpg",
+        "caption": "Soft Hollywood waves hairstyle with an emerald satin party dress."
+      },
+      {
+        "h": "4. Pearl Clip Side Part",
+        "text": "Pearl clips are the easiest way to look dressed up with almost zero styling. Create a deep side part, smooth one side back and secure it with two or three pearl clips in a row, leaving the rest in glossy waves. The clips catch party lights like jewelry and work with every hair length. This is the holiday hairstyle for beginners, short hair, or nights when you have five minutes and still want to look intentional.",
+        "bullets": [
+          "Best for: beginners, short and medium hair, last-minute parties.",
+          "Time: about 5 minutes.",
+          "Clip tip: odd numbers of clips look most stylish."
+        ],
+        "image": "images/holiday-hair-04.jpg",
+        "caption": "Pearl hair clips with a side part and glossy holiday waves."
+      },
+      {
+        "h": "5. Twisted Claw Clip Updo",
+        "text": "The twisted claw clip updo is effortless, quick and secure for a long party. Gather hair low, twist upward, fold and clip with a gold or tortoiseshell claw clip, letting soft pieces fall around the face. It looks chic with knits, turtlenecks and high-neck dresses where loose hair would fight the neckline. Choose a metallic clip for evening so the accessory reads as jewelry, not gym wear.",
+        "bullets": [
+          "Best for: office parties, knit dresses, high necklines.",
+          "Time: about 3 minutes.",
+          "Clip tip: gold metal clips elevate the whole look."
+        ],
+        "image": "images/holiday-hair-05.jpg",
+        "caption": "A twisted claw clip updo hairstyle for a holiday party."
+      },
+      {
+        "h": "6. Glossy Sleek Ponytail",
+        "text": "A glossy sleek ponytail is sharp, modern and surprisingly glamorous with sequins. Smooth hair back with gel, secure high or mid-height, wrap a strand around the elastic, and straighten the tail until it shines. It keeps hair off your face for dancing, shows off statement earrings, and balances sparkly dresses. This is the holiday party hairstyle for women who want a clean, confident look instead of romantic waves.",
+        "bullets": [
+          "Best for: sequin dresses, dancing, modern party looks.",
+          "Time: about 10 minutes.",
+          "Sleek tip: apply gel to damp hair for the smoothest finish."
+        ],
+        "image": "images/holiday-hair-06.jpg",
+        "caption": "A glossy sleek ponytail hairstyle with a black sequin dress."
+      },
+      {
+        "h": "7. Bouncy Blowout",
+        "text": "The bouncy blowout is back in a big way for 2026: voluminous, shiny hair with movement at the ends. Use a round brush or hot rollers on the top sections, set with cool air, and flip your head before finishing with light spray. Volume at the crown makes every face look fresher and every outfit more expensive. Pair it with a red or burgundy dress for the classic holiday look that never dates.",
+        "bullets": [
+          "Best for: every party; especially flattering in photos.",
+          "Time: about 15 minutes with hot rollers.",
+          "Volume tip: rollers on top sections only, cool completely before removing."
+        ],
+        "image": "images/holiday-hair-07.jpg",
+        "caption": "A bouncy blowout holiday hairstyle with a red party dress."
+      },
+      {
+        "h": "8. Braided Crown With Loose Waves",
+        "text": "A braided crown is elegant and romantic, perfect for winter weddings and formal holiday dinners. Braid two front sections, pin them across the top of the head like a crown, and leave the rest in loose waves. It keeps hair off your face, holds all night, and looks intricate while being genuinely simple. Add small gold pins or pearl accents for a festive finish that photographs beautifully from every angle.",
+        "bullets": [
+          "Best for: winter weddings, formal dinners, romantic dresses.",
+          "Time: about 15 minutes.",
+          "Hold tip: pin into the braid, not just under it."
+        ],
+        "image": "images/holiday-hair-08.jpg",
+        "caption": "A braided crown hairstyle with loose waves and a gold party dress."
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "category": "Fashion",
+    "title": "Burgundy Winter Outfits for Women 2026: 8 Chic Color Combinations to Copy",
+    "excerpt": "Burgundy coats, burgundy and chocolate brown combinations, head-to-toe wine tones: eight chic burgundy winter outfits for women in 2026, the season's strongest color trend.",
+    "intro": "Burgundy is the strongest winter color trend of 2026, with searches up sharply across the USA and Europe. Wine, oxblood and plum tones are now worn as a neutral: burgundy coats instead of navy, head-to-toe burgundy outfits, and burgundy paired with chocolate brown, cream and grey. These eight burgundy winter outfit ideas for women show exactly which color combinations look expensive, which textures to mix, and how to wear the season's defining color from office to evening without looking like a costume.",
+    "image": "images/burgundy-outfits-01.jpg",
+    "date": "Dec 17, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Burgundy Coat With Cream and Ivory",
+        "text": "A burgundy wool coat worn in place of navy is the look that leads the trend. Layer it over a cream turtleneck and ivory trousers so the deep wine color frames a light, expensive-looking base. Brown or burgundy boots and a structured bag finish the outfit. This burgundy and cream color combination is the easiest way into the trend: one statement coat transforms basics you already own into a polished winter outfit.",
+        "bullets": [
+          "Best for: office, city days, polished everyday looks.",
+          "Colors: burgundy + cream + ivory + gold accents.",
+          "Texture tip: wool coat against soft knit looks rich."
+        ],
+        "image": "images/burgundy-outfits-01.jpg",
+        "caption": "A burgundy wool coat with cream turtleneck and ivory trousers in winter."
+      },
+      {
+        "h": "2. Head-to-Toe Burgundy Outfit",
+        "text": "Head-to-toe burgundy reads expensive at any price point when you mix textures instead of matching shades exactly. Try a burgundy knit with burgundy wide-leg trousers, adding glossy leather boots or a satin skirt so the surfaces differ while the color holds the line. Gold jewelry warms the wine tones. This monochrome burgundy outfit is the street-style uniform of winter 2026 in New York, London and Paris.",
+        "bullets": [
+          "Best for: making a statement, dinners, fashion-forward days.",
+          "Colors: burgundy tones from wine to oxblood, plus gold.",
+          "Rule: mix matte and shine, never two identical finishes."
+        ],
+        "image": "images/burgundy-outfits-02.jpg",
+        "caption": "A head-to-toe burgundy winter outfit with gold jewelry."
+      },
+      {
+        "h": "3. Burgundy Blazer With Chocolate Brown",
+        "text": "Burgundy and chocolate brown is the color combination of the season. A burgundy blazer over chocolate trousers with a cream top looks warm, rich and quietly luxurious, softer than black tailoring but just as polished. Brown loafers or ankle boots ground the look. If you are building a winter capsule wardrobe, these two colors together will carry more outfits than black and grey ever did.",
+        "bullets": [
+          "Best for: office, smart casual, capsule wardrobes.",
+          "Colors: burgundy + chocolate brown + cream.",
+          "Avoid: head-to-toe black underneath burgundy, it dulls the color."
+        ],
+        "image": "images/burgundy-outfits-03.jpg",
+        "caption": "A burgundy blazer with chocolate brown trousers and cream top."
+      },
+      {
+        "h": "4. Burgundy Satin Skirt With a Chocolate Knit",
+        "text": "A burgundy satin midi skirt with a chunky chocolate brown knit is the texture contrast that makes winter outfits look styled. The shine of satin against matte wool feels festive enough for dinner yet relaxed enough for daytime with boots. Tuck the knit at the front to define your waist and add gold hoops. This burgundy and brown outfit works from December parties to January lunches without changing a piece.",
+        "bullets": [
+          "Best for: dinners, parties, dressed-up daytime.",
+          "Colors: burgundy satin + chocolate knit + gold.",
+          "Fit tip: front-tuck the knit so the skirt waistband shows."
+        ],
+        "image": "images/burgundy-outfits-04.jpg",
+        "caption": "A burgundy satin midi skirt with a chocolate brown knit sweater."
+      },
+      {
+        "h": "5. Burgundy Velvet Dress for Winter Evenings",
+        "text": "For evenings, burgundy velvet is unbeatable. A velvet midi or wrap dress in deep wine looks regal in candlelight, photographs slimmingly, and needs only gold heels and earrings to feel complete. Velvet is the fabric of the 2026 holiday season, and burgundy is its richest color. Choose this burgundy dress for winter weddings, Christmas parties and New Year dinners when you want elegance rather than sparkle.",
+        "bullets": [
+          "Best for: winter weddings, Christmas and New Year parties.",
+          "Colors: burgundy velvet + gold heels and jewelry.",
+          "Makeup: berry lip echoes the dress beautifully."
+        ],
+        "image": "images/burgundy-outfits-05.jpg",
+        "caption": "A burgundy velvet dress with gold heels for a winter evening."
+      },
+      {
+        "h": "6. Burgundy Knit With Grey Wide-Leg Trousers",
+        "text": "Burgundy pairs beautifully with grey, a combination stylists repeat all winter. A burgundy knit sweater with grey wide-leg trousers and brown boots is relaxed, modern and office-appropriate. The cool grey makes the warm wine color glow, and wide legs keep the silhouette current. Add a grey or burgundy scarf and a structured tote. This is the burgundy winter outfit for women who want color without formality.",
+        "bullets": [
+          "Best for: office, casual Fridays, everyday elegance.",
+          "Colors: burgundy + grey + brown boots.",
+          "Silhouette: wide-leg trousers balance a fitted knit."
+        ],
+        "image": "images/burgundy-outfits-06.jpg",
+        "caption": "A burgundy knit sweater with grey wide-leg trousers and brown boots."
+      },
+      {
+        "h": "7. Plum Coat With a Dusty Pink Scarf",
+        "text": "Plum, burgundy's purple-leaning sister, softens beautifully with dusty pink. A plum burgundy coat with a pink scarf and dark jeans turns a simple jeans outfit into a considered winter look. The pink lifts the deep coat color and flatters most skin tones near the face. Finish with burgundy or brown boots. This burgundy and pink color combination is the romantic way to wear the trend on cold city days.",
+        "bullets": [
+          "Best for: weekends, city walks, soft feminine style.",
+          "Colors: plum burgundy + dusty pink + dark denim.",
+          "Scarf tip: keep pink dusty, never bright, for elegance."
+        ],
+        "image": "images/burgundy-outfits-07.jpg",
+        "caption": "A plum burgundy coat with a dusty pink scarf and dark jeans."
+      },
+      {
+        "h": "8. Burgundy Faux Leather Blazer With Black",
+        "text": "A burgundy faux leather blazer brings edge to winter tailoring. Worn with black trousers and a simple top, the glossy wine finish does all the styling work. Snakeskin or black heels and gold jewelry sharpen the look for evening. Leather textures are everywhere this winter, and burgundy leather photographs richer than black. This is the burgundy outfit for women who love a polished look with attitude.",
+        "bullets": [
+          "Best for: evenings, dinners, modern office style.",
+          "Colors: burgundy leather + black + gold.",
+          "Texture tip: glossy blazer against matte trousers looks intentional."
+        ],
+        "image": "images/burgundy-outfits-08.jpg",
+        "caption": "A burgundy faux leather blazer with black trousers, a chic winter look."
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "category": "Fashion",
+    "title": "Winter Coats for Women 2026: 8 Brown Faux Fur, Long Wool and Camel Coat Outfits",
+    "excerpt": "Brown faux fur coats, long camel wool coats, burgundy and grey tailored coats: eight winter coat outfits for women in 2026, the styles searches say everyone wants now.",
+    "intro": "This winter, the coat is the outfit. Searches for brown fur coat outfits and faux fur coats have surged, long wool coats are everywhere from New York to London, and chocolate brown has replaced black as the base color of the season. These eight winter coat outfits for women in 2026 cover the styles worth buying: brown faux fur, camel wrap coats, burgundy and grey wool, cream shearling and leopard. Each look shows what to wear underneath so the coat does the talking while you stay warm.",
+    "image": "images/winter-coats-01.jpg",
+    "date": "Dec 17, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Chocolate Brown Faux Fur Coat",
+        "text": "The brown faux fur coat is the fastest-growing coat search in women's fashion, and chocolate brown is the color to buy first: softer than black, richer on camera. Wear a long brown faux fur coat over jeans, a turtleneck and pointed boots, letting the texture be the whole outfit. Keep everything underneath simple so the coat looks luxurious, not costume-like. This is the statement winter coat of 2026.",
+        "bullets": [
+          "Best for: statement looks, evenings, cold city days.",
+          "Colors: chocolate brown coat + cream or black base.",
+          "Rule: restraint everywhere else lets fur look expensive."
+        ],
+        "image": "images/winter-coats-01.jpg",
+        "caption": "A long chocolate brown faux fur coat with jeans on a snowy street."
+      },
+      {
+        "h": "2. Camel Long Wool Wrap Coat",
+        "text": "A long camel wool wrap coat is the most dependable winter investment: it elevates jeans, dresses and tailoring alike. Belt it over a cream knit and ivory trousers for a tonal, quiet-luxury outfit, or throw it over black for contrast. Camel works with burgundy, chocolate and grey, every color of this winter. If you buy one coat this season, a floor-skimming camel wrap is the choice stylists repeat.",
+        "bullets": [
+          "Best for: office, everyday polish, capsule wardrobes.",
+          "Colors: camel + cream + ivory, or camel + black.",
+          "Length tip: longer coats look more expensive."
+        ],
+        "image": "images/winter-coats-02.jpg",
+        "caption": "A camel long wool wrap coat with cream knit and ivory trousers."
+      },
+      {
+        "h": "3. Black Long Double-Breasted Wool Coat",
+        "text": "The black long double-breasted coat is the tailored classic that never dates. Sharp shoulders and a floor-skimming length make even jeans and a turtleneck look deliberate. Add black boots and a structured bag for a monochrome winter outfit, or break it up with a burgundy scarf. Wool coat searches have tripled since summer, and the long black version remains the most versatile buy for formal and casual days alike.",
+        "bullets": [
+          "Best for: formal days, office, timeless style.",
+          "Colors: all black, or black + burgundy accent.",
+          "Fit tip: shoulders should sit exactly on your shoulder line."
+        ],
+        "image": "images/winter-coats-03.jpg",
+        "caption": "A black long double-breasted wool coat, an elegant winter outfit."
+      },
+      {
+        "h": "4. Cream Shearling Coat",
+        "text": "Cream shearling is the cosy-luxury coat of winter 2026. The pale, textured finish brightens grey days and pairs beautifully with dark jeans and brown knee boots. Shearling collars and teddy textures dominated the runways, and the street version is worn slightly undone over simple bases. Choose cream or ivory rather than bright white for a softer, more expensive look that works with every winter color.",
+        "bullets": [
+          "Best for: weekends, cosy polished looks, snowy days.",
+          "Colors: cream shearling + dark denim + brown boots.",
+          "Care tip: brush shearling gently to keep it fluffy."
+        ],
+        "image": "images/winter-coats-04.jpg",
+        "caption": "A cream shearling coat with dark jeans and brown knee boots."
+      },
+      {
+        "h": "5. Burgundy Long Wool Coat",
+        "text": "A burgundy long wool coat is how fashion women are replacing navy this winter. Wine tones worn as a neutral look rich over grey trousers, cream knits and chocolate brown. The color photographs beautifully in flat winter light, which is half the reason it keeps spreading. Belt it for shape or wear it open over tailoring. This burgundy coat outfit is the season's color trend in its most wearable form.",
+        "bullets": [
+          "Best for: color lovers, office, polished city style.",
+          "Colors: burgundy + grey, cream or chocolate.",
+          "Pairing: burgundy boots or bag tie the look together."
+        ],
+        "image": "images/winter-coats-05.jpg",
+        "caption": "A burgundy long wool coat with grey trousers in the winter city."
+      },
+      {
+        "h": "6. Grey Belted Wool Coat",
+        "text": "A grey belted wool coat is the quiet workhorse of a winter wardrobe. Belted waists define your shape under layers, and grey pairs with burgundy, plum, chocolate and black, every trending color. Wear it over a burgundy knit for the season's favorite color combination. Choose a long length and a clean collar so the coat reads tailored rather than bulky, and it will serve you for many winters.",
+        "bullets": [
+          "Best for: office, everyday elegance, layering.",
+          "Colors: grey + burgundy knit is the winning pair.",
+          "Belt tip: tie at the back for an open, relaxed silhouette."
+        ],
+        "image": "images/winter-coats-06.jpg",
+        "caption": "A grey belted wool coat with a burgundy knit sweater."
+      },
+      {
+        "h": "7. Leopard Faux Fur Coat",
+        "text": "Leopard faux fur is the fun statement coat that returns every few winters and is back for 2026. Worn over an all-black outfit with pointed boots, it looks glamorous rather than loud. Keep hair sleek and makeup simple so the coat is the single statement. Leopard works as a neutral with black, cream, burgundy and denim, which makes it surprisingly easy to wear for a print coat.",
+        "bullets": [
+          "Best for: evenings, parties, confident dressers.",
+          "Colors: leopard + black base is foolproof.",
+          "Rule: one statement only; keep the rest quiet."
+        ],
+        "image": "images/winter-coats-07.jpg",
+        "caption": "A leopard faux fur coat with a black outfit, chic winter street style."
+      },
+      {
+        "h": "8. Navy Hourglass Tailored Coat",
+        "text": "The hourglass tailored coat, nipped at the waist with a flared skirt, is the feminine silhouette of winter 2026. In navy with a white turtleneck it looks crisp and polished, an elegant alternative to black. Tailored coats define your shape instead of hiding it, which flatters dresses and trousers equally. Add heeled boots and a structured bag for a winter coat outfit that looks like old-money dressing.",
+        "bullets": [
+          "Best for: formal days, dresses, elegant office style.",
+          "Colors: navy + white + tan or burgundy accents.",
+          "Silhouette: defined waist flatters every figure."
+        ],
+        "image": "images/winter-coats-08.jpg",
+        "caption": "A navy hourglass tailored winter coat with a white turtleneck."
       }
     ]
   }
