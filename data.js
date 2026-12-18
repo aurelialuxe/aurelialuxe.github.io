@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (57 articles, 5 per category).
+/* Aurelia Luxe — article data (61 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -5373,6 +5373,406 @@ window.ARTICLES = [
         ],
         "image": "images/winter-coats-08.jpg",
         "caption": "A navy hourglass tailored winter coat with a white turtleneck."
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "category": "Skin Glow",
+    "title": "15 Christmas Makeup Looks This Year: Frosted Eyes, Berry Lips and Party Glam",
+    "excerpt": "Frosted eyes, cold-flush blush, burgundy smoky eyes and glossy berry lips: the prettiest Christmas makeup looks this year, with simple steps for every party, dinner and photo.",
+    "intro": "Searching for Christmas makeup looks that feel festive without looking costume-like? This year the prettiest holiday makeup is all about frosted eyes, cold-flush blush, glossy berry lips and soft gold shimmer. These Christmas party makeup ideas work with red, burgundy, emerald, black and champagne dresses, photograph beautifully in warm party light, and most of them take under fifteen minutes. Below are the looks women are wearing to Christmas dinners, office parties and New Year celebrations this season, with exactly which lip, blush and eyeshadow pairing makes each one work.",
+    "image": "images/christmas-makeup-01.jpg",
+    "date": "Dec 18, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Frosted Icy Eyes With Berry Lips",
+        "text": "Frosted eyes are the defining Christmas makeup trend this year. Wash icy silver or pale champagne shimmer across the whole lid, add a thin black wing, and keep the rest of the face soft with rosy blush and glossy berry lips. The cool shimmer catches Christmas lights in every photo and pairs beautifully with emerald, navy and silver dresses. It looks intricate, but it is honestly one shadow, liner and mascara.",
+        "bullets": [
+          "Best for: Christmas parties, emerald and silver dresses.",
+          "Products: icy shimmer shadow, black liner, berry gloss.",
+          "Tip: press shimmer on with a fingertip for maximum frost."
+        ],
+        "image": "images/christmas-makeup-01.jpg",
+        "caption": "Frosted icy eyeshadow with glossy berry lips for Christmas party makeup."
+      },
+      {
+        "h": "2. Gold Champagne Shimmer Glam",
+        "text": "Gold shimmer is the warm sister of frosted eyes and the easiest glam look to wear. Sweep champagne-gold shadow over the lids, warm the cheeks with bronzer, and finish with nude glossy lips. This Christmas makeup look suits every skin tone, every dress color, and every age, which is why makeup artists repeat it all season. Add gold earrings and the whole face looks candlelit.",
+        "bullets": [
+          "Best for: gold, champagne, red and black dresses.",
+          "Products: gold shimmer shadow, bronzer, nude gloss.",
+          "Tip: keep lips nude so gold eyes stay the statement."
+        ],
+        "image": "images/christmas-makeup-02.jpg",
+        "caption": "Gold champagne shimmer eyeshadow with nude glossy lips, Christmas glam makeup."
+      },
+      {
+        "h": "3. Cold-Flush Blush Makeup",
+        "text": "Cold-flush blush imitates the fresh pink cheeks you get from a winter walk, and it is the softest Christmas makeup look this year. Blend pink cream blush high across the cheeks and lightly over the nose, keep eyes simple with brown mascara, and match with pink glossy lips. It looks youthful, healthy and expensive, especially with cream knits and daytime Christmas outfits.",
+        "bullets": [
+          "Best for: daytime parties, family dinners, cozy outfits.",
+          "Products: pink cream blush, brown mascara, pink gloss.",
+          "Tip: cream blush melts into skin; powder can look dry in winter."
+        ],
+        "image": "images/christmas-makeup-03.jpg",
+        "caption": "Cold-flush pink blush Christmas makeup with soft glossy lips."
+      },
+      {
+        "h": "4. Burgundy Smoky Eyes",
+        "text": "Burgundy eyeshadow searches surge every party season because wine tones make every eye color look richer. Blend burgundy shadow into the crease and outer corner, deepen the lash line with black liner, and pair with merlot lips for a full monochrome moment, or nude lips to keep it softer. With a black velvet dress, this is the most elegant Christmas evening makeup you can wear.",
+        "bullets": [
+          "Best for: evening parties, black and burgundy dresses.",
+          "Products: burgundy shadow palette, black liner, merlot lipstick.",
+          "Tip: blend edges well; burgundy must look smoky, never bruised."
+        ],
+        "image": "images/christmas-makeup-04.jpg",
+        "caption": "Burgundy smoky eyeshadow with merlot lips for Christmas evening makeup."
+      },
+      {
+        "h": "5. Classic Red Lips and Winged Liner",
+        "text": "The classic red lip with winged eyeliner never leaves Christmas makeup, because it works with everything. Keep skin fresh and luminous, eyes neutral with a sharp black wing, and choose a blue-based red lipstick that makes teeth look whiter in photos. With a red satin dress it is pure holiday glamour; with black it is timeless. Blot once and reapply for a lip that survives dinner.",
+        "bullets": [
+          "Best for: every Christmas event, red and black dresses.",
+          "Products: blue-red matte lipstick, liquid liner, luminous base.",
+          "Tip: line lips first so red stays crisp all night."
+        ],
+        "image": "images/christmas-makeup-05.jpg",
+        "caption": "Classic red lipstick and winged eyeliner Christmas makeup look."
+      },
+      {
+        "h": "6. Soft Glam With Glossy Glitter Lips",
+        "text": "Soft glam is the party makeup for women who want polish without drama: fluttery lashes, warm taupe eyes, glowing skin and glossy lips with a hint of glitter. The gloss catches light like ornaments and makes lips look fuller in photos. Pair it with champagne satin or sequins and let the dress sparkle while the makeup stays soft and expensive-looking.",
+        "bullets": [
+          "Best for: sequin and satin dresses, office parties.",
+          "Products: taupe shadows, strip lashes or mascara, glitter gloss.",
+          "Tip: gloss over lipstick lasts longer than gloss alone."
+        ],
+        "image": "images/christmas-makeup-06.jpg",
+        "caption": "Soft glam Christmas makeup with glossy glitter lips and fluttery lashes."
+      },
+      {
+        "h": "7. Emerald Green Eyeliner",
+        "text": "Emerald eyeliner is the festive twist that takes thirty seconds. Draw a green wing along the upper lash line, add gold shimmer to the inner corner, and keep lips nude and glossy. It echoes Christmas greenery, makes brown and hazel eyes glow, and looks stunning with an emerald velvet dress. If full color eyeshadow feels like too much, colored liner is your perfect middle ground.",
+        "bullets": [
+          "Best for: emerald, black and gold dresses.",
+          "Products: emerald liquid liner, gold shimmer, nude gloss.",
+          "Tip: tightline with black first so lashes look thicker."
+        ],
+        "image": "images/christmas-makeup-07.jpg",
+        "caption": "Emerald green eyeliner with gold shimmer Christmas makeup."
+      },
+      {
+        "h": "8. Silver Sparkle Party Makeup",
+        "text": "Silver sparkle eyes with berry lips is the look that carries you from Christmas to New Year. Press silver glitter shadow over the lids, keep liner thin, add rosy blush and a berry gloss. Under party lights and camera flash, silver sparkle reads as pure celebration. It is the boldest Christmas makeup look here, so keep the dress simple and let the eyes do the talking.",
+        "bullets": [
+          "Best for: New Year parties, silver and black dresses.",
+          "Products: silver glitter shadow, berry gloss, rosy blush.",
+          "Tip: glitter glue or damp brush stops fallout on cheeks."
+        ],
+        "image": "images/christmas-makeup-08.jpg",
+        "caption": "Silver sparkle eyeshadow with berry lips for holiday party makeup."
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "category": "Skin Glow",
+    "title": "Easy Christmas Makeup at Home: 10 Simple Looks in 15 Minutes",
+    "excerpt": "Easy Christmas makeup at home in fifteen minutes: tinted base, cream blush, shimmer stick eyes and berry lip stain looks that need no makeup skills and only a few products.",
+    "intro": "Want easy Christmas makeup at home that looks polished but needs no makeup skills? You do not need a full glam routine or a drawer of products. These simple Christmas makeup looks use five products or fewer, take fifteen minutes or less, and still look festive in photos. Tinted moisturizer instead of heavy foundation, cream blush that doubles as lip color, a shimmer stick swept over the lids, and a berry lip stain are the whole secret. Here is exactly how to do each easy holiday look step by step.",
+    "image": "images/easy-makeup-08.jpg",
+    "date": "Dec 18, 2026",
+    "readTime": "7 min read",
+    "sections": [
+      {
+        "h": "1. Five-Minute Tinted Base Look",
+        "text": "Start with tinted moisturizer or skin tint instead of foundation. It evens skin tone, keeps the glow that winter skin needs, and cannot look cakey. Add a touch of concealer only where you need it, cream blush on the cheeks, mascara and tinted lip balm. In five minutes you look fresh, rested and ready for a Christmas lunch, with skin that still looks like skin in daylight photos.",
+        "bullets": [
+          "Time: 5 minutes, 4 products.",
+          "Best for: daytime, family Christmas, beginners.",
+          "Tip: apply base with fingers; warmth melts it in."
+        ],
+        "image": "images/easy-makeup-01.jpg",
+        "caption": "Easy five-minute tinted base Christmas makeup at home."
+      },
+      {
+        "h": "2. One Cream Blush for Cheeks and Lips",
+        "text": "A cream blush stick is the hardest-working product in easy makeup. Dab it on cheeks, blend upward, then press the same color onto lips. Matching cheek and lip color always looks intentional and expensive, and it takes one minute. Choose rose or berry for Christmas. This single-product trick is what makeup artists do when they have no time, and it genuinely works.",
+        "bullets": [
+          "Time: 2 minutes added to any base.",
+          "Best for: minimal makeup lovers, travel.",
+          "Tip: berry blush reads most festive in winter light."
+        ],
+        "image": "images/easy-makeup-02.jpg",
+        "caption": "Cream blush stick used on cheeks and lips for easy Christmas makeup."
+      },
+      {
+        "h": "3. Soft Brown Eyeliner Look",
+        "text": "Black liner can feel harsh and hard to draw. Brown eyeliner smudged along the lash line gives definition with zero precision needed: draw roughly, smudge with a fingertip or cotton bud, and it looks soft and smoky on purpose. Add mascara and nude gloss. This is the easy Christmas eye look for women who say they cannot do eyeliner, because smudging is the technique.",
+        "bullets": [
+          "Time: 5 minutes.",
+          "Best for: liner beginners, soft romantic looks.",
+          "Tip: smudge immediately before liner sets."
+        ],
+        "image": "images/easy-makeup-03.jpg",
+        "caption": "Soft smudged brown eyeliner easy Christmas makeup look."
+      },
+      {
+        "h": "4. Mascara and Gloss Fresh Look",
+        "text": "Sometimes easy makeup is just great lashes and glossy lips. Curl lashes, apply two coats of mascara, brush brows up with gel, and add clear or pink lip gloss over a little blush. Groomed brows and curled lashes make eyes look awake even with no eyeshadow at all. This is the look for Christmas morning, video calls and cozy days when full makeup feels like too much.",
+        "bullets": [
+          "Time: 4 minutes.",
+          "Best for: Christmas morning, no-makeup days.",
+          "Tip: curl lashes before mascara, never after."
+        ],
+        "image": "images/easy-makeup-04.jpg",
+        "caption": "Mascara and lip gloss fresh easy makeup look at home."
+      },
+      {
+        "h": "5. Shimmer Stick Eyeshadow Look",
+        "text": "Eyeshadow sticks are the easiest party eye ever invented. Swipe a champagne or gold shimmer stick across each lid, blend the edge with a fingertip, add mascara, done. No brushes, no fallout, no blending skill. The shimmer catches Christmas lights and makes a simple outfit feel party-ready. Keep one in your bag for office-to-party touch-ups.",
+        "bullets": [
+          "Time: 3 minutes for eyes.",
+          "Best for: office parties, beginners, touch-ups.",
+          "Tip: champagne suits everyone; gold warms deeper skin."
+        ],
+        "image": "images/easy-makeup-05.jpg",
+        "caption": "Champagne shimmer stick eyeshadow for easy party makeup."
+      },
+      {
+        "h": "6. Berry Lip Stain Look",
+        "text": "A berry lip stain gives Christmas color that survives eating, drinking and kissing cheeks hello. Press stain into lips with a fingertip for a soft, just-bitten finish, keep eyes minimal with mascara, and add matching blush. Because stain colors the lips rather than coating them, there is no smudging, no reapplying, and no lipstick on glasses. It is the smartest easy Christmas lip there is.",
+        "bullets": [
+          "Time: 5 minutes total look.",
+          "Best for: Christmas dinner, long parties.",
+          "Tip: exfoliate lips first so stain goes on evenly."
+        ],
+        "image": "images/easy-makeup-06.jpg",
+        "caption": "Berry lip stain with minimal makeup, easy Christmas look."
+      },
+      {
+        "h": "7. Warm Bronzer Glow Look",
+        "text": "Winter skin can look flat in photos, and bronzer fixes it in one step. Sweep warm bronzer over cheekbones, forehead edges and the bridge of the nose where sun would land, then add golden highlighter to the tops of cheeks. Nude glossy lips finish the glow. This easy makeup look pairs beautifully with camel, cream and gold Christmas outfits.",
+        "bullets": [
+          "Time: 6 minutes.",
+          "Best for: pale winter skin, photos, gold outfits.",
+          "Tip: bronzer should be warm, never orange or grey."
+        ],
+        "image": "images/easy-makeup-07.jpg",
+        "caption": "Warm bronzer glow easy makeup look for Christmas."
+      },
+      {
+        "h": "8. The Full Fifteen-Minute Party Look",
+        "text": "Put it together: skin tint, concealer where needed, cream blush, shimmer stick eyes, smudged brown liner, mascara, berry lip stain and a touch of highlighter. Eight simple steps, fifteen minutes, and you have a complete Christmas party makeup look that photographs beautifully. Practice it once before the party and it becomes muscle memory for every holiday event this season.",
+        "bullets": [
+          "Time: 15 minutes, 8 simple steps.",
+          "Best for: Christmas and New Year parties.",
+          "Tip: do eyes before base if you fear shimmer fallout."
+        ],
+        "image": "images/easy-makeup-08.jpg",
+        "caption": "Complete easy fifteen-minute Christmas party makeup look."
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "category": "Skin Glow",
+    "title": "Burgundy Lip Makeup for Christmas Parties: 12 Classy Wine and Merlot Looks",
+    "excerpt": "Burgundy lipstick, merlot gloss, oxblood matte and berry wine stains: twelve classy burgundy lip makeup looks for Christmas parties, with the eye makeup and dress colors that suit each one.",
+    "intro": "Burgundy lip makeup is the classiest Christmas party look this year. Wine, merlot, oxblood and berry tones match the burgundy dresses, velvet and chocolate brown outfits everywhere this winter, and they make teeth look whiter and skin look richer in photos. The secret is pairing: burgundy lips with soft neutral eyes for elegance, gold shimmer for glamour, or a matching burgundy smoky eye for full drama. Below are the burgundy lip looks to copy for every Christmas party, plus how to choose your shade and make it last through dinner.",
+    "image": "images/burgundy-lip-01.jpg",
+    "date": "Dec 18, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Classic Burgundy Matte Lips",
+        "text": "Classic burgundy matte lipstick with soft neutral eyes is timeless party makeup. The matte finish looks expensive, the deep wine color suits black, burgundy and emerald dresses, and gold earrings complete the richness. Line lips carefully, fill with lipstick, blot and reapply for a stain-like base that lasts. This is the burgundy lip look to choose when you want elegance that never dates.",
+        "bullets": [
+          "Best for: formal parties, black and burgundy dresses.",
+          "Pair with: neutral taupe eyes, gold jewelry.",
+          "Tip: matte lasts longest; prep lips with balm first."
+        ],
+        "image": "images/burgundy-lip-01.jpg",
+        "caption": "Classic burgundy matte lipstick Christmas party makeup."
+      },
+      {
+        "h": "2. Glossy Merlot Wine Lips",
+        "text": "Glossy merlot lips are burgundy's softer, juicier side. A wine-colored gloss over burgundy lipstick, or a glossy merlot lip oil alone, makes lips look fuller and catches candlelight beautifully. Dewy skin and soft brown eyeshadow keep the look fresh rather than heavy. With a burgundy satin dress, glossy merlot is pure monochrome glamour.",
+        "bullets": [
+          "Best for: satin dresses, romantic party looks.",
+          "Pair with: dewy skin, soft brown eyes.",
+          "Tip: gloss only in the center for a fuller effect."
+        ],
+        "image": "images/burgundy-lip-02.jpg",
+        "caption": "Glossy merlot wine lips with dewy Christmas party makeup."
+      },
+      {
+        "h": "3. Burgundy Lips With Gold Shimmer Eyes",
+        "text": "Burgundy and gold is the richest color pairing of the season. Gold shimmer eyeshadow with a sharp wing and burgundy lips looks like jewelry for the face, especially with a champagne or gold dress. Keep blush warm and bronzy so the whole face glows. This is the burgundy lip makeup for big parties, photos and nights you want to feel glamorous.",
+        "bullets": [
+          "Best for: gold and champagne dresses, big parties.",
+          "Pair with: gold shimmer eyes, warm bronzer.",
+          "Tip: gold inner corner brightens burgundy-heavy looks."
+        ],
+        "image": "images/burgundy-lip-03.jpg",
+        "caption": "Burgundy lips with gold shimmer eyeshadow party makeup."
+      },
+      {
+        "h": "4. Burgundy Ombre Lips",
+        "text": "Ombre lips add dimension: darker burgundy around the edges, a lighter berry or gloss in the center. The gradient makes lips look fuller and more sculpted, and it photographs beautifully in close-ups. Blend the boundary with a fingertip so there is no hard line. With soft glam eyes and a plum dress, burgundy ombre lips are a modern twist on the classic wine lip.",
+        "bullets": [
+          "Best for: close-up photos, modern party looks.",
+          "Pair with: soft glam eyes, plum and burgundy dresses.",
+          "Tip: center gloss sells the ombre effect."
+        ],
+        "image": "images/burgundy-lip-04.jpg",
+        "caption": "Burgundy ombre lips with glossy center, Christmas makeup."
+      },
+      {
+        "h": "5. Soft Berry Burgundy Lip Stain",
+        "text": "For daytime Christmas events, a soft berry burgundy stain is perfect. Pressed into lips with a fingertip, it gives wine color with a natural, just-bitten finish that survives coffee and lunch. Fresh blush and minimal eyes keep it effortless with cream knits and cozy outfits. It is burgundy lip makeup at its most wearable, no liner or precision needed.",
+        "bullets": [
+          "Best for: daytime, family Christmas, cozy outfits.",
+          "Pair with: fresh blush, mascara only.",
+          "Tip: build stain in two thin layers for even color."
+        ],
+        "image": "images/burgundy-lip-05.jpg",
+        "caption": "Soft berry burgundy lip stain with fresh blush makeup."
+      },
+      {
+        "h": "6. Deep Oxblood Evening Lips",
+        "text": "Deep oxblood is burgundy at its darkest and most dramatic. With smoky eyes and a black velvet dress, it creates a gothic-romantic evening look that stands out in a sea of red lips. Keep skin luminous so the dark lip looks intentional, and choose gold or crystal earrings. This burgundy lip look is for evening parties where you want mystery and elegance together.",
+        "bullets": [
+          "Best for: evening parties, black velvet dresses.",
+          "Pair with: smoky eyes, luminous skin.",
+          "Tip: dark lips need perfect edges; use liner."
+        ],
+        "image": "images/burgundy-lip-06.jpg",
+        "caption": "Deep oxblood burgundy lips with smoky eyes evening makeup."
+      },
+      {
+        "h": "7. Burgundy Lips on Fair Skin",
+        "text": "Fair skin wears burgundy beautifully when the shade leans berry rather than brown. A satin burgundy lipstick with rosy blush and soft waves looks romantic and festive, especially against an emerald dress. Avoid shades that are too dark or too purple, which can wash fair skin out; true wine and berry burgundy keep the face alive in winter light.",
+        "bullets": [
+          "Best for: fair skin, emerald and cream outfits.",
+          "Pair with: rosy blush, soft neutral eyes.",
+          "Tip: berry-leaning burgundy flatters fair skin most."
+        ],
+        "image": "images/burgundy-lip-07.jpg",
+        "caption": "Burgundy satin lipstick on fair skin with rosy blush."
+      },
+      {
+        "h": "8. Burgundy Lips on Deeper Skin",
+        "text": "Deeper skin tones carry rich burgundy and wine shades magnificently. A true burgundy lipstick with golden highlighter and gold jewelry glows against a gold party dress, and the depth of the lip color matches the depth of the skin for a harmonious, expensive look. Warm bronzer and gold shimmer eyes complete the richness. This is burgundy lip makeup at its most radiant.",
+        "bullets": [
+          "Best for: deeper skin, gold and burgundy dresses.",
+          "Pair with: golden highlighter, gold jewelry.",
+          "Tip: rich true burgundy beats pale berry on deeper skin."
+        ],
+        "image": "images/burgundy-lip-08.jpg",
+        "caption": "Rich burgundy wine lipstick on deeper skin with golden glow."
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "category": "Skin Glow",
+    "title": "Holiday Party Makeup for Women Over 40: 12 Elegant Looks That Photograph Beautifully",
+    "excerpt": "Radiant base, soft shimmer eyes, lifted blush and berry lips: elegant holiday party makeup for women over 40 that looks fresh in person and beautiful in every photo.",
+    "intro": "Holiday party makeup for women over 40 should make skin look radiant, eyes look lifted and lips look full, without heavy foundation or harsh lines that settle into skin. This year the most elegant party looks use dewy bases, soft champagne shimmer, cream blush placed high on the cheekbones, brown liner instead of harsh black, and berry or red lips with a satin finish. These twelve elegant makeup ideas photograph beautifully, suit Christmas and New Year parties, and respect the skin you are in. Here is exactly how to wear each one.",
+    "image": "images/makeup-over40-08.jpg",
+    "date": "Dec 18, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Radiant Dewy Base Makeup",
+        "text": "Radiant skin is the foundation of elegant makeup over 40. Choose a dewy, light-reflecting foundation or skin tint, apply thinly, and powder only the center of the face if needed. Heavy matte base settles into lines and looks older in photos; luminous skin looks fresh at every age. Soft blush, neutral eyes and rose lips complete a look that suits every holiday outfit.",
+        "bullets": [
+          "Best for: every party, all dress colors.",
+          "Products: dewy foundation, cream blush, rose lipstick.",
+          "Tip: moisturize well first; makeup sits better on hydrated skin."
+        ],
+        "image": "images/makeup-over40-01.jpg",
+        "caption": "Radiant dewy holiday party makeup for women over 40."
+      },
+      {
+        "h": "2. Soft Champagne Shimmer Eyes",
+        "text": "Soft champagne shimmer brightens eyes without emphasizing texture the way chunky glitter can. Wash it over the lids, define the lash line with brown liner, and curl lashes with mascara. The light-reflecting finish makes eyes look awake and lifted in photos. With a gold dress and nude rose lips, this is quiet, expensive party glamour for women over 40.",
+        "bullets": [
+          "Best for: gold and champagne dresses, evening parties.",
+          "Products: champagne shimmer, brown liner, mascara.",
+          "Tip: fine shimmer flatters; chunky glitter can age eyes."
+        ],
+        "image": "images/makeup-over40-02.jpg",
+        "caption": "Soft champagne shimmer eyeshadow makeup for women over 40."
+      },
+      {
+        "h": "3. Lifted Blush Placement",
+        "text": "Blush placement changes everything after 40. Instead of the apples of the cheeks, place cream blush high on the cheekbones and blend upward toward the temples. This lifts the whole face visually and looks youthful in photos. Pink and berry cream blush with glossy skin and soft berry lips is the freshest holiday makeup combination for mature skin.",
+        "bullets": [
+          "Best for: photos, daytime and evening parties.",
+          "Products: pink or berry cream blush.",
+          "Tip: blend upward, never downward, for lift."
+        ],
+        "image": "images/makeup-over40-03.jpg",
+        "caption": "Lifted cream blush placement holiday makeup over 40."
+      },
+      {
+        "h": "4. Elegant Berry Lips",
+        "text": "Berry lipstick is the most flattering party lip for women over 40: richer than pink, softer than red, and it makes teeth look whiter. Choose a satin finish rather than flat matte, which can look dry, and line lips to prevent feathering. Soft taupe smoky eyes and pearl earrings with an emerald dress create timeless elegance.",
+        "bullets": [
+          "Best for: emerald, burgundy and navy dresses.",
+          "Products: berry satin lipstick, lip liner.",
+          "Tip: satin finish keeps lips looking full and hydrated."
+        ],
+        "image": "images/makeup-over40-04.jpg",
+        "caption": "Elegant berry lipstick holiday makeup for women over 40."
+      },
+      {
+        "h": "5. Brown Liner and Defined Lashes",
+        "text": "Brown eyeliner defines eyes more softly than black, which can look harsh on mature skin. Smudge brown liner along the upper lash line, add mascara to curled lashes, and groom brows with tinted gel. Defined lashes and brows frame the face and make eyes look larger in photos, without any heavy eyeshadow. Soft pink lips keep the look fresh and elegant.",
+        "bullets": [
+          "Best for: elegant daytime and evening looks.",
+          "Products: brown liner, mascara, brow gel.",
+          "Tip: brows frame the face; never skip them."
+        ],
+        "image": "images/makeup-over40-05.jpg",
+        "caption": "Brown eyeliner and defined lashes makeup for women over 40."
+      },
+      {
+        "h": "6. Champagne Golden Glow",
+        "text": "Golden glow makeup warms winter skin beautifully. Bronzer on cheekbones and forehead edges, champagne highlighter on the tops of cheeks, and glossy nude lips create candlelit radiance. Keep highlighter fine and golden rather than glittery silver, which can emphasize texture. With a champagne satin dress, this holiday makeup looks harmonious and expensive.",
+        "bullets": [
+          "Best for: champagne and gold dresses, candlelit dinners.",
+          "Products: bronzer, champagne highlighter, nude gloss.",
+          "Tip: golden tones warm mature skin; silver can look grey."
+        ],
+        "image": "images/makeup-over40-06.jpg",
+        "caption": "Champagne golden glow holiday makeup for women over 40."
+      },
+      {
+        "h": "7. Classic Red Lips, Soft Eyes",
+        "text": "A classic red lip is ageless when the rest of the makeup stays soft. Neutral eyes, fresh blush and a satin red lipstick with pearl jewelry is pure elegance with a black velvet dress. Choose blue-based red for whiter-looking teeth, line carefully, and blot for longevity. This is the holiday party makeup that looks confident and polished in every single photo.",
+        "bullets": [
+          "Best for: black dresses, formal Christmas parties.",
+          "Products: blue-red satin lipstick, pearl jewelry.",
+          "Tip: soft eyes keep red lips elegant, not heavy."
+        ],
+        "image": "images/makeup-over40-07.jpg",
+        "caption": "Classic red lipstick with soft eyes, elegant makeup over 40."
+      },
+      {
+        "h": "8. Photo-Ready Party Finish",
+        "text": "For photos, finish makeup with intention: radiant skin, soft shimmer eyes, lifted blush, berry lips and a light mist of setting spray for glow. Avoid heavy powder, which flash photography exaggerates, and check your makeup in daylight before leaving. Smile, lift your chin slightly, and let the makeup do its work. This complete holiday look is designed to photograph beautifully at any age.",
+        "bullets": [
+          "Best for: parties with photos, New Year celebrations.",
+          "Products: setting spray, cream products over powder.",
+          "Tip: check makeup in natural light before the party."
+        ],
+        "image": "images/makeup-over40-08.jpg",
+        "caption": "Photo-ready holiday party makeup for women over 40, radiant and elegant."
       }
     ]
   }
