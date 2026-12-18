@@ -8,7 +8,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.65;transition:background .5s ease}
+body{margin:0;padding-bottom:72px;background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.65;transition:background .5s ease} /* bottom padding: floating social bar footer/last content ko cover na kare */
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 h1,h2,h3{font-family:var(--font-head);line-height:1.15;margin:0 0 .5rem}

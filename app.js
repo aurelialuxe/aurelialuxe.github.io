@@ -206,8 +206,8 @@ function openArticleFromURL(){
 
 /* Adsterra sidebar ad (300x250) — ONE element, ONE container id, moved
    between two homes, never cloned or re-injected:
-   - Home / category / search views: docked under the theme banner (its
-     original position in index.html).
+   - Home / category / search views: docked after the main content
+     (its original position in index.html), below the fold.
    - Article view: moved into the middle of #artBody, before the middle
      section heading, so the reader meets it while scrolling.
    The invoke.js script stays where it is in index.html and runs only once;

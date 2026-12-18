@@ -77,13 +77,6 @@
   </div>
 </div>
 
-<!-- ADSTERRA: Sidebar 300x250 — single container (id must be unique). Fixed right rail on ultra-wide screens, in-flow ad block on smaller screens; outside the switchable views so it shows on Home, every category and every article -->
-<aside class="ad-slot ad-sidebar" aria-label="Advertisement">
-  <span class="ad-label">Advertisement</span>
-  <script async="async" data-cfasync="false" src="https://advancementpubertydied.com/677152e01ab7ae66e30cf0be4477ee2b/invoke.js"></script>
-  <div id="container-677152e01ab7ae66e30cf0be4477ee2b"></div>
-</aside>
-
 <main id="main">
   <!-- HOME VIEW -->
   <section id="homeView">
@@ -160,6 +153,13 @@
     </div>
   </article>
 </main>
+
+<!-- ADSTERRA: Sidebar 300x250 — single container (id must be unique). Fixed right rail on ultra-wide screens; in-flow after the main content on smaller screens so two ads never stack above the hero; app.js moves it into the article body in article view -->
+<aside class="ad-slot ad-sidebar" aria-label="Advertisement">
+  <span class="ad-label">Advertisement</span>
+  <script async="async" data-cfasync="false" src="https://advancementpubertydied.com/677152e01ab7ae66e30cf0be4477ee2b/invoke.js"></script>
+  <div id="container-677152e01ab7ae66e30cf0be4477ee2b"></div>
+</aside>
 
 <footer class="site-footer">
   <div class="footer-inner">
