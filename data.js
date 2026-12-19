@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (61 articles, 5 per category).
+/* Aurelia Luxe — article data (65 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -5773,6 +5773,406 @@ window.ARTICLES = [
         ],
         "image": "images/makeup-over40-08.jpg",
         "caption": "Photo-ready holiday party makeup for women over 40, radiant and elegant."
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "category": "Fashion",
+    "title": "Valentine's Day Dresses This Year: 12 Romantic Red, Pink and Burgundy Looks for Date Night",
+    "excerpt": "Valentine's Day dresses this year: red satin slips, pink tulle midis, burgundy velvet wraps and elegant black dresses, with cold-weather layering tips for every date night plan.",
+    "intro": "Looking for Valentine's Day dresses that feel romantic and still work in February cold? This year the prettiest Valentine's dresses are red satin slips, blush pink tulle midis, burgundy velvet wraps and elegant black dresses with red heels. The secret most dress guides miss is layering: February in the USA, UK and Europe is cold, so every look below includes the coat, tights and shoes that make it wearable from dinner to the walk home. Choose by your plan, whether that is a candlelit dinner, a brunch date, a movie night or a Galentine's party, and by the color that flatters your skin tone.",
+    "image": "images/valentine-dresses-01.jpg",
+    "date": "Dec 19, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Red Satin Slip Dress for Dinner Dates",
+        "text": "A red satin slip midi is the defining Valentine's Day dress this year. The bias cut skims the body, satin catches candlelight, and the color needs no other statement. For February weather, layer a long camel or black wool coat over it, add sheer black tights and pointed heels, and carry a small gold clutch. Blue-based true red flatters fair and medium skin, while warm tomato red glows on deeper and golden skin tones. It is romantic, simple and impossible to get wrong.",
+        "bullets": [
+          "Best for: candlelit dinner, upscale restaurants.",
+          "Layer with: long wool coat, sheer tights, pointed heels.",
+          "Tip: satin shows every line, so choose seamless underwear."
+        ],
+        "image": "images/valentine-dresses-01.jpg",
+        "caption": "Red satin slip Valentine's Day dress with gold heels for date night."
+      },
+      {
+        "h": "2. Blush Pink Tulle Midi Dress",
+        "text": "Blush pink tulle is the softest, most romantic Valentine's dress you can wear. The layered skirt moves beautifully in photos and the pale pink suits brunch dates, daytime celebrations and anyone who finds red too bold. Pair it with a cream cropped cardigan or a fitted blazer for warmth, nude heels and pearl earrings. Fair skin looks fresh in blush, medium skin glows in deeper rose pink, and deeper skin is radiant in fuchsia pink tulle.",
+        "bullets": [
+          "Best for: brunch dates, daytime Valentine's plans.",
+          "Layer with: cream cardigan or fitted blazer.",
+          "Tip: nude heels keep tulle looking light and airy."
+        ],
+        "image": "images/valentine-dresses-02.jpg",
+        "caption": "Blush pink tulle midi Valentine's Day dress for a romantic brunch date."
+      },
+      {
+        "h": "3. Burgundy Velvet Wrap Dress",
+        "text": "Burgundy velvet is the cold-weather Valentine's dress that solves February. Velvet is warm, the wrap shape flatters every body, and long sleeves mean you may not even need a heavy coat for short walks. Deep burgundy suits every skin tone and looks expensive in evening light, especially with gold earrings and black ankle boots or heels. If your date involves any time outdoors, this is the smartest romantic dress on the list.",
+        "bullets": [
+          "Best for: cold evenings, dinner plus a walk, winter cities.",
+          "Layer with: black coat over shoulders, ankle boots.",
+          "Tip: wrap dresses define the waist without feeling tight."
+        ],
+        "image": "images/valentine-dresses-03.jpg",
+        "caption": "Burgundy velvet wrap Valentine's Day dress with long sleeves for cold weather."
+      },
+      {
+        "h": "4. Elegant Black Dress With Red Heels",
+        "text": "Not every Valentine's dress has to be red or pink. An elegant black midi with red heels and red lipstick is quietly romantic and endlessly reusable. The black dress does the sophistication, the red accents do the Valentine's theme, and you will wear the dress again all year. Add a red clutch or heart earrings to finish. This is the best Valentine's dress choice for women who prefer timeless style over trends.",
+        "bullets": [
+          "Best for: elegant dinners, women who dislike pink.",
+          "Layer with: black wool coat, sheer tights.",
+          "Tip: one red accent is chic, three is a theme."
+        ],
+        "image": "images/valentine-dresses-04.jpg",
+        "caption": "Elegant black Valentine's Day dress with red heels and red lipstick."
+      },
+      {
+        "h": "5. Heart-Print Dress for Daytime Dates",
+        "text": "Heart-print dresses are having a genuine moment this year, and a white or cream dress with small red hearts is cute without looking like a costume. It suits coffee dates, brunch, a museum afternoon or a casual Valentine's plan where a satin slip would feel overdressed. White sneakers or ballet flats keep it fresh, and a denim or camel jacket adds February warmth. Small prints read romantic, oversized prints read novelty, so keep the hearts delicate.",
+        "bullets": [
+          "Best for: coffee dates, brunch, casual daytime plans.",
+          "Layer with: camel jacket, ballet flats or white sneakers.",
+          "Tip: small heart prints look chic, giant ones look costume-like."
+        ],
+        "image": "images/valentine-dresses-05.jpg",
+        "caption": "White heart-print Valentine's Day dress for a cute daytime date."
+      },
+      {
+        "h": "6. Champagne Satin Dress With Gold Jewelry",
+        "text": "Champagne satin is the elegant alternative when red feels too obvious. The warm neutral glows in restaurant light, pairs with gold jewelry, and photographs beautifully. Choose a midi length with a draped neckline, add a burgundy or red lip to bring in the Valentine's color, and layer a long cream coat for the cold. Champagne flatters warm and golden skin tones most, while cool skin tones shine in pale blush satin instead.",
+        "bullets": [
+          "Best for: upscale dinner, elegant romantic style.",
+          "Layer with: long cream coat, gold heels.",
+          "Tip: a red or burgundy lip makes champagne feel Valentine's."
+        ],
+        "image": "images/valentine-dresses-06.jpg",
+        "caption": "Champagne satin Valentine's Day dress with gold jewelry."
+      },
+      {
+        "h": "7. Red Lace Midi Dress",
+        "text": "Red lace is classic romance, and searches for red lace dresses surge every Valentine's season. A fitted lace midi with scalloped edges looks intricate and feminine, especially with soft waves and nude heels. Keep accessories minimal because lace is already detailed, and add a black coat and tights for February. If you want a dress that unmistakably says Valentine's Day in every photo, red lace is the one.",
+        "bullets": [
+          "Best for: romantic dinner, photos, classic style.",
+          "Layer with: black coat, sheer tights, nude heels.",
+          "Tip: minimal jewelry lets lace be the detail."
+        ],
+        "image": "images/valentine-dresses-07.jpg",
+        "caption": "Red lace midi Valentine's Day dress for a romantic date night."
+      },
+      {
+        "h": "8. Modest Long-Sleeve Dress for Women Over 40",
+        "text": "Elegant Valentine's dressing has no age limit. A modest long-sleeve deep red or burgundy maxi with a defined waist, gold earrings and comfortable heels is sophisticated, warm and beautiful on women over 40. Rich jewel tones flatter mature skin, longer hemlines feel graceful, and a wrap or empire waist is comfortable through a long dinner. Confidence is the most attractive thing you can wear, and a dress you feel wonderful in always shows it.",
+        "bullets": [
+          "Best for: women over 40, modest style, formal dinner.",
+          "Layer with: elegant long coat, comfortable heels.",
+          "Tip: jewel tones like burgundy flatter mature skin beautifully."
+        ],
+        "image": "images/valentine-dresses-08.jpg",
+        "caption": "Modest long-sleeve deep red Valentine's dress for elegant women over 40."
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "category": "Fashion",
+    "title": "Casual Valentine's Day Outfits for Women: 12 Cute Cold-Weather Looks With Jeans and Sweaters",
+    "excerpt": "Casual Valentine's Day outfits for women: red sweaters with jeans, pink cardigans, heart-print knits and cozy cold-weather date looks that are cute, warm and easy to copy.",
+    "intro": "Not every Valentine's plan needs a dress. Casual Valentine's Day outfits are what most women actually search for, because February dates are often coffee, brunch, a movie, ice skating or a cozy dinner where jeans and a pretty sweater beat a satin slip. This year the cutest casual Valentine's looks are red and pink sweaters with jeans, heart-print knits, burgundy turtlenecks with skirts and tights, and camel blazers over white tees. Every outfit below is warm enough for real February weather in the USA, UK and Europe, and easy to build from pieces you may already own.",
+    "image": "images/casual-valentine-01.jpg",
+    "date": "Dec 19, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Red Sweater With Jeans and Ankle Boots",
+        "text": "A red sweater with blue jeans is the easiest casual Valentine's outfit there is. The red does the romantic theme, the jeans keep it relaxed, and ankle boots handle cold pavements. Tuck the front of the sweater in to define your waist, add gold hoop earrings and a red or berry lip, and you look intentional in five minutes. Choose a fitted or slightly cropped sweater for a date, and a long coat over the top for the walk.",
+        "bullets": [
+          "Best for: coffee dates, casual dinner, first dates.",
+          "Pieces: red sweater, straight jeans, ankle boots.",
+          "Tip: a front tuck makes any sweater look styled."
+        ],
+        "image": "images/casual-valentine-01.jpg",
+        "caption": "Casual Valentine's Day outfit with red sweater, jeans and ankle boots."
+      },
+      {
+        "h": "2. Pink Cardigan With White Jeans",
+        "text": "A soft pink cardigan with white jeans is fresh, feminine and perfect for a daytime Valentine's date. Button the cardigan as a top or layer it over a white camisole, add ballet flats or white sneakers, and finish with pearl earrings. White jeans brighten grey February days, and pink near the face gives a healthy glow in photos. Swap in cream trousers if white denim feels too summery where you live.",
+        "bullets": [
+          "Best for: brunch, daytime dates, Galentine's coffee.",
+          "Pieces: pink cardigan, white jeans, ballet flats.",
+          "Tip: pink near the face acts like blush in photos."
+        ],
+        "image": "images/casual-valentine-02.jpg",
+        "caption": "Pink cardigan with white jeans casual Valentine's Day outfit."
+      },
+      {
+        "h": "3. Burgundy Turtleneck, Skirt, Tights and Boots",
+        "text": "For a dressier casual look that still handles the cold, pair a burgundy turtleneck with a black mini or midi skirt, opaque tights and knee boots. The burgundy is romantic, the turtleneck and tights are genuinely warm, and the boots make it practical. Add a long black coat and gold earrings. This outfit works for a movie date, a casual dinner or drinks, and it photographs like you made an effort without wearing a dress.",
+        "bullets": [
+          "Best for: movie dates, casual dinner, cold cities.",
+          "Pieces: burgundy turtleneck, skirt, tights, knee boots.",
+          "Tip: opaque tights are warmer and sleeker than sheer."
+        ],
+        "image": "images/casual-valentine-03.jpg",
+        "caption": "Burgundy turtleneck with skirt, tights and boots cold-weather Valentine's outfit."
+      },
+      {
+        "h": "4. Heart-Print Sweater With Jeans",
+        "text": "Heart-print sweaters are the playful face of casual Valentine's style. A cream sweater with a red or pink heart, worn with jeans and sneakers, is cute for coffee, a market stroll or a cozy at-home date. Keep the rest simple so the heart is the statement, and add a red lip or pink blush to tie the look together. It is also the easiest Galentine's outfit to coordinate with friends for photos.",
+        "bullets": [
+          "Best for: coffee dates, at-home dates, Galentine's photos.",
+          "Pieces: heart sweater, jeans, white sneakers.",
+          "Tip: one heart motif is cute, head-to-toe hearts is costume."
+        ],
+        "image": "images/casual-valentine-04.jpg",
+        "caption": "Cream heart-print sweater with jeans cute casual Valentine's outfit."
+      },
+      {
+        "h": "5. Camel Blazer, White Tee and Jeans",
+        "text": "For a first date where you want to look polished but not try-hard, a camel blazer over a white tee and jeans is perfect. The blazer adds structure and warmth, the jeans keep it casual, and loafers or clean sneakers finish the smart-casual balance. Add a red lip or a pink scarf for the Valentine's touch. This outfit also transitions from a daytime date to evening drinks without changing a thing.",
+        "bullets": [
+          "Best for: first dates, smart-casual dinner, drinks.",
+          "Pieces: camel blazer, white tee, jeans, loafers.",
+          "Tip: a red lip turns a neutral outfit Valentine's-ready."
+        ],
+        "image": "images/casual-valentine-05.jpg",
+        "caption": "Camel blazer with white tee and jeans smart casual Valentine's outfit."
+      },
+      {
+        "h": "6. Pink Knit Sweater Dress With Boots",
+        "text": "A pink knit sweater dress is cozy and romantic at the same time, which is exactly February dressing. The knit keeps you warm, the pink keeps it Valentine's, and knee boots plus a long coat make it weatherproof. Belt it if you want waist definition, or wear it relaxed with chunky boots for a softer look. It suits dinner dates, winter walks and any plan where a thin dress would leave you freezing.",
+        "bullets": [
+          "Best for: dinner dates, winter walks, cold weather.",
+          "Pieces: pink sweater dress, knee boots, long coat.",
+          "Tip: a belt instantly makes knit dresses look styled."
+        ],
+        "image": "images/casual-valentine-06.jpg",
+        "caption": "Pink knit sweater dress with boots and coat winter Valentine's outfit."
+      },
+      {
+        "h": "7. Leather Jacket Over a Pink Top",
+        "text": "A black leather jacket over a pink top and jeans gives casual Valentine's style an edge. The pink keeps it romantic, the leather keeps it cool, and the combination suits concerts, casual bars and city dates. Add ankle boots, silver or gold hoops and a berry lip. If red and pink dresses are not your personality, this is how you do Valentine's in your own style.",
+        "bullets": [
+          "Best for: concerts, city dates, edgy style.",
+          "Pieces: leather jacket, pink top, jeans, ankle boots.",
+          "Tip: pink under black leather reads romantic, not sweet."
+        ],
+        "image": "images/casual-valentine-07.jpg",
+        "caption": "Black leather jacket over pink top with jeans casual Valentine's outfit."
+      },
+      {
+        "h": "8. Burgundy Sweater, Plaid Scarf and Jeans",
+        "text": "A burgundy sweater with a plaid scarf and jeans is the coziest casual Valentine's outfit for genuinely cold days. The scarf adds pattern and warmth, burgundy is romantic without shouting, and the whole look suits brunch, ice skating, a winter market or a long walk with hot chocolate. Finish with warm boots and a long coat. Looking comfortable and warm is attractive, and this outfit proves casual can still be cute.",
+        "bullets": [
+          "Best for: ice skating, winter markets, brunch, very cold days.",
+          "Pieces: burgundy sweater, plaid scarf, jeans, warm boots.",
+          "Tip: a patterned scarf makes plain sweaters look styled."
+        ],
+        "image": "images/casual-valentine-08.jpg",
+        "caption": "Burgundy sweater with plaid scarf and jeans cozy Valentine's brunch outfit."
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "category": "Skin Glow",
+    "title": "Valentine's Day Makeup Looks This Year: 12 Easy Red Lip, Pink Blush and Soft Glam Ideas",
+    "excerpt": "Valentine's Day makeup looks this year: classic red lips, pink blush soft glam, burgundy lips, rose gold shimmer and easy date-night makeup that lasts through dinner.",
+    "intro": "Valentine's Day makeup should look romantic in candlelight, fresh in photos and still be there after dinner. This year the prettiest Valentine's makeup looks are classic red lips with winged liner, pink blush soft glam, burgundy wine lips, rose gold shimmer eyes and dewy skin with glossy pink lips. The rule is balance: one statement feature, either bold lips or shimmering eyes, with soft blush tying it together. Below are the date-night makeup looks to copy for every Valentine's plan, from a fancy dinner to a cozy coffee date, including an elegant option for women over 40.",
+    "image": "images/valentine-makeup-01.jpg",
+    "date": "Dec 19, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Classic Red Lips With Winged Liner",
+        "text": "Red lipstick with winged eyeliner is the timeless Valentine's makeup look. Keep skin fresh and luminous, eyes neutral with a sharp black wing, and choose a blue-based red that makes teeth look whiter in photos. It pairs with red, black, pink and champagne dresses alike. Line lips first, blot and reapply once, and the color will survive dinner. If you wear one bold makeup look all year, make it this one on Valentine's Day.",
+        "bullets": [
+          "Best for: dinner dates, red and black dresses.",
+          "Products: blue-red lipstick, liquid liner, luminous base.",
+          "Tip: blot and reapply for a lip that lasts through dinner."
+        ],
+        "image": "images/valentine-makeup-01.jpg",
+        "caption": "Classic red lipstick with winged eyeliner Valentine's Day makeup look."
+      },
+      {
+        "h": "2. Pink Blush Soft Glam",
+        "text": "Pink blush soft glam is the romantic makeup look of the season. Blend pink cream blush high across the cheeks, add soft brown eyeshadow and fluttery mascara, and finish with glossy pink lips. The matching pink on cheeks and lips looks fresh, youthful and expensive, and it suits pink, cream and floral dresses perfectly. It is also forgiving to apply, which makes it ideal if bold red lips feel like too much.",
+        "bullets": [
+          "Best for: brunch dates, pink dresses, soft romantic style.",
+          "Products: pink cream blush, brown shadow, pink gloss.",
+          "Tip: match blush and lip shades for a polished finish."
+        ],
+        "image": "images/valentine-makeup-02.jpg",
+        "caption": "Pink blush soft glam Valentine's Day makeup with glossy pink lips."
+      },
+      {
+        "h": "3. Burgundy Wine Lips",
+        "text": "Burgundy lipstick is the sophisticated Valentine's lip. Wine and merlot tones match burgundy dresses and velvet, make teeth look whiter, and read elegant rather than obvious. Pair burgundy lips with soft neutral eyes and gold jewelry, or with gold shimmer eyes for full glamour. Line carefully for crisp edges, and choose satin or matte finishes for longevity through a long dinner.",
+        "bullets": [
+          "Best for: burgundy and black dresses, elegant dinners.",
+          "Products: burgundy lipstick, lip liner, neutral shadows.",
+          "Tip: berry-leaning burgundy flatters fair skin most."
+        ],
+        "image": "images/valentine-makeup-03.jpg",
+        "caption": "Burgundy wine lipstick Valentine's Day makeup with soft neutral eyes."
+      },
+      {
+        "h": "4. Rose Gold Shimmer Eyes",
+        "text": "Rose gold shimmer eyeshadow is made for Valentine's candlelight. Wash rose gold shimmer over the lids, add brown liner and mascara, and keep lips nude and glossy so the eyes glow. The warm pink-gold tone flatters every eye color and pairs with champagne, blush and gold dresses. Press the shimmer on with a fingertip for maximum sparkle with zero fallout.",
+        "bullets": [
+          "Best for: champagne and blush dresses, candlelit dinner.",
+          "Products: rose gold shimmer shadow, brown liner, nude gloss.",
+          "Tip: fingertip application gives the most intense shimmer."
+        ],
+        "image": "images/valentine-makeup-04.jpg",
+        "caption": "Rose gold shimmer eyeshadow Valentine's Day makeup with nude glossy lips."
+      },
+      {
+        "h": "5. Soft Pink Eyeshadow With Heart Liner",
+        "text": "For a cute, playful Valentine's look, soft pink eyeshadow with a tiny heart drawn at the outer corner of the eyeliner is adorable in close-up photos. Keep the rest simple: fresh skin, pink blush and glossy lips. Draw the heart with a fine liquid liner pen, practicing once on your hand first. It suits Galentine's parties, casual dates and anyone who loves a sweet detail.",
+        "bullets": [
+          "Best for: Galentine's parties, casual dates, cute style.",
+          "Products: pink eyeshadow, fine liquid liner, pink gloss.",
+          "Tip: practice the heart on your hand before your eye."
+        ],
+        "image": "images/valentine-makeup-05.jpg",
+        "caption": "Soft pink eyeshadow with tiny heart eyeliner Valentine's makeup."
+      },
+      {
+        "h": "6. Dewy Skin and Glossy Pink Lips",
+        "text": "Dewy skin with glossy pink lips is the fresh, healthy Valentine's makeup that suits daytime dates. Use a skin tint instead of heavy foundation, cream blush for glow, curled lashes with mascara, and a pink lip gloss or oil. It looks like your skin on its best day, photographs beautifully in daylight, and takes ten minutes. Perfect with casual outfits, heart sweaters and brunch plans.",
+        "bullets": [
+          "Best for: daytime dates, casual outfits, minimal makeup lovers.",
+          "Products: skin tint, cream blush, pink lip gloss.",
+          "Tip: cream products keep winter skin looking dewy, not dry."
+        ],
+        "image": "images/valentine-makeup-06.jpg",
+        "caption": "Dewy skin with glossy pink lips fresh Valentine's Day makeup."
+      },
+      {
+        "h": "7. Soft Brown Smoky Eyes With Rose Lips",
+        "text": "Soft brown smoky eyes with rose lipstick is romantic without being dramatic. Blend warm brown shadow into the crease, smudge liner along the lash line, and add rose satin lips. Brown smoky eyes flatter every eye color, suit every dress color, and look elegant in evening light. It is the date-night makeup to choose when you want polish that never looks overdone.",
+        "bullets": [
+          "Best for: evening dates, every dress color.",
+          "Products: brown shadow palette, rose lipstick, mascara.",
+          "Tip: smudged liner is softer and easier than a sharp wing."
+        ],
+        "image": "images/valentine-makeup-07.jpg",
+        "caption": "Soft brown smoky eyes with rose lipstick Valentine's date makeup."
+      },
+      {
+        "h": "8. Elegant Valentine's Makeup Over 40",
+        "text": "Elegant Valentine's makeup over 40 is about radiance: dewy base, soft champagne or rose shimmer eyes, cream blush placed high on the cheekbones, brown liner and berry satin lips. Avoid heavy matte foundation and chunky glitter, which settle into lines. Berry lips make teeth look whiter and suit burgundy, emerald and navy dresses. This look photographs beautifully and feels as good as it looks through a long romantic dinner.",
+        "bullets": [
+          "Best for: women over 40, elegant dinner dates.",
+          "Products: dewy base, cream blush, berry satin lipstick.",
+          "Tip: satin lips and cream blush keep mature skin radiant."
+        ],
+        "image": "images/valentine-makeup-08.jpg",
+        "caption": "Elegant Valentine's Day makeup for women over 40 with berry lips."
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "category": "Fashion",
+    "title": "Galentine's Day Outfits for Women This Year: 12 Pink Brunch, Dinner and Pajama Party Looks",
+    "excerpt": "Galentine's Day outfits for women this year: pink brunch dresses, satin pajama party looks, red and pink dinner glam and cozy movie-night outfits to match with your friends.",
+    "intro": "Galentine's Day, the February celebration of female friendship, keeps growing every year, and Galentine's Day outfits are now as searched as Valentine's dresses themselves. This year the cutest Galentine's looks are pink brunch dresses, matching satin pajamas, red and pink dinner glam, heart-print sweaters and cozy movie-night loungewear. The fun is coordinating with your friends without wearing identical outfits: pick a color palette of pink, red and cream, then let everyone interpret it in her own style. Below are Galentine's outfit ideas for every plan, from brunch to a pajama party.",
+    "image": "images/galentine-outfits-01.jpg",
+    "date": "Dec 19, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Pink Brunch Dresses With Friends",
+        "text": "Pink dresses at a flower-filled brunch table is the classic Galentine's photo. Mix shades, blush, rose, fuchsia and cream, so the group looks coordinated but not uniform, and add heels or ballet flats depending on the venue. A February brunch in the USA, UK or Europe means coats and tights for the trip there, so choose midi lengths that layer well. Book the table early, Galentine's brunch spots fill fast.",
+        "bullets": [
+          "Best for: Galentine's brunch, group photos.",
+          "Palette: blush, rose, fuchsia and cream.",
+          "Tip: mixed pink shades photograph better than identical dresses."
+        ],
+        "image": "images/galentine-outfits-01.jpg",
+        "caption": "Friends in pink dresses Galentine's Day brunch outfits with flowers."
+      },
+      {
+        "h": "2. Matching Pink Satin Pajamas",
+        "text": "A Galentine's pajama party calls for matching pink satin pajamas, popcorn, face masks and a favorite rom-com. Satin sets look glamorous in photos while feeling like a sleepover, and everyone can match exactly or mix pink shades. Add fluffy socks, heart headbands and glossy lip balm for the full effect. It is the coziest Galentine's outfit and the easiest to organize at home.",
+        "bullets": [
+          "Best for: pajama parties, at-home Galentine's, movie marathons.",
+          "Palette: pink satin, cream, red accents.",
+          "Tip: matching sets make the cutest group photos."
+        ],
+        "image": "images/galentine-outfits-02.jpg",
+        "caption": "Friends in matching pink satin pajamas Galentine's pajama party outfits."
+      },
+      {
+        "h": "3. Red and Pink Dinner Glam",
+        "text": "For a Galentine's dinner out, red and pink glam dresses are the statement. Velvet, satin and sequin textures in scarlet, burgundy and fuchsia look rich together in evening light, especially with gold heels and berry lips. Long coats and tights handle February cold between venues. This is the Galentine's outfit for a fancy restaurant, cocktails and photos that look like a magazine editorial.",
+        "bullets": [
+          "Best for: Galentine's dinner, cocktails, evening photos.",
+          "Palette: scarlet, burgundy, fuchsia, gold accents.",
+          "Tip: rich textures like velvet and satin elevate group photos."
+        ],
+        "image": "images/galentine-outfits-03.jpg",
+        "caption": "Friends in red and pink glam dresses Galentine's Day dinner outfits."
+      },
+      {
+        "h": "4. Heart-Print Sweaters With Jeans",
+        "text": "Heart-print sweaters with jeans are the casual Galentine's uniform. Everyone wears a different heart sweater, cream, pink, red or burgundy, with jeans and sneakers, and the group looks coordinated for coffee, shopping or a winter walk. It is warm, comfortable and budget-friendly because most women already own the jeans. Add matching red lipstick or pink blush to tie the group look together.",
+        "bullets": [
+          "Best for: coffee dates with friends, shopping, winter walks.",
+          "Palette: cream, pink, red and burgundy hearts.",
+          "Tip: different heart sweaters beat identical ones for photos."
+        ],
+        "image": "images/galentine-outfits-04.jpg",
+        "caption": "Friends in heart-print sweaters with jeans casual Galentine's outfits."
+      },
+      {
+        "h": "5. Pink and Red Color-Block Street Style",
+        "text": "Pink and red color-blocking is fashion-forward Galentine's dressing. Think a pink coat over a red dress, red trousers with a pink sweater, or burgundy boots with a blush outfit. The two colors were once considered a clash and are now a deliberate, joyful combination that photographs brilliantly on city streets. Coordinate so each friend leads with a different color and the group becomes a walking palette.",
+        "bullets": [
+          "Best for: city Galentine's, street-style photos, fashion lovers.",
+          "Palette: pink and red color-block, burgundy accents.",
+          "Tip: let each friend lead with a different color."
+        ],
+        "image": "images/galentine-outfits-05.jpg",
+        "caption": "Friends in pink and red color-block Galentine's street style outfits."
+      },
+      {
+        "h": "6. Cozy Pink Loungewear Movie Night",
+        "text": "A Galentine's movie night needs cozy pink loungewear: soft knit sets, oversized sweaters, leggings and fluffy socks. Choose blush, rose and cream tones so the group still looks coordinated on the sofa, and add blankets, hot chocolate and heart-shaped snacks. Comfort is the dress code, and the photos will be just as cute as a dressed-up dinner, with none of the February cold.",
+        "bullets": [
+          "Best for: movie nights, at-home Galentine's, cozy plans.",
+          "Palette: blush, rose and cream loungewear.",
+          "Tip: coordinated tones make sofa photos look intentional."
+        ],
+        "image": "images/galentine-outfits-06.jpg",
+        "caption": "Friends in cozy pink loungewear Galentine's movie night outfits."
+      },
+      {
+        "h": "7. Pastel Pink Cafe Brunch Outfits",
+        "text": "Pastel pink cafe outfits are soft and pretty for a daytime Galentine's. Think blush cardigans, cream skirts, pink knit dresses and ballet flats, with pearl earrings and glossy lips. Pastels brighten grey February light and suit cute cafes, bakeries and afternoon tea. Layer long cream coats over everything for the journey, and keep a pink lip gloss in every bag for touch-ups between photos.",
+        "bullets": [
+          "Best for: cafe brunch, afternoon tea, daytime Galentine's.",
+          "Palette: pastel pink, cream, white.",
+          "Tip: pastels brighten skin in grey February daylight."
+        ],
+        "image": "images/galentine-outfits-07.jpg",
+        "caption": "Friends in pastel pink cafe brunch Galentine's Day outfits."
+      },
+      {
+        "h": "8. Party Dresses With Heart Balloons",
+        "text": "End Galentine's season with a party: pink and red party dresses, heart balloons, a photo booth corner and your favorite playlist. Sequin, satin and tulle textures in every shade of pink and red make the group sparkle, and heart balloons do the decorating for you. Heels or sparkly flats both work at home. It is the most joyful Galentine's outfit idea, because celebrating friendship deserves a proper party.",
+        "bullets": [
+          "Best for: Galentine's parties, photo booths, celebrations.",
+          "Palette: pink and red party dresses, gold accents.",
+          "Tip: heart balloons are instant Galentine's decoration."
+        ],
+        "image": "images/galentine-outfits-08.jpg",
+        "caption": "Friends in pink party dresses with heart balloons Galentine's party outfits."
       }
     ]
   }
