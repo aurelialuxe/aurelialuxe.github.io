@@ -267,6 +267,28 @@ function renderHome(){
   var trending = ARTICLES.slice().sort(byCatOrder);
   renderGrid($("#trendingGrid"), trending);
   $("#feedCount").textContent = ARTICLES.length + " editor-picked stories across " + CAT_ORDER.length + " categories.";
+  var mr = $("#mostReadGrid");
+  if(mr){
+    var picks = ARTICLES.slice().sort(byCatOrder).slice(0,6);
+    mr.innerHTML = picks.map(function(a){
+      return '<a href="'+articlePath(a)+'" data-article="'+a.id+'"><div><span>'+esc(a.category)+'</span><h3>'+esc(a.title)+'</h3></div></a>';
+    }).join("");
+    bindCards(mr);
+  }
+  var cs = $("#categorySections");
+  if(cs){
+    cs.innerHTML = CAT_ORDER.map(function(c){
+      var list = ARTICLES.filter(function(a){ return a.category===c; }).sort(function(a,b){ return b.id-a.id; }).slice(0,3);
+      if(!list.length) return "";
+      return '<section class="section"><div class="cat-section-head"><h2>'+esc(c)+'</h2>'
+        + '<a href="'+catURL(c)+'" data-cat="'+escAttr(c)+'">View All →</a></div>'
+        + '<div class="article-grid">' + list.map(cardHTML).join("") + '</div></section>';
+    }).join("");
+    bindCards(cs);
+    cs.querySelectorAll("[data-cat]").forEach(function(el){
+      el.addEventListener("click", function(e){ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button) return; e.preventDefault(); openCategory(el.getAttribute("data-cat")); });
+    });
+  }
   var foot = $("#footerCats"); foot.innerHTML = CAT_ORDER.map(function(c){ return '<li><a href="'+catURL(c)+'" data-cat="'+escAttr(c)+'">'+esc(c)+'</a></li>'; }).join("");
   foot.querySelectorAll("[data-cat]").forEach(function(el){ el.addEventListener("click", function(e){ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button) return; e.preventDefault(); openCategory(el.getAttribute("data-cat")); }); });
 }

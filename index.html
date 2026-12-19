@@ -7,7 +7,7 @@
 <title>Aurelia Luxe — Women's Fashion, Beauty, Makeup & Hair Tips</title><!-- SEO-ENHANCE-HAIR-HOME -->
 <meta name="description" content="Aurelia Luxe: women\'s fashion outfit ideas, beauty, makeup, hair care tips, wedding guest dresses and style guides for USA and Europe readers.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#0F172A">
+<meta name="theme-color" content="#FBF7F1">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Aurelia Luxe — Women's Fashion, Beauty, Makeup & Hair">
@@ -29,6 +29,7 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body data-theme="default">
+<div class="topbar">Women's Fashion · Beauty · Makeup · Hair — New Guides Every Day</div>
 <header class="site-header" id="top">
   <div class="header-inner">
     <a class="logo" href="/" data-nav="home" aria-label="Aurelia Luxe home">
@@ -98,6 +99,29 @@
         <p id="feedCount"></p>
       </div>
       <div class="article-grid" id="trendingGrid"></div>
+    </section>
+
+
+    <div class="section-band"><section class="section" id="mostReadSection">
+      <div class="section-head">
+        <span class="eyebrow">Editors' picks</span>
+        <h2>Most Read This Week</h2>
+      </div>
+      <div class="most-read" id="mostReadGrid"></div>
+    </section></div>
+
+    <div id="categorySections"></div>
+
+    <section class="section">
+      <div class="newsletter">
+        <span class="eyebrow">The Aurelia Edit</span>
+        <h2>Style Inspiration, Straight to Your Inbox</h2>
+        <p>Join women across the USA and Europe who start their week with our prettiest outfit ideas, viral nails, hair and makeup guides.</p>
+        <form onsubmit="event.preventDefault(); this.innerHTML='<p><strong>Welcome to The Aurelia Edit!</strong> Your first style guide is on its way.</p>';">
+          <input type="email" placeholder="Your email address" aria-label="Email address" required>
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+      </div>
     </section>
 
     <section class="editor-note section">
