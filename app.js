@@ -43,7 +43,8 @@ var CATEGORIES = {
     img:"https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=80",
     banner:"Strong, healthy, sustainable"}
 };
-var CAT_ORDER = Object.keys(CATEGORIES);
+function byCatOrder(a,b){var d=CAT_ORDER.indexOf(a.category)-CAT_ORDER.indexOf(b.category);return d!==0?d:b.id-a.id;}
+var CAT_ORDER = ["Fashion", "Viral Nails Ideas", "Hair Tips", "Skin Glow", "Wedding Dress", "Home Decor", "Lose Weight", "Reddit Story", "Games"];
 
 function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
 function escAttr(s){ return esc(s).replace(/"/g,"&quot;"); }
@@ -246,7 +247,7 @@ function renderHome(){
   syncArticleURL(null);
   applyTheme(null);
   setBanner("The Royal Editorial","Luxury, Stories & Trends — Curated for You","Fashion, beauty, home, games and the stories America is talking about — all in one elegant place.");
-  var featured = ARTICLES.slice(0,3);
+  var featured = ARTICLES.slice().sort(byCatOrder).slice(0,3);
   var f = featured[0];
   $("#heroSection").innerHTML =
     '<a class="hero-feature" href="'+articlePath(f)+'" data-article="'+f.id+'">'+imgTag(f.image, f.title, null, {w:1200,h:750,eager:true})
@@ -263,7 +264,7 @@ function renderHome(){
   $("#categoryGrid").querySelectorAll("[data-cat]").forEach(function(el){
     el.addEventListener("click", function(e){ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button) return; e.preventDefault(); openCategory(el.getAttribute("data-cat")); });
   });
-  var trending = ARTICLES.slice().sort(function(a,b){ return b.id - a.id; });
+  var trending = ARTICLES.slice().sort(byCatOrder);
   renderGrid($("#trendingGrid"), trending);
   $("#feedCount").textContent = ARTICLES.length + " editor-picked stories across " + CAT_ORDER.length + " categories.";
   var foot = $("#footerCats"); foot.innerHTML = CAT_ORDER.map(function(c){ return '<li><a href="'+catURL(c)+'" data-cat="'+escAttr(c)+'">'+esc(c)+'</a></li>'; }).join("");
