@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (65 articles, 5 per category).
+/* Aurelia Luxe — article data (69 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -6173,6 +6173,406 @@ window.ARTICLES = [
         ],
         "image": "images/galentine-outfits-08.jpg",
         "caption": "Friends in pink party dresses with heart balloons Galentine's party outfits."
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "category": "Fashion",
+    "title": "Christmas Day Outfits for Women This Year: 12 Cozy Elegant Looks for Family Dinner and Photos",
+    "excerpt": "Christmas Day outfits for women this year: red sweaters, tartan skirts, emerald velvet, Fair Isle knits and cozy elegant looks for family dinner, brunch and photos.",
+    "intro": "Christmas Day outfits are different from Christmas party outfits. The day starts with pajamas and coffee, moves to brunch or church, and ends around a family dinner table where you will be photographed, hugged and asked to help in the kitchen. The best Christmas Day outfit for women is cozy enough for a long day at home, elegant enough for family photos, and festive without sequins. This year the winning formula is one rich color, red, emerald, burgundy or tartan, with soft knit textures, cream or winter white to brighten winter light, and comfortable shoes you can stand in. Below are the Christmas Day looks to copy for every plan, from a casual brunch to a formal dinner, including an elegant option for women over 40.",
+    "image": "images/christmas-day-outfits-01.jpg",
+    "date": "Dec 20, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Red Sweater With Cream Trousers for Family Dinner",
+        "text": "A red knit sweater with cream wide-leg trousers is the Christmas Day outfit that works in every family photo. Red gives the festive color, cream keeps it soft and elegant rather than costume-like, and the knit is comfortable through a long dinner. Add gold earrings, a berry lip and loafers or low block heels you can stand in while helping serve. If red feels bold, choose deep cranberry or burgundy red, which flatters every skin tone in warm indoor light.",
+        "bullets": [
+          "Best for: family dinner, hosting at home, photos.",
+          "Pieces: red sweater, cream trousers, gold earrings.",
+          "Tip: cream near the face brightens winter skin in photos."
+        ],
+        "image": "images/christmas-day-outfits-01.jpg",
+        "caption": "Red sweater with cream trousers Christmas Day outfit for family dinner."
+      },
+      {
+        "h": "2. Tartan Midi Skirt With Cream Sweater",
+        "text": "Tartan is the heritage Christmas pattern, and a tartan midi skirt with a cream sweater is timeless, modest and photogenic. The skirt does all the festive work, so keep the top plain, add opaque tights and ankle boots if you are traveling to family, and finish with small gold hoops. Red-and-green tartan suits traditional celebrations, while burgundy or navy tartan feels quieter and more modern. It is also the easiest Christmas Day outfit to rewear all winter.",
+        "bullets": [
+          "Best for: church, family lunch, traditional Christmas.",
+          "Pieces: tartan midi skirt, cream sweater, tights, boots.",
+          "Tip: tuck the sweater front in to define your waist."
+        ],
+        "image": "images/christmas-day-outfits-02.jpg",
+        "caption": "Tartan midi skirt with cream sweater elegant Christmas Day outfit."
+      },
+      {
+        "h": "3. Emerald Velvet Wrap Dress",
+        "text": "Emerald green velvet is the elegant Christmas Day dress for a formal family dinner. Velvet catches candlelight, the wrap shape flatters every body and stays comfortable after a big meal, and long sleeves mean no cardigan is needed indoors. Gold earrings and nude or black heels finish it. Emerald suits fair, medium and deep skin tones, and unlike red it photographs rich rather than bright. If your Christmas dinner is dressy, this is the look.",
+        "bullets": [
+          "Best for: formal dinner, evening celebration, photos.",
+          "Pieces: emerald velvet wrap dress, gold earrings, heels.",
+          "Tip: wrap dresses are the most comfortable dressy option after dinner."
+        ],
+        "image": "images/christmas-day-outfits-03.jpg",
+        "caption": "Emerald velvet wrap dress elegant Christmas Day dinner outfit."
+      },
+      {
+        "h": "4. Fair Isle Sweater With Jeans for Cozy Brunch",
+        "text": "For a relaxed Christmas Day at home or a casual brunch, a Fair Isle sweater with straight jeans is cozy, festive and effortless. The Nordic pattern reads Christmas instantly without a novelty print, and jeans keep it comfortable for floor-sitting, gift-opening and kitchen duty. Add warm socks, loafers or slippers indoors, and a red lip or berry blush for photos. Cream, red and burgundy Fair Isle knits are the most flattering and the easiest to rewear in January.",
+        "bullets": [
+          "Best for: brunch, casual family day, at-home Christmas.",
+          "Pieces: Fair Isle sweater, jeans, loafers.",
+          "Tip: a berry lip makes a cozy knit photo-ready."
+        ],
+        "image": "images/christmas-day-outfits-04.jpg",
+        "caption": "Fair Isle sweater with jeans cozy Christmas Day brunch outfit."
+      },
+      {
+        "h": "5. Winter White Knit Dress With Gold Jewelry",
+        "text": "Winter white is the quiet-luxury Christmas Day look. A cream or ivory knit midi dress with gold jewelry looks expensive in daylight photos, feels like loungewear, and stands out beautifully against a green tree and red decorations. Add a burgundy or red lip for the festive accent, and knee boots if you are going out. Monochrome cream also hides the visual clutter of a busy family room, so you look calm and polished in every picture.",
+        "bullets": [
+          "Best for: Christmas lunch, elegant hosting, photos.",
+          "Pieces: cream knit dress, gold jewelry, knee boots.",
+          "Tip: one red accent, lip or nails, makes winter white festive."
+        ],
+        "image": "images/christmas-day-outfits-05.jpg",
+        "caption": "Winter white knit dress with gold jewelry Christmas Day outfit."
+      },
+      {
+        "h": "6. Burgundy Sweater Dress With Knee-High Boots",
+        "text": "A burgundy sweater dress with knee-high boots is warm, elegant and made for traveling between family homes on Christmas Day. Burgundy is the most flattering festive color for most women, the knit dress needs no styling, and boots handle cold pavements and wet weather. Add a long camel or black coat for the journey and gold earrings for dinner. Belt it for waist definition or wear it relaxed; either way it looks intentional.",
+        "bullets": [
+          "Best for: visiting family, dinner out, cold weather.",
+          "Pieces: burgundy sweater dress, knee boots, long coat.",
+          "Tip: tonal burgundy from dress to lip looks expensive."
+        ],
+        "image": "images/christmas-day-outfits-06.jpg",
+        "caption": "Burgundy sweater dress with knee-high boots Christmas Day outfit."
+      },
+      {
+        "h": "7. Matching Plaid Pajamas for Christmas Morning",
+        "text": "Christmas morning deserves its own outfit: matching plaid pajamas. Red plaid flannel sets are nostalgic, warm and made for gift-opening photos, and coordinating the whole family or your partner makes the pictures. Choose soft cotton flannel, add fluffy socks and a mug of coffee, and you have the coziest Christmas look of the day. The trick is treating pajamas as the morning look, then changing into a sweater outfit for lunch so the day feels special in stages.",
+        "bullets": [
+          "Best for: Christmas morning, gift opening, family photos.",
+          "Pieces: plaid pajama set, fluffy socks, coffee.",
+          "Tip: match colors, not identical sets, for the best photos."
+        ],
+        "image": "images/christmas-day-outfits-07.jpg",
+        "caption": "Red plaid matching pajamas cozy Christmas morning outfit."
+      },
+      {
+        "h": "8. Elegant Black Knit Dress for Women Over 40",
+        "text": "Elegant Christmas dressing over 40 is about rich texture and comfort: a black knit midi dress with pearl earrings, a red or berry lip and comfortable block heels. Black knit skims without clinging, pearls lift the face in photos, and the festive color comes from lipstick, nails or a burgundy scarf. Add a gold brooch or velvet headband if you want one holiday detail. You will look polished at dinner and still feel wonderful at midnight.",
+        "bullets": [
+          "Best for: women over 40, formal family dinner.",
+          "Pieces: black knit dress, pearls, berry lip, block heels.",
+          "Tip: pearls and a berry lip do the festive work elegantly."
+        ],
+        "image": "images/christmas-day-outfits-08.jpg",
+        "caption": "Elegant black knit dress with pearls Christmas outfit for women over 40."
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "category": "Fashion",
+    "title": "Apres-Ski Outfits for Women This Year: 12 Chic Lodge, Chalet and Snow Boot Looks",
+    "excerpt": "Apres-ski outfits for women this year: Fair Isle knits, winter white puffers, faux fur, moon boots and chic lodge and chalet looks for ski trips and snowy city days.",
+    "intro": "Apres-ski outfits have become a fashion moment of their own, searched by women planning ski trips to Aspen, Park City and the Alps, and by women who simply love the cozy-glam lodge look in the city. A great apres-ski outfit for women has three parts: a knit with personality, boots that handle snow and slush, and one glamorous piece that photographs well in warm lodge light. This year the look splits into two camps, classic Fair Isle and faux fur, or quiet winter-white monochrome with cashmere layers. Below are the apres-ski looks to copy for the lodge bar, a chalet dinner, a snowy village stroll and an apres-ski party, with layering tips so you stay warm outside and comfortable inside.",
+    "image": "images/apres-ski-outfits-01.jpg",
+    "date": "Dec 20, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cream Fair Isle Knit With Moon Boots",
+        "text": "The classic apres-ski outfit is a cream Fair Isle sweater, black leggings or ski trousers, and white moon boots. The Nordic pattern signals alpine instantly, moon boots handle deep snow, and the cream knit glows in lodge light. Add gold hoops, a red lip and a beanie you can take off indoors. This is the look to wear from the last lift to the lodge bar without changing, and it photographs like a postcard.",
+        "bullets": [
+          "Best for: lodge bar, first apres-ski afternoon.",
+          "Pieces: Fair Isle knit, leggings, moon boots.",
+          "Tip: cream knit plus red lip is the classic alpine pairing."
+        ],
+        "image": "images/apres-ski-outfits-01.jpg",
+        "caption": "Cream Fair Isle knit with moon boots classic apres-ski outfit."
+      },
+      {
+        "h": "2. Winter White Monochrome Puffer Look",
+        "text": "Winter white monochrome is the quiet-luxury apres-ski look: ivory puffer, cream knit, cream trousers and white snow boots. Tonal whites look expensive against snow, photograph beautifully, and work from an alpine village stroll to a chalet lunch. Mix textures, matte puffer, soft knit, smooth boot, so the outfit has depth. Add champagne-gold sunglasses and a caramel bag for warmth. It is the apres-ski outfit for women who prefer minimal, polished style.",
+        "bullets": [
+          "Best for: alpine village, chalet lunch, photos.",
+          "Pieces: ivory puffer, cream knit and trousers, snow boots.",
+          "Tip: mix textures so all-white never looks flat."
+        ],
+        "image": "images/apres-ski-outfits-02.jpg",
+        "caption": "Winter white monochrome puffer apres-ski outfit with snow boots."
+      },
+      {
+        "h": "3. Burgundy Chunky Knit With Scarlet Beanie",
+        "text": "Red and burgundy together is the joyful apres-ski color story this year. A burgundy chunky knit with jeans, a scarlet beanie and brown leather boots is warm, cheerful and impossible to lose in a crowd or a photo. Burgundy flatters every skin tone, and the red accent keeps it festive. Wear it for a sunny terrace afternoon, and swap the beanie for gold earrings when you move indoors for dinner.",
+        "bullets": [
+          "Best for: sunny terrace, village stroll, group photos.",
+          "Pieces: burgundy knit, jeans, scarlet beanie, boots.",
+          "Tip: red plus burgundy is a deliberate, chic combination now."
+        ],
+        "image": "images/apres-ski-outfits-03.jpg",
+        "caption": "Burgundy chunky knit with scarlet beanie apres-ski outfit."
+      },
+      {
+        "h": "4. White Faux-Fur Coat With Leather Pants",
+        "text": "For a chalet evening, a white faux-fur coat over black leather pants and ankle boots is pure apres-ski glamour. The fur brings the alpine drama, leather keeps it sleek, and the contrast photographs stunningly at night. Keep the top simple, a black turtleneck or silk camisole, and add gold earrings. Faux fur is also genuinely warm for the walk between venues, which is why this look works in real mountain towns, not just photos.",
+        "bullets": [
+          "Best for: chalet dinner, evening drinks, parties.",
+          "Pieces: faux-fur coat, leather pants, ankle boots.",
+          "Tip: simple black underneath lets the coat be the statement."
+        ],
+        "image": "images/apres-ski-outfits-04.jpg",
+        "caption": "White faux-fur coat with leather pants glamorous apres-ski outfit."
+      },
+      {
+        "h": "5. Chocolate Cashmere and Leather for the Hotel Bar",
+        "text": "The sophisticated apres-ski outfit is chocolate cashmere with leather trousers: a roll-neck knit, chocolate or black leather pants, shearling-lined block-heel boots and statement earrings. It reads quiet luxury, works in the nicest hotel bars in Courchevel, St. Moritz or Aspen, and needs only a long down coat for the cold walk. Chocolate brown is the winter color of the season, and cashmere keeps you warm without bulk indoors.",
+        "bullets": [
+          "Best for: hotel bar, elegant dinner, quiet luxury style.",
+          "Pieces: cashmere turtleneck, leather trousers, heeled boots.",
+          "Tip: chocolate plus gold jewelry is the expensive-looking pairing."
+        ],
+        "image": "images/apres-ski-outfits-05.jpg",
+        "caption": "Chocolate cashmere turtleneck with leather trousers apres-ski outfit."
+      },
+      {
+        "h": "6. Pink Puffer With Satin Skirt for Apres-Ski Parties",
+        "text": "Apres-ski parties call for the fun version: a cropped pink or red puffer over a satin midi skirt, fleece-lined tights and knee-high boots. The puffer keeps you warm on the terrace, the satin skirt brings the party, and fleece tights make a skirt possible in snow. Add sparkly earrings and a berry lip. This is the outfit for lodge parties, New Year in the mountains and every photo your friends will post.",
+        "bullets": [
+          "Best for: apres-ski parties, mountain New Year, photos.",
+          "Pieces: cropped puffer, satin skirt, fleece tights, boots.",
+          "Tip: fleece-lined tights are the secret to skirts in snow."
+        ],
+        "image": "images/apres-ski-outfits-06.jpg",
+        "caption": "Pink cropped puffer with satin skirt apres-ski party outfit."
+      },
+      {
+        "h": "7. Shearling Jacket and Jeans for the Ski Village",
+        "text": "For wandering a snowy European ski village, a shearling jacket over a cream knit with straight jeans and snow boots is warm, timeless and effortlessly chic. Shearling handles wind better than most puffers, jeans work for shops and cafes, and the cream-and-tan palette suits every mountain backdrop. Add a wool scarf, leather gloves and sunglasses. This look also travels home beautifully as a city winter outfit.",
+        "bullets": [
+          "Best for: village stroll, shopping, cafe stops.",
+          "Pieces: shearling jacket, cream knit, jeans, snow boots.",
+          "Tip: shearling plus cream knit is the timeless alpine palette."
+        ],
+        "image": "images/apres-ski-outfits-07.jpg",
+        "caption": "Shearling jacket with jeans snowy ski village apres-ski outfit."
+      },
+      {
+        "h": "8. Retro Graphic Ski Sweater With Stirrup Leggings",
+        "text": "Retro apres-ski is back: a graphic ski sweater with snowflakes or skiers, black stirrup leggings and white snow boots. The stirrup keeps leggings smooth inside boots, the graphic knit is joyful and ironic, and the whole look channels vintage ski posters. Add a headband or trapper hat and oversized sunglasses. It is the most fun apres-ski outfit, perfect for themed parties and women who dress with personality.",
+        "bullets": [
+          "Best for: themed parties, retro style, lodge fun.",
+          "Pieces: graphic ski sweater, stirrup leggings, snow boots.",
+          "Tip: stirrups keep leggings neat inside snow boots."
+        ],
+        "image": "images/apres-ski-outfits-08.jpg",
+        "caption": "Retro graphic ski sweater with stirrup leggings apres-ski outfit."
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "category": "Fashion",
+    "title": "Winter Work Outfits for Women This Year: 12 Warm Polished Office Looks With Boots",
+    "excerpt": "Winter work outfits for women this year: warm polished office looks with wool coats, sweater dresses, tailored trousers and boots for cold commutes and heated offices.",
+    "intro": "Winter work outfits have to solve two climates in one day: a freezing commute and a heated office. The women who look polished all winter use one formula, a warm coat that does the outdoor work, a fine knit or blazer that looks finished at the desk, and boots that handle slush without ruining the outfit. Bulky sweaters under coats are the classic mistake; thin merino, cashmere-blend knits and removable layers keep you comfortable from the train to the meeting room. Below are the winter office outfits to copy this year, from business professional suits to business casual sweater dresses, in the colors that mix all season: charcoal, camel, cream, burgundy, chocolate and emerald.",
+    "image": "images/winter-work-outfits-01.jpg",
+    "date": "Dec 20, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Charcoal Coat, Ivory Turtleneck and Wide-Leg Trousers",
+        "text": "A long charcoal wool coat over an ivory turtleneck and black wide-leg trousers is the winter work uniform that never fails. The coat handles the cold, the fine turtleneck looks polished at your desk without overheating, and wide trousers hide thermal leggings underneath on the coldest days. Pointed block-heel ankle boots slip under the hem and handle wet pavements. Add small gold hoops and a structured bag, and you are ready for any meeting.",
+        "bullets": [
+          "Best for: business casual and professional offices.",
+          "Pieces: charcoal coat, ivory turtleneck, wide trousers, boots.",
+          "Tip: wide trousers hide thermal layers on freezing days."
+        ],
+        "image": "images/winter-work-outfits-01.jpg",
+        "caption": "Charcoal wool coat with ivory turtleneck winter work outfit for women."
+      },
+      {
+        "h": "2. Camel Blazer With Cream Knit and Tailored Trousers",
+        "text": "A camel blazer over a cream knit and tailored trousers is warm-toned polish for grey winter days. Camel and cream brighten your face on video calls, the blazer adds structure, and the knit underneath keeps you warm without a coat indoors. Finish with brown loafers on dry days or ankle boots when it snows. This palette mixes with everything in a winter wardrobe, so the blazer earns its place three days a week.",
+        "bullets": [
+          "Best for: business casual, client meetings, video calls.",
+          "Pieces: camel blazer, cream knit, tailored trousers.",
+          "Tip: camel near the face brightens winter skin on camera."
+        ],
+        "image": "images/winter-work-outfits-02.jpg",
+        "caption": "Camel blazer with cream knit polished winter office outfit."
+      },
+      {
+        "h": "3. Burgundy Sweater Dress With Knee-High Boots",
+        "text": "A burgundy sweater dress with knee-high boots is the easiest winter work outfit: one piece, no matching, warm from neck to knee. The boots seal the gap between hem and ankle where cold gets in, and burgundy is rich enough for the office while flattering every skin tone. Add a long black or camel coat for the commute and gold earrings for polish. Belt it for meetings, wear it relaxed on desk days.",
+        "bullets": [
+          "Best for: business casual, cold offices, busy mornings.",
+          "Pieces: burgundy sweater dress, knee boots, long coat.",
+          "Tip: knee boots plus midi hem means no cold gap."
+        ],
+        "image": "images/winter-work-outfits-03.jpg",
+        "caption": "Burgundy sweater dress with knee-high boots winter work outfit."
+      },
+      {
+        "h": "4. Navy Suit With Burgundy Turtleneck",
+        "text": "For a suit-and-blazer office, a navy tailored suit with a burgundy fine-gauge turtleneck replaces the shirt with warmth and color. The turtleneck sits cleanly under the blazer, burgundy against navy looks rich and professional, and leather ankle boots disappear under the trouser hem. Keep jewelry minimal, small gold studs, and let the color pairing do the work. It is boardroom-appropriate and genuinely warm on a January commute.",
+        "bullets": [
+          "Best for: business professional, boardroom, presentations.",
+          "Pieces: navy suit, burgundy turtleneck, leather boots.",
+          "Tip: a fine turtleneck is warmer and sleeker than a shirt in winter."
+        ],
+        "image": "images/winter-work-outfits-04.jpg",
+        "caption": "Navy suit with burgundy turtleneck winter business outfit for women."
+      },
+      {
+        "h": "5. Plaid Blazer With Midi Skirt and Opaque Tights",
+        "text": "A grey plaid blazer with a black midi skirt, opaque tights and boots is polished winter dressing with personality. The plaid adds pattern to a neutral wardrobe, tights and boots make a skirt practical in snow, and the blazer keeps it office-appropriate. Fleece-lined tights are the upgrade for truly cold commutes; they look like regular opaque tights and feel like leggings. Add a black crewneck knit underneath for warmth you can layer.",
+        "bullets": [
+          "Best for: business casual, creative offices.",
+          "Pieces: plaid blazer, midi skirt, fleece tights, boots.",
+          "Tip: fleece-lined tights make winter skirts genuinely warm."
+        ],
+        "image": "images/winter-work-outfits-05.jpg",
+        "caption": "Grey plaid blazer with midi skirt and tights winter office outfit."
+      },
+      {
+        "h": "6. Chocolate Blazer With Cream Silk and Wide Trousers",
+        "text": "Chocolate brown is the winter color of the season, and a chocolate double-breasted blazer with a cream silk top and wide trousers is its office version. The silk shell keeps you cool in a heated office while the blazer and coat handle outside, and chocolate with cream looks expensive in every light. Dark espresso ankle boots and a matching belt tie it together. This outfit moves from desk to work dinner without changing.",
+        "bullets": [
+          "Best for: business casual, work dinners, polished days.",
+          "Pieces: chocolate blazer, cream silk top, wide trousers.",
+          "Tip: silk under a blazer solves overheated offices."
+        ],
+        "image": "images/winter-work-outfits-06.jpg",
+        "caption": "Chocolate brown blazer with cream silk top winter work outfit."
+      },
+      {
+        "h": "7. Cream Knit Co-Ord With Loafers",
+        "text": "A cream knit co-ord, cardigan and matching trousers or skirt, feels like loungewear and looks like a suit. It is the winter work outfit for planning days, creative offices and anyone who wants comfort without looking casual. Loafers with wool socks work on dry days; swap in ankle boots for snow. Add gold jewelry and a structured bag so the softness reads intentional. Monochrome cream also photographs beautifully for office content and calls.",
+        "bullets": [
+          "Best for: creative offices, desk days, comfort-first polish.",
+          "Pieces: cream knit co-ord, loafers, gold jewelry.",
+          "Tip: a structured bag makes knit co-ords office-ready."
+        ],
+        "image": "images/winter-work-outfits-07.jpg",
+        "caption": "Cream knit co-ord set with loafers cozy winter office outfit."
+      },
+      {
+        "h": "8. Emerald Knit With Black Trousers and Gold",
+        "text": "An emerald green knit with black tailored trousers is the color pop winter work outfit. Emerald is rich, professional and flattering, black trousers ground it, and gold earrings warm the whole look. Choose a fine-gauge knit that layers under a coat and looks finished alone at your desk. This pairing also works after hours, so it is the outfit for days that end with a team dinner or drinks.",
+        "bullets": [
+          "Best for: business casual, team dinners, color lovers.",
+          "Pieces: emerald knit, black trousers, gold earrings.",
+          "Tip: jewel tones lift grey winter wardrobes instantly."
+        ],
+        "image": "images/winter-work-outfits-08.jpg",
+        "caption": "Emerald green knit with black trousers winter work outfit."
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "category": "Fashion",
+    "title": "Chocolate Brown Winter Outfits for Women This Year: 12 Chic Color Combinations to Copy",
+    "excerpt": "Chocolate brown winter outfits for women this year: chic color combinations with cream, camel, burgundy and gold, from long coats and sweater dresses to satin evening looks.",
+    "intro": "Chocolate brown is the defining winter color this year, richer than black, warmer than grey, and flattering on every skin tone. Chocolate brown outfits work because the color pairs with almost everything in a winter wardrobe: cream and camel for quiet luxury, burgundy for richness, blue jeans for casual days, and gold jewelry for evening. It also looks expensive in every fabric, wool coats, cashmere knits, leather skirts and satin dresses. Below are the chocolate brown color combinations to copy this winter, from a long wool coat for snowy streets to a satin slip dress for dinner, with the exact pairings that make brown look chic instead of dull.",
+    "image": "images/chocolate-brown-outfits-01.jpg",
+    "date": "Dec 20, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Long Chocolate Coat With Cream Knit and Jeans",
+        "text": "A long chocolate brown wool coat over a cream knit and blue jeans is the winter street-style uniform. The coat brings the rich color, cream brightens your face, and jeans keep it casual enough for every day. Add brown or black ankle boots and a caramel bag. Chocolate coats also hide winter city grime better than camel, so they stay looking polished longer between cleans. This is the first chocolate piece to buy.",
+        "bullets": [
+          "Best for: everyday winter, city days, travel.",
+          "Pieces: chocolate coat, cream knit, jeans, boots.",
+          "Tip: cream near the face keeps chocolate from looking heavy."
+        ],
+        "image": "images/chocolate-brown-outfits-01.jpg",
+        "caption": "Long chocolate brown coat with cream knit and jeans winter outfit."
+      },
+      {
+        "h": "2. Chocolate Sweater Dress With Knee-High Boots",
+        "text": "A chocolate sweater dress with knee-high boots is monochrome winter dressing at its easiest. One rich color from neck to knee elongates your silhouette, the knit is warm and comfortable, and boots seal out the cold. Add gold hoops and a burgundy or red lip for contrast. Belt it for shape or wear it relaxed; chocolate knit looks expensive either way, especially in ribbed or fine-gauge textures.",
+        "bullets": [
+          "Best for: dinner dates, office, winter evenings.",
+          "Pieces: chocolate sweater dress, knee boots, gold hoops.",
+          "Tip: a berry lip is the perfect contrast to chocolate knit."
+        ],
+        "image": "images/chocolate-brown-outfits-02.jpg",
+        "caption": "Chocolate brown sweater dress with knee-high boots winter outfit."
+      },
+      {
+        "h": "3. Chocolate Knit With Burgundy Skirt",
+        "text": "Chocolate brown with burgundy is the richest color combination of winter. A chocolate knit tucked into a burgundy satin or velvet midi skirt, with tights and boots, looks luxurious and festive without sequins. Both colors are warm and deep, so they blend like wine and cocoa, and gold jewelry bridges them. Wear it for winter dinners, holiday events and any evening you want to look expensive.",
+        "bullets": [
+          "Best for: winter dinners, holiday events, evenings.",
+          "Pieces: chocolate knit, burgundy skirt, tights, boots.",
+          "Tip: gold jewelry ties chocolate and burgundy together."
+        ],
+        "image": "images/chocolate-brown-outfits-03.jpg",
+        "caption": "Chocolate brown knit with burgundy skirt chic winter outfit."
+      },
+      {
+        "h": "4. Monochrome Chocolate and Camel Layers",
+        "text": "Layering chocolate with camel and cream is quiet luxury in winter form. Try a chocolate coat over a camel sweater and cream trousers, or a camel coat over chocolate knit and trousers; the gradient of browns looks intentional and expensive. Mix textures, wool, cashmere, leather, so the tones separate. This palette suits every skin tone and mixes with the whole wardrobe, which is why stylists build winter capsules around it.",
+        "bullets": [
+          "Best for: polished everyday, office, quiet luxury style.",
+          "Pieces: chocolate coat, camel knit, cream trousers.",
+          "Tip: mix textures so tonal browns have depth."
+        ],
+        "image": "images/chocolate-brown-outfits-04.jpg",
+        "caption": "Monochrome chocolate and camel layered winter outfit for women."
+      },
+      {
+        "h": "5. Chocolate Leather Skirt With Cream Sweater",
+        "text": "A chocolate leather midi skirt with a cream sweater is texture dressing done right: smooth leather against soft knit, deep brown against bright cream. Add opaque tights and ankle or knee boots for warmth, and small gold earrings. The skirt works for office, dinner and weekends, and chocolate leather is softer and more modern than black. It is the piece that makes simple sweaters look styled.",
+        "bullets": [
+          "Best for: office, dinner, weekends.",
+          "Pieces: chocolate leather skirt, cream sweater, boots.",
+          "Tip: cream knit makes chocolate leather look fresh, not heavy."
+        ],
+        "image": "images/chocolate-brown-outfits-05.jpg",
+        "caption": "Chocolate leather midi skirt with cream sweater winter outfit."
+      },
+      {
+        "h": "6. Chocolate Blazer With White Tee and Jeans",
+        "text": "A chocolate blazer over a white tee and jeans is smart-casual perfection. The blazer adds structure and the season's color, the tee keeps it relaxed, and jeans make it work for lunch, shopping or a casual office. Loafers or clean sneakers finish it, and gold jewelry warms the brown. Swap the tee for a cream knit when it gets colder and the outfit carries through January.",
+        "bullets": [
+          "Best for: casual office, lunch dates, weekends.",
+          "Pieces: chocolate blazer, white tee, jeans, loafers.",
+          "Tip: white tee plus chocolate blazer is instant polish."
+        ],
+        "image": "images/chocolate-brown-outfits-06.jpg",
+        "caption": "Chocolate brown blazer with white tee and jeans chic outfit."
+      },
+      {
+        "h": "7. Chocolate Satin Slip Dress With Gold Jewelry",
+        "text": "For evening, a chocolate satin slip dress with gold jewelry is the elegant alternative to black. Satin in deep brown glows in candlelight, gold warms it further, and the color flatters every skin tone. Layer a long cream or chocolate coat for winter arrival, add strappy heels or sleek boots, and choose a burgundy lip. It suits winter weddings, New Year dinners and date nights all season.",
+        "bullets": [
+          "Best for: evening events, winter weddings, date night.",
+          "Pieces: chocolate satin dress, gold jewelry, long coat.",
+          "Tip: gold, not silver, is chocolate satin's best partner."
+        ],
+        "image": "images/chocolate-brown-outfits-07.jpg",
+        "caption": "Chocolate satin slip dress with gold jewelry evening outfit."
+      },
+      {
+        "h": "8. Chocolate Turtleneck With Plaid Skirt and Boots",
+        "text": "A chocolate turtleneck with a plaid midi skirt and boots is heritage winter style. The plain knit lets the plaid pattern shine, chocolate picks up the brown tones in most plaids, and boots plus tights make it weatherproof. Add a long coat in camel or chocolate for the street. This outfit suits Christmas markets, winter weekends and any day you want cozy, classic and put-together.",
+        "bullets": [
+          "Best for: winter weekends, markets, casual elegance.",
+          "Pieces: chocolate turtleneck, plaid skirt, tights, boots.",
+          "Tip: let chocolate echo the brown in your plaid."
+        ],
+        "image": "images/chocolate-brown-outfits-08.jpg",
+        "caption": "Chocolate turtleneck with plaid midi skirt winter outfit."
       }
     ]
   }
