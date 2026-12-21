@@ -195,3 +195,86 @@ button{font-family:var(--font-body);cursor:pointer}
 }
 .art-more a{color:var(--accent-2);font-weight:700;text-decoration:underline}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* RESPONSIVE-UPGRADE-2026-12-21 */
+/* ===== Responsive upgrade: laptop / tablet / mobile official editorial ===== */
+body{background:linear-gradient(180deg,#FBF7F1 0,#FFFFFF 420px)}
+.section,.hero,.header-inner,.footer-inner{max-width:1320px}
+.section{padding-left:32px;padding-right:32px}
+.hero{padding-left:32px;padding-right:32px}
+.theme-banner{max-width:1100px}
+
+/* Homepage grids: 4 desktop / 3 small laptop / 2 tablet / 1 mobile */
+.article-grid{grid-template-columns:repeat(4,1fr)}
+.category-grid{grid-template-columns:repeat(4,1fr)}
+.most-read{grid-template-columns:repeat(3,1fr)}
+.hero-feature img{min-height:420px;max-height:640px}
+.hero-text h2{font-size:clamp(30px,3.4vw,46px)}
+
+/* Article page: wide container, white editorial card, related sidebar */
+.article-wrap{max-width:1240px;padding:48px 32px 72px}
+.article-wrap>article{background:#fff;border:1px solid var(--hairline);border-radius:20px;box-shadow:var(--shadow);padding:52px 60px}
+.article-wrap h1{font-size:clamp(34px,4vw,54px)}
+.art-hero-img{width:min(640px,100%);max-height:none;margin:30px auto 14px}
+.art-body figure img{width:min(600px,100%);max-height:none}
+.art-body p{font-size:18px}
+.art-body h2{font-size:31px}
+.related{background:var(--band);border:1px solid var(--hairline);border-radius:20px;padding:30px 28px;margin-top:28px}
+.related h2{font-size:25px;margin:0 0 16px}
+.related ul{list-style:none;padding:0;margin:0}
+.related li{padding:13px 0;border-bottom:1px solid var(--hairline)}
+.related li:last-child{border-bottom:none}
+.related li a{font-family:var(--font-head);font-size:17.5px;font-weight:600;line-height:1.35}
+.related li a:hover{color:var(--accent-2)}
+.related>p{margin-top:16px}
+.related>p a{color:var(--accent-2);font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase}
+.art-footer{max-width:1240px !important;padding-left:32px !important;padding-right:32px !important}
+
+@media (min-width:1024px){
+  .article-wrap{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:34px;align-items:start}
+  .related{margin-top:0;position:sticky;top:150px}
+  .main-nav{flex-wrap:nowrap;overflow-x:auto;justify-content:center;scrollbar-width:none}
+  .main-nav::-webkit-scrollbar{display:none}
+  .main-nav a{white-space:nowrap;padding:6px 10px;font-size:12px}
+}
+@media (max-width:1199px){
+  .article-grid{grid-template-columns:repeat(3,1fr)}
+  .category-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:1023px){
+  .article-wrap{max-width:900px;padding:36px 24px 60px}
+  .article-wrap>article{padding:40px 40px}
+  .related ul{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:899px){
+  .article-grid{grid-template-columns:repeat(2,1fr);gap:24px 18px}
+  .category-grid{grid-template-columns:repeat(2,1fr)}
+  .most-read{grid-template-columns:1fr 1fr}
+  .section,.hero{padding-left:22px;padding-right:22px}
+  .hero-feature img{min-height:300px;max-height:480px}
+}
+@media (max-width:640px){
+  .article-grid{grid-template-columns:1fr}
+  .category-grid{grid-template-columns:1fr}
+  .most-read{grid-template-columns:1fr}
+  .section,.hero{padding-left:16px;padding-right:16px}
+  .section{padding-top:38px}
+  .article-wrap{padding:22px 12px 48px}
+  .article-wrap>article{padding:26px 20px;border-radius:16px}
+  .article-wrap h1{font-size:31px}
+  .art-hero-img,.art-body figure img{width:100%}
+  .art-body p{font-size:16.5px}
+  .art-body h2{font-size:25px}
+  .related{padding:24px 20px;border-radius:16px}
+  .related ul{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr;padding:40px 20px 28px}
+  .hero-text{padding:26px 22px}
+  .header-inner{padding:14px 14px 0}
+  .logo-text{font-size:29px}
+  .logo-mark{width:38px;height:38px;font-size:21px}
+  .topbar{font-size:10px;letter-spacing:.16em;padding:7px 10px}
+  .theme-banner{padding:30px 16px 4px}
+  .banner-title{font-size:32px}
+  .ad-banner{padding:0 8px}
+}
