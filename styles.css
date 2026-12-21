@@ -1,10 +1,11 @@
 /* Aurelia Luxe — Light Editorial Theme (Vogue/Elle/Glamour-inspired patterns) */
 :root{
-  --bg:#FFFFFF; --band:#FBF7F1; --surface:#FFFFFF; --surface-2:#F7F1E8;
-  --text:#1A1714; --text-2:#4A4238; --muted:#8A7F70;
-  --accent:#B08D4C; --accent-2:#8C6D2F; --accent-soft:#F3EAD8; --blush:#F7E8E4;
-  --navy:#1A1714; --border:#E9E0D2; --hairline:#EDE6DA;
-  --shadow:0 6px 24px rgba(26,23,20,.06); --radius:14px;
+  --bg:#FFFCF8; --band:#FBF1EA; --surface:#FFFFFF; --surface-2:#F8ECE4;
+  --text:#2A1C1E; --text-2:#554147; --muted:#7A5F64;
+  --accent:#7A1E2B; --accent-2:#5E1220; --accent-soft:#F6E1DC; --blush:#F9E7E1;
+  --gold:#B08D4C; --gold-2:#8C6D2F; --gold-soft:#F3EAD8;
+  --navy:#5E1220; --border:#EAD3C8; --hairline:#F0DFD4;
+  --shadow:0 6px 24px rgba(94,18,32,.08); --radius:14px;
   --font-head:'Playfair Display',Georgia,'Times New Roman',serif;
   --font-body:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
 }
@@ -63,10 +64,10 @@ button{font-family:var(--font-body);cursor:pointer}
 .cat-card{position:relative;border-radius:var(--radius);overflow:hidden;min-height:200px;display:flex;align-items:flex-end;color:#fff;box-shadow:var(--shadow);border:none;padding:0;text-align:left}
 .cat-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .6s ease}
 .cat-card:hover img{transform:scale(1.06)}
-.cat-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(26,20,14,.78))}
+.cat-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(62,10,20,.80))}
 .cat-card .cat-info{position:relative;z-index:2;padding:18px}
 .cat-card h3{font-size:22px;color:#fff}
-.cat-card p{color:#F3EDE2;font-size:13.5px;margin:0}
+.cat-card p{color:#F9EDE6;font-size:13.5px;margin:0}
 .cat-count{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#E8CF9E;font-weight:700}
 
 /* Article cards — light, editorial, full image never cropped */
@@ -127,7 +128,7 @@ button{font-family:var(--font-body);cursor:pointer}
 .art-hero-img{width:auto;max-width:100%;max-height:82vh;margin:24px auto 8px;border-radius:var(--radius);object-fit:contain;background:var(--surface-2)}
 .art-body h2{font-size:28px;margin:38px 0 12px}
 .art-body h3{font-size:21px;margin:24px 0 8px}
-.art-body p{font-size:17.5px;color:#2B251E;line-height:1.8}
+.art-body p{font-size:17.5px;color:#332227;line-height:1.8}
 .art-body .lead p,.art-body p.lead{font-size:19px;color:var(--text-2)}
 .art-body ul{margin:0 0 16px;padding-left:22px}
 .art-body li{margin-bottom:8px;font-size:17px}
@@ -153,7 +154,7 @@ button{font-family:var(--font-body);cursor:pointer}
 
 /* Modal */
 .modal[hidden]{display:none}
-.modal{position:fixed;inset:0;background:rgba(26,23,20,.5);display:flex;align-items:flex-start;justify-content:center;z-index:100;padding:40px 16px;overflow:auto}
+.modal{position:fixed;inset:0;background:rgba(62,10,20,.5);display:flex;align-items:flex-start;justify-content:center;z-index:100;padding:40px 16px;overflow:auto}
 .modal-card{background:#fff;border-radius:var(--radius);max-width:760px;width:100%;padding:36px;position:relative;box-shadow:0 30px 60px rgba(0,0,0,.18)}
 .modal-close{position:absolute;top:14px;right:14px;border:1px solid var(--border);background:#fff;border-radius:50%;width:36px;height:36px;font-size:15px}
 .modal-card h2{font-size:30px}
@@ -198,7 +199,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 
 /* RESPONSIVE-UPGRADE-2026-12-21 */
 /* ===== Responsive upgrade: laptop / tablet / mobile official editorial ===== */
-body{background:linear-gradient(180deg,#FBF7F1 0,#FFFFFF 420px)}
+body{background:linear-gradient(180deg,#FBF1EA 0,#FFFCF8 420px)}
 .section,.hero,.header-inner,.footer-inner{max-width:1320px}
 .section{padding-left:32px;padding-right:32px}
 .hero{padding-left:32px;padding-right:32px}
@@ -278,3 +279,48 @@ body{background:linear-gradient(180deg,#FBF7F1 0,#FFFFFF 420px)}
   .banner-title{font-size:32px}
   .ad-banner{padding:0 8px}
 }
+
+/* COLOR-REFRESH-2026-12-21 burgundy + antique gold + blush on ivory */
+/* Headings keep deep warm ink; burgundy carries labels, links and hovers,
+   antique gold carries fine rules and numerals. Light throughout. */
+.topbar{background:linear-gradient(90deg,var(--blush),var(--gold-soft),var(--blush));color:var(--accent-2)}
+.site-header{background:rgba(255,252,248,.97);border-bottom:1px solid var(--border)}
+.logo-mark{border-color:var(--gold);color:var(--accent);background:var(--blush)}
+.logo-text{color:var(--accent-2)}
+.logo-text em{color:var(--gold-2)}
+.main-nav a:hover,.main-nav a.active{color:var(--accent);border-bottom-color:var(--gold)}
+#searchInput{background:var(--band)}
+#searchInput:focus{border-color:var(--gold);box-shadow:0 0 0 3px var(--accent-soft)}
+.banner-eyebrow,.eyebrow,.pill{color:var(--accent)}
+.banner-eyebrow::before,.banner-eyebrow::after{color:var(--gold)}
+.section-head h2{color:var(--accent-2)}
+.section-head h2::after{background:linear-gradient(90deg,var(--accent),var(--gold))}
+.cat-section-head{border-bottom:2px solid var(--accent)}
+.cat-section-head h2{color:var(--accent-2)}
+.cat-section-head a{color:var(--accent)}
+.cat-count{color:#EFC9A8}
+.card-img-wrap{background:linear-gradient(180deg,var(--surface-2),var(--accent-soft))}
+.card:hover h3,.hero-mini:hover h3,.most-read a:hover h3,.related li a:hover{color:var(--accent)}
+.read-time{background:var(--accent-soft);color:var(--accent-2)}
+.read-more{color:var(--accent)}
+.hero-feature{background:linear-gradient(135deg,var(--band),var(--blush))}
+.hero-feature img{background:linear-gradient(180deg,var(--surface-2),var(--accent-soft))}
+.most-read a::before{color:var(--gold)}
+.newsletter{background:linear-gradient(135deg,var(--blush),var(--gold-soft));border-color:var(--border)}
+.newsletter h2{color:var(--accent-2)}
+.newsletter input:focus{border-color:var(--gold)}
+.editor-note cite{color:var(--accent)}
+.article-wrap>article{border-color:var(--hairline)}
+.art-body h2{color:var(--accent-2)}
+.art-body h3{color:var(--accent)}
+.related{background:linear-gradient(180deg,var(--band),var(--blush))}
+.related h2{color:var(--accent-2)}
+.related>p a,.art-more a{color:var(--accent)}
+.btn{border-color:var(--accent);background:var(--accent)}
+.btn.ghost{background:transparent;color:var(--accent);border-color:var(--gold)}
+.btn:hover{background:var(--accent-2);border-color:var(--accent-2)}
+.site-footer{background:linear-gradient(180deg,var(--band),var(--blush));border-top:2px solid var(--accent)}
+.site-footer h3{color:var(--accent-2)}
+.site-footer a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline-color:var(--gold)}
+::selection{background:var(--accent-soft);color:var(--accent-2)}
