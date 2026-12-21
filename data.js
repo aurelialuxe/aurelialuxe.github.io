@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (69 articles, 5 per category).
+/* Aurelia Luxe — article data (73 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -6573,6 +6573,406 @@ window.ARTICLES = [
         ],
         "image": "images/chocolate-brown-outfits-08.jpg",
         "caption": "Chocolate turtleneck with plaid midi skirt winter outfit."
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "category": "Fashion",
+    "title": "Faux Fur Coat Outfits for Women This Year: 12 Cropped, Long and Teddy Looks That Look Expensive",
+    "excerpt": "Faux fur coat outfits for women this year: cropped brown, long cream, burgundy, teddy and leopard faux fur looks with jeans, dresses and trousers that look expensive.",
+    "intro": "Faux fur coat outfits are the winter look women are searching for most right now, and it is easy to see why. A faux fur coat makes the simplest jeans and turtleneck look expensive, it is genuinely warm in real cold, and this year the shapes are better than ever: cropped vintage-style jackets, long cream coats, burgundy party jackets and soft teddy coats for everyday. The secret to wearing faux fur well is balance. Keep everything underneath simple and fitted, choose one rich color story, and let the coat be the statement. Below are the faux fur outfits to copy this year, from a cropped brown coat with flared jeans to an ivory coat over an evening dress, including elegant options for women over 40.",
+    "image": "images/faux-fur-outfits-01.jpg",
+    "date": "Dec 21, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cropped Brown Faux Fur Coat With Flared Jeans",
+        "text": "The cropped brown faux fur coat with a white turtleneck and dark flared jeans is the defining winter outfit this year. The short coat shows your waist, the flares balance its volume, and brown faux fur looks rich and vintage rather than costume-like. Gold hoop earrings and a small black bag finish it. Choose a coat that ends at your natural waist or just below, and keep the knit underneath fine and fitted so the silhouette stays sleek.",
+        "bullets": [
+          "Best for: city days, lunch, photos.",
+          "Pieces: cropped brown faux fur, white turtleneck, flared jeans.",
+          "Tip: fitted layers underneath keep faux fur looking expensive."
+        ],
+        "image": "images/faux-fur-outfits-01.jpg",
+        "caption": "Cropped brown faux fur coat outfit with white turtleneck and flared jeans."
+      },
+      {
+        "h": "2. Long Cream Faux Fur Coat Over a Knit Dress",
+        "text": "A long cream faux fur coat over a black or chocolate knit dress is quiet luxury with warmth. The pale coat brightens grey winter days and your face in photos, while the dark dress underneath keeps it grounded and elegant. Knee-high boots close the cold gap between hem and ankle. This is the faux fur outfit for winter dinners, theater nights and any evening you want to look polished without trying hard.",
+        "bullets": [
+          "Best for: winter dinners, events, elegant evenings.",
+          "Pieces: long cream faux fur coat, knit dress, knee boots.",
+          "Tip: cream faux fur near the face brightens winter skin."
+        ],
+        "image": "images/faux-fur-outfits-02.jpg",
+        "caption": "Long cream faux fur coat over knit dress elegant winter outfit."
+      },
+      {
+        "h": "3. Burgundy Faux Fur Jacket With Satin Skirt",
+        "text": "Burgundy is the winter color of the season, and a burgundy faux fur jacket over a satin midi skirt is its most glamorous form. The plush jacket brings warmth, the satin skirt brings movement and shine, and fleece-lined tights make the skirt possible in real cold. Add gold earrings and a berry lip. Wear it for holiday parties, winter weddings and New Year dinners when a dress alone is not warm enough.",
+        "bullets": [
+          "Best for: parties, winter weddings, festive dinners.",
+          "Pieces: burgundy faux fur jacket, satin skirt, fleece tights.",
+          "Tip: gold jewelry bridges burgundy fur and satin beautifully."
+        ],
+        "image": "images/faux-fur-outfits-03.jpg",
+        "caption": "Burgundy faux fur jacket with satin midi skirt party outfit."
+      },
+      {
+        "h": "4. Teddy Shearling Coat With Straight Jeans",
+        "text": "For everyday warmth, a teddy or shearling-style faux fur coat with straight jeans and sneakers is the cozy uniform. The soft texture reads relaxed and modern, jeans keep it casual, and the coat is warm enough for school runs, markets and long walks. Cream, camel and fawn teddy coats mix with everything in a winter wardrobe. Add a wool scarf and leather gloves and you are ready for the coldest January morning.",
+        "bullets": [
+          "Best for: everyday winter, weekends, travel.",
+          "Pieces: teddy coat, straight jeans, sneakers, scarf.",
+          "Tip: camel teddy coats work with every winter color."
+        ],
+        "image": "images/faux-fur-outfits-04.jpg",
+        "caption": "Teddy shearling faux fur coat with straight jeans cozy winter outfit."
+      },
+      {
+        "h": "5. Black Faux Fur Coat With Red Sweater and Trousers",
+        "text": "A black faux fur coat over a red sweater and tailored trousers is bold, polished and office-to-dinner ready. Black fur looks sleek rather than bulky, the red knit gives the color pop winter outfits need, and tailored trousers keep the whole look sharp. Pointed ankle boots and small gold earrings finish it. This combination also works beautifully for women over 40 who want drama with elegance.",
+        "bullets": [
+          "Best for: office to dinner, smart winter days.",
+          "Pieces: black faux fur coat, red sweater, tailored trousers.",
+          "Tip: one bright knit under black fur is the perfect balance."
+        ],
+        "image": "images/faux-fur-outfits-05.jpg",
+        "caption": "Black faux fur coat with red sweater and tailored trousers outfit."
+      },
+      {
+        "h": "6. Ivory Faux Fur Coat Over an Emerald Velvet Dress",
+        "text": "For evening, an ivory faux fur coat over an emerald velvet dress is pure winter glamour. Velvet and fur are the two richest winter textures, emerald flatters every skin tone in candlelight, and the ivory coat makes your entrance unforgettable. Gold earrings, a small clutch and closed-toe heels complete it. This is the outfit for winter weddings, galas and holiday evenings when warmth and elegance both matter.",
+        "bullets": [
+          "Best for: winter weddings, galas, holiday evenings.",
+          "Pieces: ivory faux fur coat, emerald velvet dress, clutch.",
+          "Tip: velvet plus faux fur is winter's richest texture pairing."
+        ],
+        "image": "images/faux-fur-outfits-06.jpg",
+        "caption": "Ivory faux fur coat over emerald velvet dress evening outfit."
+      },
+      {
+        "h": "7. Chocolate Faux Fur Coat With Cream Knit and Wide Trousers",
+        "text": "Chocolate brown faux fur with a cream knit and wide-leg trousers is the expensive-looking neutral outfit of the season. The deep brown coat, soft cream knit and flowing trousers create a tonal palette that suits every skin tone. Brown ankle boots and a caramel bag tie it together. Because every piece mixes with the rest of a winter wardrobe, this is the faux fur outfit you will rewear most.",
+        "bullets": [
+          "Best for: polished everyday, office, lunch dates.",
+          "Pieces: chocolate faux fur, cream knit, wide trousers.",
+          "Tip: cream near the face keeps chocolate from looking heavy."
+        ],
+        "image": "images/faux-fur-outfits-07.jpg",
+        "caption": "Chocolate brown faux fur coat with cream knit and wide trousers."
+      },
+      {
+        "h": "8. Leopard Faux Fur Coat With Black Turtleneck",
+        "text": "A leopard faux fur coat over an all-black base is the confident classic. The print does all the work, so a black turtleneck, leather pants or black jeans and ankle boots are all you need underneath. Keep jewelry gold and simple. Leopard faux fur has returned as a neutral in winter wardrobes because it pairs with black, cream, burgundy and denim, and it instantly makes a plain outfit look styled.",
+        "bullets": [
+          "Best for: evenings out, statement winter style.",
+          "Pieces: leopard faux fur coat, black turtleneck, leather pants.",
+          "Tip: treat leopard as a neutral and keep the base all black."
+        ],
+        "image": "images/faux-fur-outfits-08.jpg",
+        "caption": "Leopard faux fur coat with black turtleneck statement winter outfit."
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "category": "Fashion",
+    "title": "Ballet Flats Winter Outfits for Women This Year: 12 Chic Ways to Wear Them With Coats and Jeans",
+    "excerpt": "Ballet flats winter outfits for women this year: chic ways to wear black, burgundy, red, Mary Jane and fur-trimmed ballet flats with coats, jeans, skirts and dresses.",
+    "intro": "Ballet flats are the shoe women are searching for most this winter, but wearing ballet flats in winter takes a little strategy. The women who make it work treat the flat as the elegant finish to a warm outfit: a long wool coat, a fine knit, tailored trousers or straight jeans, and socks or tights styled on purpose rather than hidden. Fur-trimmed and Mary Jane styles solve the coldest days, while burgundy, red and silver flats turn neutral winter outfits into styled looks. Below are the ballet flats winter outfits to copy this year, from a camel coat with jeans to a sweater dress with blush flats, including comfortable options for work and women over 40.",
+    "image": "images/ballet-flats-winter-01.jpg",
+    "date": "Dec 21, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Ballet Flats With Camel Coat and Jeans",
+        "text": "Black ballet flats with a long camel coat, cream knit and straight jeans is the timeless winter formula. The coat brings the warmth, the jeans bring ease, and the flats make it look polished instead of casual. Add thin wool socks in cream or grey on cold days; styled deliberately, they look intentional and Parisian. A structured bag and gold hoops finish the outfit for work, lunch or a city day.",
+        "bullets": [
+          "Best for: everyday polish, work, city days.",
+          "Pieces: black ballet flats, camel coat, cream knit, jeans.",
+          "Tip: thin wool socks make winter flats warm and styled."
+        ],
+        "image": "images/ballet-flats-winter-01.jpg",
+        "caption": "Black ballet flats winter outfit with camel coat and straight jeans."
+      },
+      {
+        "h": "2. Burgundy Ballet Flats With Grey Coat and Trousers",
+        "text": "Burgundy ballet flats are the color update winter neutrals need. With a grey wool coat, charcoal knit and black tailored trousers, the deep red flats add richness without shouting. Burgundy also pairs beautifully with navy, cream and chocolate, so one pair lifts half a winter wardrobe. Choose a slightly pointed toe for the most elegant line with wide trousers.",
+        "bullets": [
+          "Best for: office, polished winter days.",
+          "Pieces: burgundy ballet flats, grey coat, black trousers.",
+          "Tip: burgundy flats work like a neutral with winter colors."
+        ],
+        "image": "images/ballet-flats-winter-02.jpg",
+        "caption": "Burgundy ballet flats with grey wool coat and tailored trousers."
+      },
+      {
+        "h": "3. Fur-Trimmed Ballet Flats With Ivory Knit Dress",
+        "text": "Fur-trimmed and shearling-lined ballet flats are the answer to cold floors and frosty pavements. With an ivory knit midi dress and a long cream coat, they create a soft monochrome winter look that is warm and elegant. The fur trim echoes the coat texture, and the dress keeps you comfortable all day. This is the coziest ballet flats outfit for winter lunches and events.",
+        "bullets": [
+          "Best for: cold days, winter lunches, cozy elegance.",
+          "Pieces: fur-trimmed flats, ivory knit dress, cream coat.",
+          "Tip: shearling lining keeps feet warm without boots."
+        ],
+        "image": "images/ballet-flats-winter-03.jpg",
+        "caption": "Cream fur-trimmed ballet flats with ivory knit dress winter outfit."
+      },
+      {
+        "h": "4. Red Ballet Flats With Navy Coat and Dark Jeans",
+        "text": "Red ballet flats with a navy coat and dark jeans is the joyful winter color combination. Navy and red are classic together, the flats become the focal point, and a cream or striped knit underneath keeps it fresh. It is the easiest way to make a practical winter outfit feel styled. Add a red lip or a small red bag only if you want the full match; the flats alone are enough.",
+        "bullets": [
+          "Best for: weekends, casual polish, color lovers.",
+          "Pieces: red ballet flats, navy coat, dark jeans.",
+          "Tip: let red flats be the single bright accent."
+        ],
+        "image": "images/ballet-flats-winter-04.jpg",
+        "caption": "Red ballet flats winter outfit with navy coat and dark jeans."
+      },
+      {
+        "h": "5. Mary Jane Ballet Flats With Plaid Skirt and Tights",
+        "text": "Mary Jane ballet flats with a plaid midi skirt, opaque tights and a black knit is polished winter dressing with personality. The strap keeps the shoe secure, tights solve the cold, and the plaid skirt brings pattern to neutral winter wardrobes. Fleece-lined tights are the upgrade for truly cold days. Add a long black or camel coat and small gold earrings for office or dinner.",
+        "bullets": [
+          "Best for: office, dinner, classic winter style.",
+          "Pieces: Mary Jane flats, plaid skirt, opaque tights.",
+          "Tip: fleece-lined tights make skirts and flats winter-proof."
+        ],
+        "image": "images/ballet-flats-winter-05.jpg",
+        "caption": "Black Mary Jane ballet flats with plaid skirt and tights outfit."
+      },
+      {
+        "h": "6. Silver Ballet Flats With Satin Skirt and Chunky Knit",
+        "text": "Silver ballet flats turn a chunky cream knit and chocolate or burgundy satin skirt into an evening-ready winter outfit. The metallic flat catches light like a heel but stays comfortable all night, and the knit keeps the satin skirt warm and modern. This is the outfit for winter dinners, parties where you will stand, and festive evenings without heels.",
+        "bullets": [
+          "Best for: winter dinners, parties, festive evenings.",
+          "Pieces: silver ballet flats, satin skirt, chunky knit.",
+          "Tip: metallic flats give evening shine with flat comfort."
+        ],
+        "image": "images/ballet-flats-winter-06.jpg",
+        "caption": "Silver ballet flats with satin skirt and chunky knit evening outfit."
+      },
+      {
+        "h": "7. Leopard Ballet Flats With Black Turtleneck and Wide Trousers",
+        "text": "Leopard ballet flats with a black turtleneck and wide-leg trousers is the confident neutral outfit. Leopard works as a neutral with black, cream, burgundy and denim, and the flat keeps wide trousers looking elegant rather than heavy. A long black coat and gold jewelry complete it. This pairing suits women over 40 beautifully because it is classic, comfortable and styled.",
+        "bullets": [
+          "Best for: polished everyday, women over 40, office.",
+          "Pieces: leopard ballet flats, black turtleneck, wide trousers.",
+          "Tip: pointed leopard flats elongate wide-leg trousers."
+        ],
+        "image": "images/ballet-flats-winter-07.jpg",
+        "caption": "Leopard ballet flats with black turtleneck and wide-leg trousers."
+      },
+      {
+        "h": "8. Blush Ballet Flats With Burgundy Sweater Dress",
+        "text": "Blush ballet flats soften a burgundy sweater dress and long coat into a romantic winter outfit. The dress is warm from neck to knee, the pale flats lighten the deep burgundy, and a long camel or cream coat finishes the layers. Add pearl earrings and a berry lip. It is an elegant choice for winter dates, lunches and events where boots feel too heavy.",
+        "bullets": [
+          "Best for: winter dates, lunches, romantic style.",
+          "Pieces: blush ballet flats, burgundy sweater dress, long coat.",
+          "Tip: pale flats lighten deep winter dresses instantly."
+        ],
+        "image": "images/ballet-flats-winter-08.jpg",
+        "caption": "Blush ballet flats with burgundy sweater dress winter outfit."
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "category": "Hair Tips",
+    "title": "Long Layered Bob Haircut This Year: 12 Chic Cuts for Fine, Thick and Wavy Hair",
+    "excerpt": "Long layered bob haircut this year: 12 chic long bob cuts for fine, thick, wavy and curly hair, from sleek chocolate and French bobs to curtain bangs and over-40 polish.",
+    "intro": "The long layered bob is the haircut women are saving and searching for most right now, because it solves the bob dilemma: you get the chic shape and movement of a bob while keeping enough length to tie back, curl or wear sleek. Layers are the secret. They remove bulk from thick hair, create volume in fine hair, and give wavy and curly hair a shape that falls beautifully instead of triangle-wide. Below are the long layered bob haircuts to ask for this year, from a sleek chocolate lob to a soft French bob with wispy bangs, with exactly what to tell your stylist for fine, thick, wavy and curly hair, including an elegant option for women over 40.",
+    "image": "images/long-layered-bob-01.jpg",
+    "date": "Dec 21, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Sleek Chocolate Long Layered Bob",
+        "text": "A sleek long layered bob in glossy chocolate brown is the polished version of the trend. The length sits between chin and collarbone, long layers through the ends keep it moving, and a center or soft side part makes it look expensive. Ask your stylist for long layers starting below the cheekbone and point-cut ends so it never looks blunt or heavy. It suits straight and fine hair beautifully and styles in minutes with a flat iron.",
+        "bullets": [
+          "Best for: straight and fine hair, polished style.",
+          "Ask for: collarbone length, long layers, point-cut ends.",
+          "Tip: gloss treatments make chocolate bobs look expensive."
+        ],
+        "image": "images/long-layered-bob-01.jpg",
+        "caption": "Sleek chocolate brown long layered bob haircut for women."
+      },
+      {
+        "h": "2. Soft French Long Bob With Wispy Bangs",
+        "text": "The French long bob pairs soft layers with wispy, see-through bangs for that effortless Parisian finish. The bangs are light enough to grow out gracefully and sweep to the sides, while the layered ends flip and move naturally. It flatters oval, heart and long face shapes by adding softness around the forehead and cheeks. Ask for wispy bangs cut dry so they sit exactly where they will live.",
+        "bullets": [
+          "Best for: oval, heart and long faces.",
+          "Ask for: wispy bangs, soft layers, natural texture.",
+          "Tip: dry-cut bangs sit correctly from day one."
+        ],
+        "image": "images/long-layered-bob-02.jpg",
+        "caption": "Soft French long layered bob with wispy bangs haircut."
+      },
+      {
+        "h": "3. Wavy Long Layered Bob With Caramel Balayage",
+        "text": "For wavy hair, a long layered bob with caramel balayage is the most flattering cut of the season. Layers encourage your natural wave to form soft S-shapes instead of frizz, and caramel ribbons through the ends add dimension that makes hair look thicker. Ask for layers cut to your wave pattern and balayage concentrated from mid-lengths to ends. A diffuser and curl cream are all the styling it needs.",
+        "bullets": [
+          "Best for: wavy hair, dimension and movement.",
+          "Ask for: wave-matched layers, caramel balayage ends.",
+          "Tip: balayage on ends makes fine hair look thicker."
+        ],
+        "image": "images/long-layered-bob-03.jpg",
+        "caption": "Wavy long layered bob with caramel balayage haircut."
+      },
+      {
+        "h": "4. Flipped-Ends Long Bob in Dark Espresso",
+        "text": "The flipped-ends long bob is the playful retro version: layers through the ends flick outward for bounce and attitude. In dark espresso brown it looks rich and intentional rather than dated. Style it with a round brush blow-dry, turning the ends out, or a flat iron flick in two minutes. It suits medium to thick hair that holds a shape, and it photographs beautifully.",
+        "bullets": [
+          "Best for: medium to thick hair, retro polish.",
+          "Ask for: layered ends that flip, collarbone length.",
+          "Tip: a round-brush blowout gives the signature flip."
+        ],
+        "image": "images/long-layered-bob-04.jpg",
+        "caption": "Flipped ends long layered bob dark espresso haircut."
+      },
+      {
+        "h": "5. Curly Long Layered Bob With Natural Volume",
+        "text": "Curly hair loves a long layered bob when the layers are cut curl by curl. The length keeps curls elongated and elegant, layers remove the triangle shape, and natural volume at the crown frames the face. Ask for a dry curly cut with layers that follow your curl pattern, and keep the front slightly shorter to open the face. Moisture is the styling secret: leave-in conditioner and gel on wet hair, then hands off.",
+        "bullets": [
+          "Best for: curly hair, natural volume.",
+          "Ask for: dry curly cut, curl-by-curl layers.",
+          "Tip: shorter front layers open and lift the face."
+        ],
+        "image": "images/long-layered-bob-05.jpg",
+        "caption": "Curly long layered bob haircut with natural volume."
+      },
+      {
+        "h": "6. Long Bob With Curtain Bangs and Honey Highlights",
+        "text": "Curtain bangs with a long layered bob is the most requested salon combination because it flatters almost everyone. The bangs part in the middle and sweep into the layers, softening the forehead and highlighting cheekbones, while honey highlights around the face add brightness. It suits round and square faces especially, since the diagonal bang lines create length. Ask for bangs that start at cheekbone level so they blend seamlessly.",
+        "bullets": [
+          "Best for: round and square faces, soft framing.",
+          "Ask for: cheekbone curtain bangs, face-framing layers.",
+          "Tip: honey face-frame highlights brighten winter skin."
+        ],
+        "image": "images/long-layered-bob-06.jpg",
+        "caption": "Long layered bob with curtain bangs and honey highlights."
+      },
+      {
+        "h": "7. Textured Shaggy Long Bob in Copper Tones",
+        "text": "A textured, shaggy long bob in copper tones is the edgy version of the trend. Choppy layers through the crown and ends create movement and volume, making it ideal for fine hair that falls flat. Copper, auburn and oxidized copper shades are the colors of the season and warm every skin tone. Ask for razor or point-cut texture and keep styling matte with texture spray rather than shine serum.",
+        "bullets": [
+          "Best for: fine hair needing volume, bold color.",
+          "Ask for: choppy crown layers, textured ends.",
+          "Tip: texture spray, not serum, keeps shaggy bobs airy."
+        ],
+        "image": "images/long-layered-bob-07.jpg",
+        "caption": "Textured shaggy long layered bob copper haircut."
+      },
+      {
+        "h": "8. Polished Long Bob for Women Over 40",
+        "text": "For women over 40, a polished long layered bob with silver-blonde or soft brunette color is elegant and modern. The collarbone length lifts the jawline, long layers prevent heaviness, and a side part adds softness. Blending grey with fine highlights looks intentional and brightens the face far more than solid dark dye. Ask for layers that start below the chin and a blowout finish; it is the haircut that makes everything else look styled.",
+        "bullets": [
+          "Best for: women over 40, elegant polish.",
+          "Ask for: below-chin layers, grey-blending highlights.",
+          "Tip: fine highlights blend grey and brighten the face."
+        ],
+        "image": "images/long-layered-bob-08.jpg",
+        "caption": "Polished long layered bob haircut for women over 40."
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "category": "Fashion",
+    "title": "January Outfits for Women This Year: 12 Warm Chic Looks With Long Coats, Knits and Boots",
+    "excerpt": "January outfits for women this year: 12 warm chic looks with long coats, chunky knits, tailored trousers, knit dresses and boots for the coldest month.",
+    "intro": "January outfits have one job: keep you genuinely warm in the coldest month while still looking chic after the holiday sparkle fades. The formula that works is a long coat that does the outdoor work, a chunky or turtleneck knit, tailored trousers or a midi skirt with knee-high boots, and a reset palette of camel, cream, grey and chocolate with one confident pop of burgundy, red or teal. Layer thin thermals underneath instead of one bulky sweater, and January dressing becomes easy. Below are the January outfits for women to copy this year, from a camel coat city look to a scarlet statement coat, including office and weekend options.",
+    "image": "images/january-outfits-01.jpg",
+    "date": "Dec 21, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Camel Long Coat With Cream Chunky Knit",
+        "text": "January dressing starts with a reset palette: a long camel coat, cream chunky knit and ivory trousers layered head to toe. The tonal neutrals look fresh after December color, the chunky knit is genuinely warm, and brown ankle boots ground it for wet pavements. Add gold earrings and a caramel bag. This outfit works for office, lunch and city days all month and mixes with everything you own.",
+        "bullets": [
+          "Best for: fresh-start city days, office, lunch.",
+          "Pieces: camel coat, cream chunky knit, ivory trousers.",
+          "Tip: tonal neutrals look expensive in January light."
+        ],
+        "image": "images/january-outfits-01.jpg",
+        "caption": "Camel long coat with cream chunky knit January outfit for women."
+      },
+      {
+        "h": "2. Burgundy Long Coat With Black Turtleneck",
+        "text": "Burgundy is January's richest pop of color, and worn as a long coat it does all the work. A black turtleneck and tailored trousers underneath keep it sharp, while heeled ankle boots finish the line. The coat turns a simple black base into a styled outfit every single time, which is exactly what cold mornings need. It also moves from office to dinner without changing.",
+        "bullets": [
+          "Best for: office to dinner, statement neutrals.",
+          "Pieces: burgundy long coat, black turtleneck, trousers.",
+          "Tip: a colored coat styles a plain black base instantly."
+        ],
+        "image": "images/january-outfits-02.jpg",
+        "caption": "Burgundy long coat with black turtleneck January outfit."
+      },
+      {
+        "h": "3. Grey Monochrome Coat, Knit Dress and Knee Boots",
+        "text": "Grey monochrome is January's quiet-luxury answer: a charcoal long coat over a grey knit midi dress with knee-high boots. One color family from neck to toe elongates your silhouette, the knit dress is warm and comfortable, and boots seal out the cold. Silver or pearl earrings lift the grey near your face. It is the easiest elegant outfit of the month.",
+        "bullets": [
+          "Best for: everyday elegance, work, dinners.",
+          "Pieces: charcoal coat, grey knit dress, knee boots.",
+          "Tip: monochrome grey elongates and always looks polished."
+        ],
+        "image": "images/january-outfits-03.jpg",
+        "caption": "Grey monochrome coat knit dress and knee boots January outfit."
+      },
+      {
+        "h": "4. Red Chunky Sweater With Dark Jeans",
+        "text": "A red chunky sweater with dark jeans and a black wool coat is the cheerful January weekend outfit. Red lifts grey days and photographs beautifully against snow, dark denim keeps it grounded, and the black coat adds polish for the street. Heeled ankle boots or clean sneakers both work. If full red feels bold, choose deep cranberry, which flatters every skin tone.",
+        "bullets": [
+          "Best for: weekends, cafes, casual January days.",
+          "Pieces: red chunky sweater, dark jeans, black coat.",
+          "Tip: cranberry red is the most flattering winter red."
+        ],
+        "image": "images/january-outfits-04.jpg",
+        "caption": "Red chunky sweater with dark jeans January outfit for women."
+      },
+      {
+        "h": "5. Cream Knit Midi Dress With Brown Boots",
+        "text": "A cream ribbed knit midi dress with brown knee boots and a long beige coat feels like loungewear and looks like a styled outfit. The dress is warm, the boots close the cold gap, and the pale palette brightens your face in flat January light. Add gold jewelry and a berry lip so the cream reads intentional. Perfect for lunches, events and comfortable office days.",
+        "bullets": [
+          "Best for: lunches, events, comfortable polish.",
+          "Pieces: cream knit dress, brown knee boots, long coat.",
+          "Tip: a berry lip makes cream knits look styled."
+        ],
+        "image": "images/january-outfits-05.jpg",
+        "caption": "Cream knit midi dress with brown boots January outfit."
+      },
+      {
+        "h": "6. Scarlet Red Long Coat With Cream Turtleneck",
+        "text": "A scarlet red long coat over a cream turtleneck and black trousers is the statement January outfit. The coat is the whole look, so everything underneath stays simple and classic. It suits women who want color in the darkest month and it photographs stunningly in snow. Keep accessories black or gold and let the coat carry the outfit from street to dinner.",
+        "bullets": [
+          "Best for: statement days, events, photos.",
+          "Pieces: scarlet coat, cream turtleneck, black trousers.",
+          "Tip: simple layers let a red coat be the statement."
+        ],
+        "image": "images/january-outfits-06.jpg",
+        "caption": "Scarlet red long coat with cream turtleneck January outfit."
+      },
+      {
+        "h": "7. Houndstooth Coat With Black Knit and Leather Pants",
+        "text": "A houndstooth coat over a black knit and leather pants brings pattern and texture to January neutrals. The heritage check looks expensive, leather pants add edge and wind protection, and ankle boots finish it for wet streets. This outfit suits creative offices and evenings out when plain black feels dull. Keep the knit fine so the coat layers smoothly.",
+        "bullets": [
+          "Best for: creative office, evenings, pattern lovers.",
+          "Pieces: houndstooth coat, black knit, leather pants.",
+          "Tip: leather pants block January wind better than denim."
+        ],
+        "image": "images/january-outfits-07.jpg",
+        "caption": "Houndstooth coat with black knit and leather pants January outfit."
+      },
+      {
+        "h": "8. Deep Teal Coat With Checked Trousers",
+        "text": "A deep teal long coat with a black turtleneck and checked tailored trousers is the fresh color combination of January. Teal sits between blue and green, flatters warm and cool skin tones, and pairs with the burgundy, chocolate and camel already in winter wardrobes. Checked trousers add quiet pattern, and ankle boots keep it practical. It is the outfit that makes January feel new.",
+        "bullets": [
+          "Best for: fresh color, office, city days.",
+          "Pieces: teal coat, black turtleneck, checked trousers.",
+          "Tip: teal pairs with burgundy, camel and chocolate."
+        ],
+        "image": "images/january-outfits-08.jpg",
+        "caption": "Deep teal coat with checked trousers January outfit for women."
       }
     ]
   }
