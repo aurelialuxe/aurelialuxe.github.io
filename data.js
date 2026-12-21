@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (73 articles, 5 per category).
+/* Aurelia Luxe — article data (77 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -6973,6 +6973,278 @@ window.ARTICLES = [
         ],
         "image": "images/january-outfits-08.jpg",
         "caption": "Deep teal coat with checked trousers January outfit for women."
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "category": "Active Wear",
+    "title": "Pilates Outfit Ideas This Year: 12 Matching Sets That Make You Look Younger and Expensive",
+    "excerpt": "Pilates outfit ideas this year: 12 matching sets in cream, blush, chocolate, sage and burgundy that make you look younger, slimmer and expensive. Save these looks!",
+    "intro": "Want to look younger, fresher and expensive the moment you walk into the studio? The right pilates outfit does exactly that. Pilates outfit ideas are exploding in searches across the USA and Europe because matching sets in soft neutrals, wrap tops and flared leggings flatter every body, photograph beautifully and work far beyond the reformer, from coffee runs to travel days. The secret is a high waist that smooths, a color close to your skin tone family, and one elegant detail like a wrap neckline or gold earrings. Below are the 12 pilates matching sets women are saving most this year, with exactly how to style each one so you look younger and polished every single class.",
+    "image": "images/pilates-outfits-01.jpg",
+    "date": "Dec 21, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cream Wrap Top With Flared Leggings",
+        "text": "The cream wrap pilates set is the look that started the trend. The wrap neckline frames your collarbone and makes your waist look smaller, flared leggings balance your hips and lengthen your legs, and the soft cream color brightens your face like good lighting, which is why it makes you look younger instantly. A slick bun and small gold hoops finish the expensive studio look. Wear it for reformer classes, brunch after class and travel days when you want comfort that still looks styled.",
+        "bullets": "Best for: reformer class, brunch, travel.|Pieces: cream wrap top, flared leggings, grip socks.|Tip: cream near the face brightens skin and looks younger.",
+        "image": "images/pilates-outfits-01.jpg",
+        "caption": "Cream wrap top pilates outfit with flared leggings matching set."
+      },
+      {
+        "h": "2. Blush Pink Zip Jacket Matching Set",
+        "text": "A blush pink matching set with a fitted zip jacket is soft, feminine and incredibly flattering. The jacket adds coverage for the walk to the studio, unzips for class, and the gentle pink tone gives your skin a fresh glow that reads youthful in every photo. Blush pairs with white sneakers, cream bags and gold jewelry, so one set creates a whole week of outfits. Choose ribbed fabric for a premium texture that never looks cheap.",
+        "bullets": "Best for: morning classes, coffee runs, photos.|Pieces: blush zip jacket, matching leggings, white sneakers.|Tip: soft pink gives skin a fresh, younger glow.",
+        "image": "images/pilates-outfits-02.jpg",
+        "caption": "Blush pink pilates matching set with zip jacket outfit."
+      },
+      {
+        "h": "3. Chocolate Brown Cropped Tank and Flares",
+        "text": "Chocolate brown is the expensive color of the season, and in a pilates set it looks rich against every skin tone. A cropped scoop tank shows just a hint of midriff above high-waist flared leggings, creating an hourglass line that flatters curves beautifully. Brown sets also hide sweat marks better than pastels, making them practical for harder classes. Add a cream zip jacket and gold earrings and the outfit goes straight from studio to lunch.",
+        "bullets": "Best for: harder classes, lunch after, all skin tones.|Pieces: chocolate tank, flared leggings, cream jacket.|Tip: chocolate brown looks expensive and hides sweat marks.",
+        "image": "images/pilates-outfits-03.jpg",
+        "caption": "Chocolate brown pilates outfit cropped tank flared leggings."
+      },
+      {
+        "h": "4. Sage Green Long-Sleeve Matching Set",
+        "text": "Sage green is the calm, elegant color European studios love. A long-sleeve fitted top with matching leggings gives coverage and warmth for early classes, while the muted green flatters warm and cool skin tones alike. The monochrome line from neck to ankle makes you look taller and slimmer without trying. Style it with white grip socks, a low ponytail and a cream tote for the complete soft luxury look.",
+        "bullets": "Best for: early classes, cooler studios, elegant style.|Pieces: sage long-sleeve top, matching leggings, tote.|Tip: one color head to toe makes you look taller.",
+        "image": "images/pilates-outfits-04.jpg",
+        "caption": "Sage green long sleeve pilates matching set outfit."
+      },
+      {
+        "h": "5. Black Sleek Set With White Grip Socks",
+        "text": "Every pilates wardrobe needs the black set. A black scoop sports bra and high-waist leggings sculpt your silhouette, white grip socks add the classic studio contrast, and the whole look is timeless in photos year after year. Black also makes matching easy: throw on any color jacket, cap or bag. For women who want to look slimmer instantly, a matte black set with a high waistband is the most reliable choice there is.",
+        "bullets": "Best for: every class, slimming effect, timeless photos.|Pieces: black sports bra, black leggings, white grip socks.|Tip: matte black with high waist slims instantly.",
+        "image": "images/pilates-outfits-05.jpg",
+        "caption": "Black pilates matching set with white grip socks outfit."
+      },
+      {
+        "h": "6. Powder Blue Ribbed Matching Set",
+        "text": "Powder blue ribbed sets are the fresh color women are saving most right now. The soft blue brightens blonde, brunette and grey hair alike, ribbed texture adds premium detail, and the matching set makes getting dressed effortless on busy mornings. It photographs beautifully against bright studio walls, which is why it fills social feeds. Pair with white sneakers and a silver or pearl earring for a clean, youthful finish.",
+        "bullets": "Best for: bright studios, photos, fresh color lovers.|Pieces: powder blue ribbed top and leggings, white sneakers.|Tip: ribbed texture makes simple sets look premium.",
+        "image": "images/pilates-outfits-06.jpg",
+        "caption": "Powder blue ribbed pilates matching set outfit."
+      },
+      {
+        "h": "7. Burgundy Set With Gold Earrings",
+        "text": "Burgundy brings instant glamour to pilates. The deep wine color flatters every skin tone, looks expensive in any light, and with gold earrings it reads more like a styled outfit than gym clothes. A burgundy set is perfect for evening classes and for women over 40 who want color that feels elegant rather than bright. Add a black or cream jacket for the street and you are ready for dinner after class.",
+        "bullets": "Best for: evening classes, women over 40, elegant color.|Pieces: burgundy matching set, gold earrings, cream jacket.|Tip: burgundy plus gold always looks expensive.",
+        "image": "images/pilates-outfits-07.jpg",
+        "caption": "Burgundy pilates matching set with gold earrings outfit."
+      },
+      {
+        "h": "8. Ivory White Set With Soft Waves",
+        "text": "An ivory white pilates set is pure soft luxury. The clean color makes your tan glow, soft waves instead of a tight bun keep it feminine, and the monochrome line elongates your whole body. Ivory works for mat classes, stretching sessions and wellness days when you want to feel calm and beautiful. Keep accessories minimal: small gold hoops, a cream towel and a woven tote complete the resort-studio look.",
+        "bullets": "Best for: mat class, wellness days, soft luxury.|Pieces: ivory matching set, gold hoops, woven tote.|Tip: ivory makes skin glow and body look longer.",
+        "image": "images/pilates-outfits-08.jpg",
+        "caption": "Ivory white pilates matching set soft luxury outfit."
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "category": "Gym Wear",
+    "title": "Gym Outfits for Women This Year: 12 Cute Sets You Will Actually Want to Wear Every Day",
+    "excerpt": "Gym outfits for women this year: 12 cute matching sets in black, pink, navy, olive and teal that flatter your body and make you want to train. Copy these looks!",
+    "intro": "The best gym outfit is the one that makes you actually go. Gym outfits for women are among the most searched style topics in the USA and Europe because a cute matching set changes your whole mindset: you look put together, you feel confident, and suddenly the workout feels easier. This year the winning formula is a high-waist legging that stays put, a supportive top in a color you love, and clean white sneakers. Below are the 12 gym sets women are wearing most, from a sleek black classic to hot pink confidence, with styling tips that flatter every body type and age.",
+    "image": "images/gym-outfits-01.jpg",
+    "date": "Dec 21, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Matching Set With White Sneakers",
+        "text": "The black gym set with white sneakers is the undefeated classic. Matte black leggings and a supportive black top sculpt your shape, hide sweat, match every jacket and bag you own, and look sharp in gym mirrors and photos. White sneakers keep it fresh and modern. If you buy one gym outfit this year, make it this one, then build your color collection around it.",
+        "bullets": "Best for: every workout, slimming, beginners.|Pieces: black top, black leggings, white sneakers.|Tip: matte black flatters every body type.",
+        "image": "images/gym-outfits-01.jpg",
+        "caption": "Black gym outfit matching set white sneakers for women."
+      },
+      {
+        "h": "2. Hot Pink Leggings With White Top",
+        "text": "Hot pink leggings with a white top and open zip jacket is the confidence outfit. Bright color lifts your energy before the first set, the white top keeps it fresh, and the jacket adds coverage for arriving and leaving. Pink gym outfits photograph brilliantly, which is why they dominate fitness feeds. Choose squat-proof fabric with a high waistband and you will reach for this set on low-motivation days.",
+        "bullets": "Best for: low-motivation days, photos, confidence.|Pieces: hot pink leggings, white top, zip jacket.|Tip: bright color lifts energy and mood instantly.",
+        "image": "images/gym-outfits-02.jpg",
+        "caption": "Hot pink leggings gym outfit white top for women."
+      },
+      {
+        "h": "3. Navy Matching Set With Cropped Hoodie",
+        "text": "Navy is the elegant alternative to black. A navy matching set with a cropped hoodie looks polished, hides sweat well and pairs with white, grey and burgundy layers. The cropped hoodie warms you up, then ties around your waist or comes off for training. Navy also flatters women over 40 beautifully because it is softer than black against the skin while keeping the slimming effect.",
+        "bullets": "Best for: women over 40, polished gym style.|Pieces: navy set, cropped hoodie, white sneakers.|Tip: navy is softer and more elegant than black.",
+        "image": "images/gym-outfits-03.jpg",
+        "caption": "Navy blue gym matching set cropped hoodie outfit."
+      },
+      {
+        "h": "4. Olive Green Set With Black Tank",
+        "text": "Olive green with a black tank is the earthy, expensive-looking gym combination. Olive flatters warm skin tones, black adds contrast and slimming structure, and together they look intentional rather than random. This pairing works for weight training, classes and outdoor workouts, and it transitions to errands with a denim jacket. Gold jewelry and a black cap finish the athletic-chic look.",
+        "bullets": "Best for: weight training, errands after gym.|Pieces: olive leggings, black tank, black cap.|Tip: olive plus black looks earthy and expensive.",
+        "image": "images/gym-outfits-04.jpg",
+        "caption": "Olive green gym outfit black tank top for women."
+      },
+      {
+        "h": "5. Lavender Purple Matching Set",
+        "text": "Lavender gym sets bring soft color without the intensity of hot pink. The pale purple brightens your face, looks fresh against grey gym equipment, and suits blonde, brunette and silver hair. A lavender set is perfect for yoga, stretching and lighter training days when you want to feel calm and pretty. Pair with white sneakers and a cream jacket for a complete soft palette.",
+        "bullets": "Best for: yoga, light training, soft color lovers.|Pieces: lavender matching set, white sneakers, cream jacket.|Tip: lavender brightens every hair color.",
+        "image": "images/gym-outfits-05.jpg",
+        "caption": "Lavender purple gym matching set outfit for women."
+      },
+      {
+        "h": "6. Red Leggings With Black Top",
+        "text": "Red leggings with a black top is the power outfit. Red signals confidence, the black top balances the boldness, and the combination makes your legs the focal point in the best way. Wear it on leg day, for classes, or any day you need extra motivation. Keep shoes white or black and accessories minimal so the color does all the talking.",
+        "bullets": "Best for: leg day, confidence, statement style.|Pieces: red leggings, black top, white sneakers.|Tip: red leggings are instant motivation.",
+        "image": "images/gym-outfits-06.jpg",
+        "caption": "Red leggings gym outfit black top for women."
+      },
+      {
+        "h": "7. Grey Marl Set With White Cap",
+        "text": "A grey marl matching set with a white cap is the relaxed, sporty classic. Heathered grey fabric hides sweat and texture, the cap finishes the look and handles bad hair days, and the whole outfit feels effortless. Grey sets match every color jacket, making them the most practical choice for a small gym wardrobe. Add white sneakers and a black gym bag for contrast.",
+        "bullets": "Best for: practical wardrobes, bad hair days, all workouts.|Pieces: grey marl set, white cap, black gym bag.|Tip: heathered grey hides sweat marks best.",
+        "image": "images/gym-outfits-07.jpg",
+        "caption": "Grey marl gym matching set white cap outfit."
+      },
+      {
+        "h": "8. Teal Matching Set With Gym Bag",
+        "text": "Teal is the fresh jewel tone gym color of the season. A teal matching set flatters warm and cool skin, stands out beautifully in photos, and looks premium with gold jewelry and a structured gym bag. Teal pairs with black, white, cream and burgundy layers, so it works across seasons. Choose a set with a supportive top and phone-pocket leggings for classes and outdoor training.",
+        "bullets": "Best for: photos, classes, jewel-tone lovers.|Pieces: teal matching set, gym bag, gold jewelry.|Tip: teal flatters warm and cool skin tones.",
+        "image": "images/gym-outfits-08.jpg",
+        "caption": "Teal gym matching set outfit with gym bag for women."
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "category": "Plus 40",
+    "title": "Plus Size Outfits for Women Over 40 This Year: 15 Chic Looks That Make You Look Younger Instantly",
+    "excerpt": "Plus size outfits for women over 40 this year: 15 chic looks with wrap dresses, blazers and wide trousers that make you look younger and feel amazing. Copy these!",
+    "intro": "Want to look younger, chic and completely confident after 40? These plus size outfits for women over 40 prove that great style has no size and no age limit. The secret is not hiding your body, it is choosing shapes that celebrate it: wrap dresses that define your waist, tailored blazers that sharpen every outfit, wide trousers that flow beautifully, and rich colors like burgundy, emerald and camel that make your skin glow. Women across the USA, UK and Europe are searching for exactly this combination because most fashion content ignores them. Below are the 15 looks to copy this year, from office polish to evening elegance, each one designed to make you look younger instantly.",
+    "image": "images/plus40-outfits-01.jpg",
+    "date": "Dec 21, 2026",
+    "readTime": "9 min read",
+    "sections": [
+      {
+        "h": "1. Burgundy Wrap Midi Dress With Gold Earrings",
+        "text": "A burgundy wrap midi dress is the single most flattering dress for plus size women over 40. The wrap defines your waist at its smallest point, the V-neckline elongates your neck and face, and burgundy makes every skin tone glow with warmth. Gold earrings and heeled sandals finish it for dinners, events and photos. Choose a fluid fabric that skims rather than clings, and a hem below the knee for elegant movement.",
+        "bullets": "Best for: dinners, events, photos.|Pieces: burgundy wrap dress, gold earrings, heeled sandals.|Tip: wrap dresses define the waist and look younger.",
+        "image": "images/plus40-outfits-01.jpg",
+        "caption": "Burgundy wrap midi dress plus size outfit women over 40."
+      },
+      {
+        "h": "2. Black Blazer, White Top and Straight Jeans",
+        "text": "A tailored black blazer over a white top with dark straight jeans is the ageless uniform. The blazer sharpens your shoulders and waist, the white top brightens your face, and straight jeans balance your hips better than skinny styles. Loafers keep it comfortable and modern. This outfit works for office, lunch and travel, and it makes every woman look polished and younger because structure reads as energy.",
+        "bullets": "Best for: office, lunch, travel.|Pieces: black blazer, white top, straight jeans, loafers.|Tip: structure in a blazer looks youthful and sharp.",
+        "image": "images/plus40-outfits-02.jpg",
+        "caption": "Black blazer white top straight jeans plus size over 40 outfit."
+      },
+      {
+        "h": "3. Emerald Satin Blouse With Black Wide Trousers",
+        "text": "An emerald satin blouse tucked into black wide trousers is rich, elegant and surprisingly slimming. The jewel tone lights up your face, satin catches light beautifully in photos, and wide trousers flow over hips and thighs with grace. A front tuck defines your waist without a belt. Add gold earrings and pointed heels for office events, dinners and any evening you want compliments.",
+        "bullets": "Best for: office events, dinners, compliments.|Pieces: emerald satin blouse, black wide trousers, heels.|Tip: jewel tones near the face make skin glow.",
+        "image": "images/plus40-outfits-03.jpg",
+        "caption": "Emerald satin blouse black wide trousers plus size outfit."
+      },
+      {
+        "h": "4. Camel Long Coat Over Cream Knit Dress",
+        "text": "A camel long coat over a cream knit dress is quiet luxury for real bodies. The long coat creates one vertical line that elongates your whole silhouette, the knit dress is comfortable and warm, and the pale palette brightens your face in winter light. Brown ankle boots and a caramel bag complete it. This is the outfit that makes plus size women over 40 look expensive and younger all winter.",
+        "bullets": "Best for: winter elegance, office, events.|Pieces: camel long coat, cream knit dress, ankle boots.|Tip: long coats create a slimming vertical line.",
+        "image": "images/plus40-outfits-04.jpg",
+        "caption": "Camel long coat cream knit dress plus size over 40 outfit."
+      },
+      {
+        "h": "5. Navy Wrap Dress With Nude Heels",
+        "text": "Navy is softer than black and just as slimming. A navy wrap dress with flutter sleeves skims your arms, defines your waist and flows over your hips, while nude heels lengthen your legs. It suits weddings, work events and dinners where you want elegance without effort. Pearl or gold earrings lift the navy near your face. Every plus size wardrobe over 40 deserves this dress.",
+        "bullets": "Best for: weddings, work events, dinners.|Pieces: navy wrap dress, nude heels, gold earrings.|Tip: nude heels make legs look longer instantly.",
+        "image": "images/plus40-outfits-05.jpg",
+        "caption": "Navy wrap dress nude heels plus size women over 40 outfit."
+      },
+      {
+        "h": "6. Chocolate Sweater With Cream Wide Trousers",
+        "text": "A chocolate brown sweater with cream wide trousers is the expensive neutral combination of the season. The deep brown flatters warm skin, cream trousers brighten the outfit and balance your proportions, and the soft knit feels as good as it looks. A front tuck or cropped sweater length keeps your waist defined. Add a caramel bag and gold hoops for polished everyday style.",
+        "bullets": "Best for: polished everyday, lunch, office casual.|Pieces: chocolate sweater, cream wide trousers, caramel bag.|Tip: cream trousers balance proportions beautifully.",
+        "image": "images/plus40-outfits-06.jpg",
+        "caption": "Chocolate sweater cream wide trousers plus size outfit."
+      },
+      {
+        "h": "7. Red Sweater With Black Pencil Skirt",
+        "text": "A red sweater with a black pencil skirt proves color is ageless. Red near your face brings warmth and energy that reads youthful, while the pencil skirt smooths and shapes your silhouette. Black heels and a small chain bag keep it classy. Wear it for office days, dinners and festive occasions when you want to be noticed for all the right reasons.",
+        "bullets": "Best for: office, dinners, festive days.|Pieces: red sweater, black pencil skirt, black heels.|Tip: red near the face adds youthful energy.",
+        "image": "images/plus40-outfits-07.jpg",
+        "caption": "Red sweater black pencil skirt plus size over 40 outfit."
+      },
+      {
+        "h": "8. Ivory Blouse With Burgundy Wide Trousers",
+        "text": "An ivory wrap blouse with burgundy wide trousers is elegant, modern and deeply flattering. The ivory brightens your face, the wrap neckline elongates your torso, and burgundy trousers bring rich color that slims the lower body. Nude heels and a burgundy bag tie it together. This combination works for office, events and evenings, and it photographs like a magazine editorial.",
+        "bullets": "Best for: office, events, evenings.|Pieces: ivory wrap blouse, burgundy wide trousers, nude heels.|Tip: dark trousers with light tops balance proportions.",
+        "image": "images/plus40-outfits-08.jpg",
+        "caption": "Ivory blouse burgundy wide trousers plus size outfit."
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "category": "Swim",
+    "title": "Tummy Control Swimsuits This Year: 12 Flattering One-Pieces That Make You Look Slimmer Instantly",
+    "excerpt": "Tummy control swimsuits this year: 12 flattering one-pieces with ruching, wrap necklines and gold details that make you look slimmer instantly. Save these looks!",
+    "intro": "Want a swimsuit that makes you look slimmer the second you put it on? Tummy control swimsuits are the most searched swim style in the USA because the right one-piece smooths your midsection, supports your bust and lets you actually enjoy the beach instead of adjusting your suit all day. The secrets are ruching that camouflages, wrap necklines that lift, darker rich colors, and details like gold belts that draw the eye to your waist. Below are the 12 tummy control one-pieces women are loving this year, from a black ruched classic to a crochet cover-up look, including elegant options for women over 40 and plus size bodies.",
+    "image": "images/tummy-control-swimsuits-01.jpg",
+    "date": "Dec 21, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Ruched One-Piece With Gold Belt",
+        "text": "The black ruched one-piece with a gold belt detail is the tummy control classic for a reason. Ruching across the midsection camouflages and smooths, black slims from every angle, and the gold belt draws the eye to your waist, creating an hourglass illusion. A sweetheart neckline lifts and flatters the bust. Add sunglasses and gold earrings and you look like a resort editorial, not someone hiding under a towel.",
+        "bullets": "Best for: every body, resort pools, photos.|Pieces: black ruched swimsuit, gold belt, sunglasses.|Tip: ruching plus a belt creates an hourglass illusion.",
+        "image": "images/tummy-control-swimsuits-01.jpg",
+        "caption": "Black ruched tummy control swimsuit gold belt one piece."
+      },
+      {
+        "h": "2. Burgundy Wrap Neckline One-Piece",
+        "text": "Burgundy is the rich, elegant swim color that flatters every skin tone and looks expensive against blue water. A wrap neckline lifts the bust and creates a V that elongates your torso, while gathered fabric through the waist smooths your midsection. It is especially beautiful for women over 40 who want color with sophistication. Pair with a cream sarong and gold sandals for poolside lunches.",
+        "bullets": "Best for: women over 40, elegant color, poolside lunch.|Pieces: burgundy wrap swimsuit, cream sarong, gold sandals.|Tip: wrap necklines lift and elongate the torso.",
+        "image": "images/tummy-control-swimsuits-02.jpg",
+        "caption": "Burgundy wrap neckline tummy control swimsuit one piece."
+      },
+      {
+        "h": "3. Navy Polka Dot One-Piece",
+        "text": "Navy with white polka dots is timeless, playful and secretly slimming. The dark navy base smooths your silhouette, the small dots distract the eye in the best way, and a structured neckline supports the bust. Polka dot swim is surging in searches this year, and the one-piece version gives coverage with charm. A white sun hat and red lip make it a complete retro-resort look.",
+        "bullets": "Best for: classic style, beach days, photos.|Pieces: navy polka dot swimsuit, white sun hat.|Tip: small prints camouflage better than solid light colors.",
+        "image": "images/tummy-control-swimsuits-03.jpg",
+        "caption": "Navy polka dot tummy control one piece swimsuit."
+      },
+      {
+        "h": "4. Emerald Green Side-Ruched One-Piece",
+        "text": "Emerald green is the jewel tone that makes every skin tone glow in sunlight. Side ruching pulls fabric diagonally across the tummy, which smooths and slims more than horizontal gathers, and adjustable straps let you lift the bust exactly where you want it. Emerald looks stunning against sand, pool tiles and sunset light. Add gold hoops and a woven beach bag for the complete look.",
+        "bullets": "Best for: glowing skin, sunset photos, all tones.|Pieces: emerald side-ruched swimsuit, woven bag, gold hoops.|Tip: diagonal ruching slims more than horizontal.",
+        "image": "images/tummy-control-swimsuits-04.jpg",
+        "caption": "Emerald green side ruched tummy control swimsuit."
+      },
+      {
+        "h": "5. Red Elegant Neckline One-Piece",
+        "text": "A red one-piece with an elegant neckline is confidence in swim form. Red draws compliments, the structured neckline supports and lifts, and tummy control lining smooths your midsection so you can move, swim and play without adjusting. Red suits warm and cool skin tones in its deeper shades. Keep accessories gold and simple, and let the color carry the whole beach look.",
+        "bullets": "Best for: confidence, compliments, active beach days.|Pieces: red one-piece, gold earrings, sunglasses.|Tip: deep red flatters warm and cool skin tones.",
+        "image": "images/tummy-control-swimsuits-05.jpg",
+        "caption": "Red tummy control one piece swimsuit elegant neckline."
+      },
+      {
+        "h": "6. Chocolate One-Piece With Crochet Cover-Up",
+        "text": "Chocolate brown swim with a cream crochet cover-up is the European vacation look of the season. The brown one-piece smooths and flatters like black but feels softer and more modern, while the open crochet cover-up adds texture, coverage for walking to lunch, and that expensive beach-club finish. Crochet cover-ups are surging in searches across Europe. Add woven sandals and a straw bag.",
+        "bullets": "Best for: European vacations, beach clubs, lunch walks.|Pieces: chocolate swimsuit, cream crochet cover-up, straw bag.|Tip: crochet cover-ups add instant beach-club elegance.",
+        "image": "images/tummy-control-swimsuits-06.jpg",
+        "caption": "Chocolate tummy control swimsuit cream crochet cover up."
+      },
+      {
+        "h": "7. Royal Blue One-Piece With Sun Hat",
+        "text": "Royal blue is the vibrant color that makes tanned and fair skin alike look radiant. A royal blue tummy control one-piece with a wide sun hat gives you color, coverage and sun protection in one elegant look. The smooth front panel flattens the midsection, and supportive cups keep everything secure for swimming. White accessories keep the blue fresh and nautical.",
+        "bullets": "Best for: radiant color, sun protection, swimming.|Pieces: royal blue swimsuit, wide sun hat, white sandals.|Tip: royal blue makes every skin tone look radiant.",
+        "image": "images/tummy-control-swimsuits-07.jpg",
+        "caption": "Royal blue tummy control swimsuit sun hat one piece."
+      },
+      {
+        "h": "8. Black and White Color-Block One-Piece",
+        "text": "Black and white color-blocking is optical illusion dressing for swim. Dark panels at the sides carve in your waist visually, a lighter center panel elongates your torso, and the graphic contrast looks modern and expensive. It is one of the most slimming designs a one-piece can have, especially for plus size bodies. Add black sunglasses and a white sarong for a sharp resort finish.",
+        "bullets": "Best for: plus size, optical slimming, modern style.|Pieces: color-block swimsuit, black sunglasses, white sarong.|Tip: dark side panels carve in the waist visually.",
+        "image": "images/tummy-control-swimsuits-08.jpg",
+        "caption": "Black white color block tummy control swimsuit plus size."
       }
     ]
   }
