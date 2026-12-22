@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (77 articles, 5 per category).
+/* Aurelia Luxe — article data (81 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -6989,56 +6989,88 @@ window.ARTICLES = [
       {
         "h": "1. Cream Wrap Top With Flared Leggings",
         "text": "The cream wrap pilates set is the look that started the trend. The wrap neckline frames your collarbone and makes your waist look smaller, flared leggings balance your hips and lengthen your legs, and the soft cream color brightens your face like good lighting, which is why it makes you look younger instantly. A slick bun and small gold hoops finish the expensive studio look. Wear it for reformer classes, brunch after class and travel days when you want comfort that still looks styled.",
-        "bullets": ["Best for: reformer class, brunch, travel.", "Pieces: cream wrap top, flared leggings, grip socks.", "Tip: cream near the face brightens skin and looks younger."],
+        "bullets": [
+          "Best for: reformer class, brunch, travel.",
+          "Pieces: cream wrap top, flared leggings, grip socks.",
+          "Tip: cream near the face brightens skin and looks younger."
+        ],
         "image": "images/pilates-outfits-01.jpg",
         "caption": "Cream wrap top pilates outfit with flared leggings matching set."
       },
       {
         "h": "2. Blush Pink Zip Jacket Matching Set",
         "text": "A blush pink matching set with a fitted zip jacket is soft, feminine and incredibly flattering. The jacket adds coverage for the walk to the studio, unzips for class, and the gentle pink tone gives your skin a fresh glow that reads youthful in every photo. Blush pairs with white sneakers, cream bags and gold jewelry, so one set creates a whole week of outfits. Choose ribbed fabric for a premium texture that never looks cheap.",
-        "bullets": ["Best for: morning classes, coffee runs, photos.", "Pieces: blush zip jacket, matching leggings, white sneakers.", "Tip: soft pink gives skin a fresh, younger glow."],
+        "bullets": [
+          "Best for: morning classes, coffee runs, photos.",
+          "Pieces: blush zip jacket, matching leggings, white sneakers.",
+          "Tip: soft pink gives skin a fresh, younger glow."
+        ],
         "image": "images/pilates-outfits-02.jpg",
         "caption": "Blush pink pilates matching set with zip jacket outfit."
       },
       {
         "h": "3. Chocolate Brown Cropped Tank and Flares",
         "text": "Chocolate brown is the expensive color of the season, and in a pilates set it looks rich against every skin tone. A cropped scoop tank shows just a hint of midriff above high-waist flared leggings, creating an hourglass line that flatters curves beautifully. Brown sets also hide sweat marks better than pastels, making them practical for harder classes. Add a cream zip jacket and gold earrings and the outfit goes straight from studio to lunch.",
-        "bullets": ["Best for: harder classes, lunch after, all skin tones.", "Pieces: chocolate tank, flared leggings, cream jacket.", "Tip: chocolate brown looks expensive and hides sweat marks."],
+        "bullets": [
+          "Best for: harder classes, lunch after, all skin tones.",
+          "Pieces: chocolate tank, flared leggings, cream jacket.",
+          "Tip: chocolate brown looks expensive and hides sweat marks."
+        ],
         "image": "images/pilates-outfits-03.jpg",
         "caption": "Chocolate brown pilates outfit cropped tank flared leggings."
       },
       {
         "h": "4. Sage Green Long-Sleeve Matching Set",
         "text": "Sage green is the calm, elegant color European studios love. A long-sleeve fitted top with matching leggings gives coverage and warmth for early classes, while the muted green flatters warm and cool skin tones alike. The monochrome line from neck to ankle makes you look taller and slimmer without trying. Style it with white grip socks, a low ponytail and a cream tote for the complete soft luxury look.",
-        "bullets": ["Best for: early classes, cooler studios, elegant style.", "Pieces: sage long-sleeve top, matching leggings, tote.", "Tip: one color head to toe makes you look taller."],
+        "bullets": [
+          "Best for: early classes, cooler studios, elegant style.",
+          "Pieces: sage long-sleeve top, matching leggings, tote.",
+          "Tip: one color head to toe makes you look taller."
+        ],
         "image": "images/pilates-outfits-04.jpg",
         "caption": "Sage green long sleeve pilates matching set outfit."
       },
       {
         "h": "5. Black Sleek Set With White Grip Socks",
         "text": "Every pilates wardrobe needs the black set. A black scoop sports bra and high-waist leggings sculpt your silhouette, white grip socks add the classic studio contrast, and the whole look is timeless in photos year after year. Black also makes matching easy: throw on any color jacket, cap or bag. For women who want to look slimmer instantly, a matte black set with a high waistband is the most reliable choice there is.",
-        "bullets": ["Best for: every class, slimming effect, timeless photos.", "Pieces: black sports bra, black leggings, white grip socks.", "Tip: matte black with high waist slims instantly."],
+        "bullets": [
+          "Best for: every class, slimming effect, timeless photos.",
+          "Pieces: black sports bra, black leggings, white grip socks.",
+          "Tip: matte black with high waist slims instantly."
+        ],
         "image": "images/pilates-outfits-05.jpg",
         "caption": "Black pilates matching set with white grip socks outfit."
       },
       {
         "h": "6. Powder Blue Ribbed Matching Set",
         "text": "Powder blue ribbed sets are the fresh color women are saving most right now. The soft blue brightens blonde, brunette and grey hair alike, ribbed texture adds premium detail, and the matching set makes getting dressed effortless on busy mornings. It photographs beautifully against bright studio walls, which is why it fills social feeds. Pair with white sneakers and a silver or pearl earring for a clean, youthful finish.",
-        "bullets": ["Best for: bright studios, photos, fresh color lovers.", "Pieces: powder blue ribbed top and leggings, white sneakers.", "Tip: ribbed texture makes simple sets look premium."],
+        "bullets": [
+          "Best for: bright studios, photos, fresh color lovers.",
+          "Pieces: powder blue ribbed top and leggings, white sneakers.",
+          "Tip: ribbed texture makes simple sets look premium."
+        ],
         "image": "images/pilates-outfits-06.jpg",
         "caption": "Powder blue ribbed pilates matching set outfit."
       },
       {
         "h": "7. Burgundy Set With Gold Earrings",
         "text": "Burgundy brings instant glamour to pilates. The deep wine color flatters every skin tone, looks expensive in any light, and with gold earrings it reads more like a styled outfit than gym clothes. A burgundy set is perfect for evening classes and for women over 40 who want color that feels elegant rather than bright. Add a black or cream jacket for the street and you are ready for dinner after class.",
-        "bullets": ["Best for: evening classes, women over 40, elegant color.", "Pieces: burgundy matching set, gold earrings, cream jacket.", "Tip: burgundy plus gold always looks expensive."],
+        "bullets": [
+          "Best for: evening classes, women over 40, elegant color.",
+          "Pieces: burgundy matching set, gold earrings, cream jacket.",
+          "Tip: burgundy plus gold always looks expensive."
+        ],
         "image": "images/pilates-outfits-07.jpg",
         "caption": "Burgundy pilates matching set with gold earrings outfit."
       },
       {
         "h": "8. Ivory White Set With Soft Waves",
         "text": "An ivory white pilates set is pure soft luxury. The clean color makes your tan glow, soft waves instead of a tight bun keep it feminine, and the monochrome line elongates your whole body. Ivory works for mat classes, stretching sessions and wellness days when you want to feel calm and beautiful. Keep accessories minimal: small gold hoops, a cream towel and a woven tote complete the resort-studio look.",
-        "bullets": ["Best for: mat class, wellness days, soft luxury.", "Pieces: ivory matching set, gold hoops, woven tote.", "Tip: ivory makes skin glow and body look longer."],
+        "bullets": [
+          "Best for: mat class, wellness days, soft luxury.",
+          "Pieces: ivory matching set, gold hoops, woven tote.",
+          "Tip: ivory makes skin glow and body look longer."
+        ],
         "image": "images/pilates-outfits-08.jpg",
         "caption": "Ivory white pilates matching set soft luxury outfit."
       }
@@ -7057,56 +7089,88 @@ window.ARTICLES = [
       {
         "h": "1. Black Matching Set With White Sneakers",
         "text": "The black gym set with white sneakers is the undefeated classic. Matte black leggings and a supportive black top sculpt your shape, hide sweat, match every jacket and bag you own, and look sharp in gym mirrors and photos. White sneakers keep it fresh and modern. If you buy one gym outfit this year, make it this one, then build your color collection around it.",
-        "bullets": ["Best for: every workout, slimming, beginners.", "Pieces: black top, black leggings, white sneakers.", "Tip: matte black flatters every body type."],
+        "bullets": [
+          "Best for: every workout, slimming, beginners.",
+          "Pieces: black top, black leggings, white sneakers.",
+          "Tip: matte black flatters every body type."
+        ],
         "image": "images/gym-outfits-01.jpg",
         "caption": "Black gym outfit matching set white sneakers for women."
       },
       {
         "h": "2. Hot Pink Leggings With White Top",
         "text": "Hot pink leggings with a white top and open zip jacket is the confidence outfit. Bright color lifts your energy before the first set, the white top keeps it fresh, and the jacket adds coverage for arriving and leaving. Pink gym outfits photograph brilliantly, which is why they dominate fitness feeds. Choose squat-proof fabric with a high waistband and you will reach for this set on low-motivation days.",
-        "bullets": ["Best for: low-motivation days, photos, confidence.", "Pieces: hot pink leggings, white top, zip jacket.", "Tip: bright color lifts energy and mood instantly."],
+        "bullets": [
+          "Best for: low-motivation days, photos, confidence.",
+          "Pieces: hot pink leggings, white top, zip jacket.",
+          "Tip: bright color lifts energy and mood instantly."
+        ],
         "image": "images/gym-outfits-02.jpg",
         "caption": "Hot pink leggings gym outfit white top for women."
       },
       {
         "h": "3. Navy Matching Set With Cropped Hoodie",
         "text": "Navy is the elegant alternative to black. A navy matching set with a cropped hoodie looks polished, hides sweat well and pairs with white, grey and burgundy layers. The cropped hoodie warms you up, then ties around your waist or comes off for training. Navy also flatters women over 40 beautifully because it is softer than black against the skin while keeping the slimming effect.",
-        "bullets": ["Best for: women over 40, polished gym style.", "Pieces: navy set, cropped hoodie, white sneakers.", "Tip: navy is softer and more elegant than black."],
+        "bullets": [
+          "Best for: women over 40, polished gym style.",
+          "Pieces: navy set, cropped hoodie, white sneakers.",
+          "Tip: navy is softer and more elegant than black."
+        ],
         "image": "images/gym-outfits-03.jpg",
         "caption": "Navy blue gym matching set cropped hoodie outfit."
       },
       {
         "h": "4. Olive Green Set With Black Tank",
         "text": "Olive green with a black tank is the earthy, expensive-looking gym combination. Olive flatters warm skin tones, black adds contrast and slimming structure, and together they look intentional rather than random. This pairing works for weight training, classes and outdoor workouts, and it transitions to errands with a denim jacket. Gold jewelry and a black cap finish the athletic-chic look.",
-        "bullets": ["Best for: weight training, errands after gym.", "Pieces: olive leggings, black tank, black cap.", "Tip: olive plus black looks earthy and expensive."],
+        "bullets": [
+          "Best for: weight training, errands after gym.",
+          "Pieces: olive leggings, black tank, black cap.",
+          "Tip: olive plus black looks earthy and expensive."
+        ],
         "image": "images/gym-outfits-04.jpg",
         "caption": "Olive green gym outfit black tank top for women."
       },
       {
         "h": "5. Lavender Purple Matching Set",
         "text": "Lavender gym sets bring soft color without the intensity of hot pink. The pale purple brightens your face, looks fresh against grey gym equipment, and suits blonde, brunette and silver hair. A lavender set is perfect for yoga, stretching and lighter training days when you want to feel calm and pretty. Pair with white sneakers and a cream jacket for a complete soft palette.",
-        "bullets": ["Best for: yoga, light training, soft color lovers.", "Pieces: lavender matching set, white sneakers, cream jacket.", "Tip: lavender brightens every hair color."],
+        "bullets": [
+          "Best for: yoga, light training, soft color lovers.",
+          "Pieces: lavender matching set, white sneakers, cream jacket.",
+          "Tip: lavender brightens every hair color."
+        ],
         "image": "images/gym-outfits-05.jpg",
         "caption": "Lavender purple gym matching set outfit for women."
       },
       {
         "h": "6. Red Leggings With Black Top",
         "text": "Red leggings with a black top is the power outfit. Red signals confidence, the black top balances the boldness, and the combination makes your legs the focal point in the best way. Wear it on leg day, for classes, or any day you need extra motivation. Keep shoes white or black and accessories minimal so the color does all the talking.",
-        "bullets": ["Best for: leg day, confidence, statement style.", "Pieces: red leggings, black top, white sneakers.", "Tip: red leggings are instant motivation."],
+        "bullets": [
+          "Best for: leg day, confidence, statement style.",
+          "Pieces: red leggings, black top, white sneakers.",
+          "Tip: red leggings are instant motivation."
+        ],
         "image": "images/gym-outfits-06.jpg",
         "caption": "Red leggings gym outfit black top for women."
       },
       {
         "h": "7. Grey Marl Set With White Cap",
         "text": "A grey marl matching set with a white cap is the relaxed, sporty classic. Heathered grey fabric hides sweat and texture, the cap finishes the look and handles bad hair days, and the whole outfit feels effortless. Grey sets match every color jacket, making them the most practical choice for a small gym wardrobe. Add white sneakers and a black gym bag for contrast.",
-        "bullets": ["Best for: practical wardrobes, bad hair days, all workouts.", "Pieces: grey marl set, white cap, black gym bag.", "Tip: heathered grey hides sweat marks best."],
+        "bullets": [
+          "Best for: practical wardrobes, bad hair days, all workouts.",
+          "Pieces: grey marl set, white cap, black gym bag.",
+          "Tip: heathered grey hides sweat marks best."
+        ],
         "image": "images/gym-outfits-07.jpg",
         "caption": "Grey marl gym matching set white cap outfit."
       },
       {
         "h": "8. Teal Matching Set With Gym Bag",
         "text": "Teal is the fresh jewel tone gym color of the season. A teal matching set flatters warm and cool skin, stands out beautifully in photos, and looks premium with gold jewelry and a structured gym bag. Teal pairs with black, white, cream and burgundy layers, so it works across seasons. Choose a set with a supportive top and phone-pocket leggings for classes and outdoor training.",
-        "bullets": ["Best for: photos, classes, jewel-tone lovers.", "Pieces: teal matching set, gym bag, gold jewelry.", "Tip: teal flatters warm and cool skin tones."],
+        "bullets": [
+          "Best for: photos, classes, jewel-tone lovers.",
+          "Pieces: teal matching set, gym bag, gold jewelry.",
+          "Tip: teal flatters warm and cool skin tones."
+        ],
         "image": "images/gym-outfits-08.jpg",
         "caption": "Teal gym matching set outfit with gym bag for women."
       }
@@ -7125,56 +7189,88 @@ window.ARTICLES = [
       {
         "h": "1. Burgundy Wrap Midi Dress With Gold Earrings",
         "text": "A burgundy wrap midi dress is the single most flattering dress for plus size women over 40. The wrap defines your waist at its smallest point, the V-neckline elongates your neck and face, and burgundy makes every skin tone glow with warmth. Gold earrings and heeled sandals finish it for dinners, events and photos. Choose a fluid fabric that skims rather than clings, and a hem below the knee for elegant movement.",
-        "bullets": ["Best for: dinners, events, photos.", "Pieces: burgundy wrap dress, gold earrings, heeled sandals.", "Tip: wrap dresses define the waist and look younger."],
+        "bullets": [
+          "Best for: dinners, events, photos.",
+          "Pieces: burgundy wrap dress, gold earrings, heeled sandals.",
+          "Tip: wrap dresses define the waist and look younger."
+        ],
         "image": "images/plus40-outfits-01.jpg",
         "caption": "Burgundy wrap midi dress plus size outfit women over 40."
       },
       {
         "h": "2. Black Blazer, White Top and Straight Jeans",
         "text": "A tailored black blazer over a white top with dark straight jeans is the ageless uniform. The blazer sharpens your shoulders and waist, the white top brightens your face, and straight jeans balance your hips better than skinny styles. Loafers keep it comfortable and modern. This outfit works for office, lunch and travel, and it makes every woman look polished and younger because structure reads as energy.",
-        "bullets": ["Best for: office, lunch, travel.", "Pieces: black blazer, white top, straight jeans, loafers.", "Tip: structure in a blazer looks youthful and sharp."],
+        "bullets": [
+          "Best for: office, lunch, travel.",
+          "Pieces: black blazer, white top, straight jeans, loafers.",
+          "Tip: structure in a blazer looks youthful and sharp."
+        ],
         "image": "images/plus40-outfits-02.jpg",
         "caption": "Black blazer white top straight jeans plus size over 40 outfit."
       },
       {
         "h": "3. Emerald Satin Blouse With Black Wide Trousers",
         "text": "An emerald satin blouse tucked into black wide trousers is rich, elegant and surprisingly slimming. The jewel tone lights up your face, satin catches light beautifully in photos, and wide trousers flow over hips and thighs with grace. A front tuck defines your waist without a belt. Add gold earrings and pointed heels for office events, dinners and any evening you want compliments.",
-        "bullets": ["Best for: office events, dinners, compliments.", "Pieces: emerald satin blouse, black wide trousers, heels.", "Tip: jewel tones near the face make skin glow."],
+        "bullets": [
+          "Best for: office events, dinners, compliments.",
+          "Pieces: emerald satin blouse, black wide trousers, heels.",
+          "Tip: jewel tones near the face make skin glow."
+        ],
         "image": "images/plus40-outfits-03.jpg",
         "caption": "Emerald satin blouse black wide trousers plus size outfit."
       },
       {
         "h": "4. Camel Long Coat Over Cream Knit Dress",
         "text": "A camel long coat over a cream knit dress is quiet luxury for real bodies. The long coat creates one vertical line that elongates your whole silhouette, the knit dress is comfortable and warm, and the pale palette brightens your face in winter light. Brown ankle boots and a caramel bag complete it. This is the outfit that makes plus size women over 40 look expensive and younger all winter.",
-        "bullets": ["Best for: winter elegance, office, events.", "Pieces: camel long coat, cream knit dress, ankle boots.", "Tip: long coats create a slimming vertical line."],
+        "bullets": [
+          "Best for: winter elegance, office, events.",
+          "Pieces: camel long coat, cream knit dress, ankle boots.",
+          "Tip: long coats create a slimming vertical line."
+        ],
         "image": "images/plus40-outfits-04.jpg",
         "caption": "Camel long coat cream knit dress plus size over 40 outfit."
       },
       {
         "h": "5. Navy Wrap Dress With Nude Heels",
         "text": "Navy is softer than black and just as slimming. A navy wrap dress with flutter sleeves skims your arms, defines your waist and flows over your hips, while nude heels lengthen your legs. It suits weddings, work events and dinners where you want elegance without effort. Pearl or gold earrings lift the navy near your face. Every plus size wardrobe over 40 deserves this dress.",
-        "bullets": ["Best for: weddings, work events, dinners.", "Pieces: navy wrap dress, nude heels, gold earrings.", "Tip: nude heels make legs look longer instantly."],
+        "bullets": [
+          "Best for: weddings, work events, dinners.",
+          "Pieces: navy wrap dress, nude heels, gold earrings.",
+          "Tip: nude heels make legs look longer instantly."
+        ],
         "image": "images/plus40-outfits-05.jpg",
         "caption": "Navy wrap dress nude heels plus size women over 40 outfit."
       },
       {
         "h": "6. Chocolate Sweater With Cream Wide Trousers",
         "text": "A chocolate brown sweater with cream wide trousers is the expensive neutral combination of the season. The deep brown flatters warm skin, cream trousers brighten the outfit and balance your proportions, and the soft knit feels as good as it looks. A front tuck or cropped sweater length keeps your waist defined. Add a caramel bag and gold hoops for polished everyday style.",
-        "bullets": ["Best for: polished everyday, lunch, office casual.", "Pieces: chocolate sweater, cream wide trousers, caramel bag.", "Tip: cream trousers balance proportions beautifully."],
+        "bullets": [
+          "Best for: polished everyday, lunch, office casual.",
+          "Pieces: chocolate sweater, cream wide trousers, caramel bag.",
+          "Tip: cream trousers balance proportions beautifully."
+        ],
         "image": "images/plus40-outfits-06.jpg",
         "caption": "Chocolate sweater cream wide trousers plus size outfit."
       },
       {
         "h": "7. Red Sweater With Black Pencil Skirt",
         "text": "A red sweater with a black pencil skirt proves color is ageless. Red near your face brings warmth and energy that reads youthful, while the pencil skirt smooths and shapes your silhouette. Black heels and a small chain bag keep it classy. Wear it for office days, dinners and festive occasions when you want to be noticed for all the right reasons.",
-        "bullets": ["Best for: office, dinners, festive days.", "Pieces: red sweater, black pencil skirt, black heels.", "Tip: red near the face adds youthful energy."],
+        "bullets": [
+          "Best for: office, dinners, festive days.",
+          "Pieces: red sweater, black pencil skirt, black heels.",
+          "Tip: red near the face adds youthful energy."
+        ],
         "image": "images/plus40-outfits-07.jpg",
         "caption": "Red sweater black pencil skirt plus size over 40 outfit."
       },
       {
         "h": "8. Ivory Blouse With Burgundy Wide Trousers",
         "text": "An ivory wrap blouse with burgundy wide trousers is elegant, modern and deeply flattering. The ivory brightens your face, the wrap neckline elongates your torso, and burgundy trousers bring rich color that slims the lower body. Nude heels and a burgundy bag tie it together. This combination works for office, events and evenings, and it photographs like a magazine editorial.",
-        "bullets": ["Best for: office, events, evenings.", "Pieces: ivory wrap blouse, burgundy wide trousers, nude heels.", "Tip: dark trousers with light tops balance proportions."],
+        "bullets": [
+          "Best for: office, events, evenings.",
+          "Pieces: ivory wrap blouse, burgundy wide trousers, nude heels.",
+          "Tip: dark trousers with light tops balance proportions."
+        ],
         "image": "images/plus40-outfits-08.jpg",
         "caption": "Ivory blouse burgundy wide trousers plus size outfit."
       }
@@ -7193,58 +7289,490 @@ window.ARTICLES = [
       {
         "h": "1. Black Ruched One-Piece With Gold Belt",
         "text": "The black ruched one-piece with a gold belt detail is the tummy control classic for a reason. Ruching across the midsection camouflages and smooths, black slims from every angle, and the gold belt draws the eye to your waist, creating an hourglass illusion. A sweetheart neckline lifts and flatters the bust. Add sunglasses and gold earrings and you look like a resort editorial, not someone hiding under a towel.",
-        "bullets": ["Best for: every body, resort pools, photos.", "Pieces: black ruched swimsuit, gold belt, sunglasses.", "Tip: ruching plus a belt creates an hourglass illusion."],
+        "bullets": [
+          "Best for: every body, resort pools, photos.",
+          "Pieces: black ruched swimsuit, gold belt, sunglasses.",
+          "Tip: ruching plus a belt creates an hourglass illusion."
+        ],
         "image": "images/tummy-control-swimsuits-01.jpg",
         "caption": "Black ruched tummy control swimsuit gold belt one piece."
       },
       {
         "h": "2. Burgundy Wrap Neckline One-Piece",
         "text": "Burgundy is the rich, elegant swim color that flatters every skin tone and looks expensive against blue water. A wrap neckline lifts the bust and creates a V that elongates your torso, while gathered fabric through the waist smooths your midsection. It is especially beautiful for women over 40 who want color with sophistication. Pair with a cream sarong and gold sandals for poolside lunches.",
-        "bullets": ["Best for: women over 40, elegant color, poolside lunch.", "Pieces: burgundy wrap swimsuit, cream sarong, gold sandals.", "Tip: wrap necklines lift and elongate the torso."],
+        "bullets": [
+          "Best for: women over 40, elegant color, poolside lunch.",
+          "Pieces: burgundy wrap swimsuit, cream sarong, gold sandals.",
+          "Tip: wrap necklines lift and elongate the torso."
+        ],
         "image": "images/tummy-control-swimsuits-02.jpg",
         "caption": "Burgundy wrap neckline tummy control swimsuit one piece."
       },
       {
         "h": "3. Navy Polka Dot One-Piece",
         "text": "Navy with white polka dots is timeless, playful and secretly slimming. The dark navy base smooths your silhouette, the small dots distract the eye in the best way, and a structured neckline supports the bust. Polka dot swim is surging in searches this year, and the one-piece version gives coverage with charm. A white sun hat and red lip make it a complete retro-resort look.",
-        "bullets": ["Best for: classic style, beach days, photos.", "Pieces: navy polka dot swimsuit, white sun hat.", "Tip: small prints camouflage better than solid light colors."],
+        "bullets": [
+          "Best for: classic style, beach days, photos.",
+          "Pieces: navy polka dot swimsuit, white sun hat.",
+          "Tip: small prints camouflage better than solid light colors."
+        ],
         "image": "images/tummy-control-swimsuits-03.jpg",
         "caption": "Navy polka dot tummy control one piece swimsuit."
       },
       {
         "h": "4. Emerald Green Side-Ruched One-Piece",
         "text": "Emerald green is the jewel tone that makes every skin tone glow in sunlight. Side ruching pulls fabric diagonally across the tummy, which smooths and slims more than horizontal gathers, and adjustable straps let you lift the bust exactly where you want it. Emerald looks stunning against sand, pool tiles and sunset light. Add gold hoops and a woven beach bag for the complete look.",
-        "bullets": ["Best for: glowing skin, sunset photos, all tones.", "Pieces: emerald side-ruched swimsuit, woven bag, gold hoops.", "Tip: diagonal ruching slims more than horizontal."],
+        "bullets": [
+          "Best for: glowing skin, sunset photos, all tones.",
+          "Pieces: emerald side-ruched swimsuit, woven bag, gold hoops.",
+          "Tip: diagonal ruching slims more than horizontal."
+        ],
         "image": "images/tummy-control-swimsuits-04.jpg",
         "caption": "Emerald green side ruched tummy control swimsuit."
       },
       {
         "h": "5. Red Elegant Neckline One-Piece",
         "text": "A red one-piece with an elegant neckline is confidence in swim form. Red draws compliments, the structured neckline supports and lifts, and tummy control lining smooths your midsection so you can move, swim and play without adjusting. Red suits warm and cool skin tones in its deeper shades. Keep accessories gold and simple, and let the color carry the whole beach look.",
-        "bullets": ["Best for: confidence, compliments, active beach days.", "Pieces: red one-piece, gold earrings, sunglasses.", "Tip: deep red flatters warm and cool skin tones."],
+        "bullets": [
+          "Best for: confidence, compliments, active beach days.",
+          "Pieces: red one-piece, gold earrings, sunglasses.",
+          "Tip: deep red flatters warm and cool skin tones."
+        ],
         "image": "images/tummy-control-swimsuits-05.jpg",
         "caption": "Red tummy control one piece swimsuit elegant neckline."
       },
       {
         "h": "6. Chocolate One-Piece With Crochet Cover-Up",
         "text": "Chocolate brown swim with a cream crochet cover-up is the European vacation look of the season. The brown one-piece smooths and flatters like black but feels softer and more modern, while the open crochet cover-up adds texture, coverage for walking to lunch, and that expensive beach-club finish. Crochet cover-ups are surging in searches across Europe. Add woven sandals and a straw bag.",
-        "bullets": ["Best for: European vacations, beach clubs, lunch walks.", "Pieces: chocolate swimsuit, cream crochet cover-up, straw bag.", "Tip: crochet cover-ups add instant beach-club elegance."],
+        "bullets": [
+          "Best for: European vacations, beach clubs, lunch walks.",
+          "Pieces: chocolate swimsuit, cream crochet cover-up, straw bag.",
+          "Tip: crochet cover-ups add instant beach-club elegance."
+        ],
         "image": "images/tummy-control-swimsuits-06.jpg",
         "caption": "Chocolate tummy control swimsuit cream crochet cover up."
       },
       {
         "h": "7. Royal Blue One-Piece With Sun Hat",
         "text": "Royal blue is the vibrant color that makes tanned and fair skin alike look radiant. A royal blue tummy control one-piece with a wide sun hat gives you color, coverage and sun protection in one elegant look. The smooth front panel flattens the midsection, and supportive cups keep everything secure for swimming. White accessories keep the blue fresh and nautical.",
-        "bullets": ["Best for: radiant color, sun protection, swimming.", "Pieces: royal blue swimsuit, wide sun hat, white sandals.", "Tip: royal blue makes every skin tone look radiant."],
+        "bullets": [
+          "Best for: radiant color, sun protection, swimming.",
+          "Pieces: royal blue swimsuit, wide sun hat, white sandals.",
+          "Tip: royal blue makes every skin tone look radiant."
+        ],
         "image": "images/tummy-control-swimsuits-07.jpg",
         "caption": "Royal blue tummy control swimsuit sun hat one piece."
       },
       {
         "h": "8. Black and White Color-Block One-Piece",
         "text": "Black and white color-blocking is optical illusion dressing for swim. Dark panels at the sides carve in your waist visually, a lighter center panel elongates your torso, and the graphic contrast looks modern and expensive. It is one of the most slimming designs a one-piece can have, especially for plus size bodies. Add black sunglasses and a white sarong for a sharp resort finish.",
-        "bullets": ["Best for: plus size, optical slimming, modern style.", "Pieces: color-block swimsuit, black sunglasses, white sarong.", "Tip: dark side panels carve in the waist visually."],
+        "bullets": [
+          "Best for: plus size, optical slimming, modern style.",
+          "Pieces: color-block swimsuit, black sunglasses, white sarong.",
+          "Tip: dark side panels carve in the waist visually."
+        ],
         "image": "images/tummy-control-swimsuits-08.jpg",
         "caption": "Black white color block tummy control swimsuit plus size."
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "category": "Fashion",
+    "title": "Leopard Print Outfits for Women This Year: 12 Chic Ways to Wear It Without Looking Too Much",
+    "excerpt": "Leopard print outfits for women this year: 12 chic ways to wear leopard coats, skirts and dresses like a neutral. Copy these expensive-looking looks!",
+    "intro": "Leopard print is back, and this time women across the USA, UK and Europe are wearing it like a neutral, not a costume. Searches for leopard coats are rising again and street style from Paris to New York shows one clear rule: one leopard piece, everything else clean and solid. That is the secret to looking expensive instead of too much. A long leopard coat over cream and black, a leopard midi skirt with a black turtleneck, or just a leopard scarf and flats can transform the simplest winter wardrobe. Below are the 12 leopard print outfits women are saving most this year, with exactly how to style each one for day, office and evening, including elegant options for women over 40.",
+    "image": "images/leopard-outfits-01.jpg",
+    "date": "Dec 22, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Long Leopard Coat With Cream Sweater and Black Trousers",
+        "text": "The long leopard coat is the statement piece of the season. Worn over a cream sweater and black tailored trousers, it looks confident, warm and instantly expensive, because the solid neutrals underneath let the print do all the talking. Gold hoop earrings and a small black bag finish the Parisian formula. This outfit works for city days, dinners and photos, and it flatters women over 40 beautifully because the long line elongates your whole silhouette.",
+        "bullets": [
+          "Best for: city days, dinners, photos.",
+          "Pieces: long leopard coat, cream sweater, black trousers.",
+          "Tip: keep everything else solid so leopard reads like a neutral."
+        ],
+        "image": "images/leopard-outfits-01.jpg",
+        "caption": "Long leopard coat outfit cream sweater black trousers for women."
+      },
+      {
+        "h": "2. Leopard Midi Skirt With Black Turtleneck",
+        "text": "A leopard midi slip skirt with a fitted black turtleneck is the easiest elegant leopard outfit you can build. The black top calms the print, the fluid skirt moves beautifully, and black ankle boots keep it winter-ready. Add layered gold necklaces and a small quilted bag for a polished finish. Wear it for office days with a blazer, or evenings with heeled boots and a red lip.",
+        "bullets": [
+          "Best for: office, evenings, dinners.",
+          "Pieces: leopard midi skirt, black turtleneck, ankle boots.",
+          "Tip: black on top makes any leopard skirt look classy."
+        ],
+        "image": "images/leopard-outfits-02.jpg",
+        "caption": "Leopard midi skirt black turtleneck outfit for women."
+      },
+      {
+        "h": "3. Leopard Faux-Fur Jacket With Straight Jeans",
+        "text": "A cropped leopard faux-fur jacket with straight jeans and white sneakers is the cozy weekend version of the trend. The texture makes the print feel rich rather than loud, and denim keeps the whole look relaxed and modern. It is perfect for coffee runs, shopping and casual lunches when you want warmth with personality. Choose a jacket that ends at your waist so your legs look longer.",
+        "bullets": [
+          "Best for: weekends, coffee runs, casual lunch.",
+          "Pieces: leopard faux-fur jacket, straight jeans, white sneakers.",
+          "Tip: cropped jackets lengthen your legs over jeans."
+        ],
+        "image": "images/leopard-outfits-03.jpg",
+        "caption": "Leopard faux fur jacket straight jeans outfit for women."
+      },
+      {
+        "h": "4. Leopard Wrap Midi Dress With Black Heels",
+        "text": "A leopard wrap midi dress defines your waist, elongates your neck with a V-neckline and needs almost no styling. Black heels and a small black bag are all it takes for dinners, parties and events. The wrap shape flatters curves and women over 40 especially well, and the midi length keeps it elegant. In colder weather, add a black long coat and opaque tights.",
+        "bullets": [
+          "Best for: dinners, parties, events.",
+          "Pieces: leopard wrap dress, black heels, small bag.",
+          "Tip: wrap dresses define the waist and flatter curves."
+        ],
+        "image": "images/leopard-outfits-04.jpg",
+        "caption": "Leopard wrap midi dress black heels outfit for women."
+      },
+      {
+        "h": "5. All Black With Leopard Scarf and Flats",
+        "text": "Not ready for a full leopard piece? Start with accessories. An all-black outfit with a leopard scarf and leopard ballet flats looks intentional, chic and completely wearable at any age. The scarf brings warmth and color near your face, which brightens your skin in winter light. This is the safest way to try the trend for office and everyday elegance.",
+        "bullets": [
+          "Best for: office, everyday, first leopard try.",
+          "Pieces: black coat and trousers, leopard scarf, leopard flats.",
+          "Tip: leopard accessories brighten an all-black outfit instantly."
+        ],
+        "image": "images/leopard-outfits-05.jpg",
+        "caption": "All black outfit leopard scarf ballet flats for women."
+      },
+      {
+        "h": "6. Leopard Wide-Leg Trousers With Cream Blouse",
+        "text": "Leopard wide-leg trousers with a cream satin blouse is the fashion-editor way to wear the print. The fluid trousers move like a skirt, the cream blouse softens the pattern, and nude heels lengthen your legs under the wide hem. Tuck the blouse in fully to define your waist. It works for office events, lunches and evenings when you want to stand out elegantly.",
+        "bullets": [
+          "Best for: office events, lunch, evenings.",
+          "Pieces: leopard wide-leg trousers, cream blouse, nude heels.",
+          "Tip: a full tuck defines your waist with wide trousers."
+        ],
+        "image": "images/leopard-outfits-06.jpg",
+        "caption": "Leopard wide leg trousers cream blouse outfit for women."
+      },
+      {
+        "h": "7. Burgundy Sweater Under a Leopard Trench",
+        "text": "Burgundy and leopard is the rich color combination of this winter. A burgundy knit sweater under a belted leopard trench with dark trousers looks warm, luxurious and completely current. The deep red picks up the warm tones in the print, so the outfit feels coordinated rather than busy. Loafers or ankle boots and gold earrings complete this European city look.",
+        "bullets": [
+          "Best for: European city style, work, dinners.",
+          "Pieces: leopard trench, burgundy sweater, dark trousers.",
+          "Tip: burgundy brings out the warm tones in leopard print."
+        ],
+        "image": "images/leopard-outfits-07.jpg",
+        "caption": "Burgundy sweater leopard trench coat outfit for women."
+      },
+      {
+        "h": "8. Black Mini Dress With Leopard Knee-High Boots",
+        "text": "For evening, let your boots be the leopard piece. A simple black mini dress with leopard knee-high boots and a small clutch is bold, glamorous and surprisingly balanced, because the dress itself stays plain. It is a perfect party and date-night outfit. Keep jewelry gold and minimal, and let the boots carry the whole look.",
+        "bullets": [
+          "Best for: parties, date night, evenings.",
+          "Pieces: black mini dress, leopard knee-high boots, clutch.",
+          "Tip: one bold leopard piece is always enough."
+        ],
+        "image": "images/leopard-outfits-08.jpg",
+        "caption": "Black mini dress leopard knee high boots outfit for women."
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "category": "Fashion",
+    "title": "Knee-High Boots Outfits for Women This Year: 12 Chic Winter Looks With Dresses and Jeans",
+    "excerpt": "Knee-high boots outfits for women this year: 12 chic winter looks with knit dresses, jeans, skirts and coats. Copy these warm, polished outfits!",
+    "intro": "Knee-high boots are the hardest-working shoe of winter, and women in the USA, UK and Europe are styling them with everything from knit dresses to straight jeans. The modern way to wear them is sleek and rich: chocolate brown, burgundy or black leather, hems that meet the top of the boot, and long coats that create one elegant line. They keep your legs warm, make simple outfits look polished, and work for office, weekends and evenings. Below are the 12 knee-high boots outfits to copy this year, including comfortable block-heel and flat riding styles for women over 40 and wide-calf friendly tips.",
+    "image": "images/knee-high-boots-01.jpg",
+    "date": "Dec 22, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cream Knit Sweater Dress With Chocolate Boots",
+        "text": "A cream knit sweater dress with chocolate brown knee-high boots is the cozy elegant look of the season. The soft cream brightens your face in winter light, the dress hem meets the top of the boot so your legs look longer, and chocolate leather feels richer than black. Add a long camel coat and gold earrings for office, lunch and winter events.",
+        "bullets": [
+          "Best for: office, lunch, winter events.",
+          "Pieces: cream knit dress, chocolate knee-high boots, camel coat.",
+          "Tip: let the hem meet the boot top for longer legs."
+        ],
+        "image": "images/knee-high-boots-01.jpg",
+        "caption": "Cream knit sweater dress chocolate knee high boots outfit."
+      },
+      {
+        "h": "2. Burgundy Coat With Cream Dress and Black Boots",
+        "text": "A long burgundy coat over a cream dress with black knee-high boots is rich, warm and photogenic. Burgundy is the color of this winter, and the cream underneath keeps it bright rather than heavy. This combination works for Christmas dinners, city days and evenings, and the long coat line flatters every body type and age.",
+        "bullets": [
+          "Best for: dinners, city days, evenings.",
+          "Pieces: burgundy long coat, cream dress, black knee-high boots.",
+          "Tip: burgundy plus cream is the richest winter pairing."
+        ],
+        "image": "images/knee-high-boots-02.jpg",
+        "caption": "Burgundy coat cream dress black knee high boots outfit."
+      },
+      {
+        "h": "3. Straight Jeans Tucked Into Riding Boots",
+        "text": "Straight-leg jeans tucked into flat riding-style knee-high boots is the classic updated. A camel sweater and long coat keep it polished, while the flat boot makes it comfortable for walking, travel and busy days. Leave a little looseness in the denim above the boot for a modern, relaxed line instead of a skin-tight look.",
+        "bullets": [
+          "Best for: travel, walking days, weekends.",
+          "Pieces: straight jeans, riding boots, camel sweater, long coat.",
+          "Tip: flat riding boots are the most comfortable tall boot."
+        ],
+        "image": "images/knee-high-boots-03.jpg",
+        "caption": "Straight jeans tucked into riding knee high boots outfit."
+      },
+      {
+        "h": "4. Mini Skirt, Tights and Heeled Knee-High Boots",
+        "text": "A black mini skirt with opaque tights, a tailored blazer and heeled knee-high boots is the chic evening formula. The tights and boots create one long dark line, so your legs look longer, and the blazer keeps it classy. Wear it for dinners, parties and date nights, and choose a block heel for icy pavements.",
+        "bullets": [
+          "Best for: dinners, parties, date night.",
+          "Pieces: mini skirt, opaque tights, blazer, heeled knee-high boots.",
+          "Tip: tights matching your boots lengthen your legs."
+        ],
+        "image": "images/knee-high-boots-04.jpg",
+        "caption": "Mini skirt tights heeled knee high boots outfit for women."
+      },
+      {
+        "h": "5. Satin Midi Skirt With Slouchy Suede Boots",
+        "text": "A satin midi skirt with slouchy taupe suede knee-high boots and a cream knit mixes soft textures beautifully. The satin catches winter light, the suede boot keeps it relaxed, and the midi hem skimming the boot top looks intentional and modern. It is perfect for office days that turn into evening plans.",
+        "bullets": [
+          "Best for: office to evening, lunches, events.",
+          "Pieces: satin midi skirt, suede knee-high boots, cream knit.",
+          "Tip: mix satin and suede for rich winter texture."
+        ],
+        "image": "images/knee-high-boots-05.jpg",
+        "caption": "Satin midi skirt slouchy suede knee high boots outfit."
+      },
+      {
+        "h": "6. Oversized Sweater, Leggings and Slouchy Boots",
+        "text": "For the coziest days, an oversized grey sweater over black leggings with slouchy knee-high boots is warm, comfortable and still styled. The long sweater balances the slim legging, and the slouched boot adds relaxed elegance. Add a belt to define your waist, or keep it loose for coffee runs and weekend walks.",
+        "bullets": [
+          "Best for: cozy weekends, coffee runs, walks.",
+          "Pieces: oversized sweater, black leggings, slouchy knee-high boots.",
+          "Tip: a belt over a long sweater defines your waist."
+        ],
+        "image": "images/knee-high-boots-06.jpg",
+        "caption": "Oversized sweater leggings slouchy knee high boots outfit."
+      },
+      {
+        "h": "7. Burgundy Knit Dress With Matching Boots",
+        "text": "A burgundy knit midi dress with burgundy knee-high boots creates a monochrome column that always looks expensive. Matching your dress and boots in the same color family elongates your silhouette and removes all styling guesswork. Gold earrings and a small bag are the only extras you need for dinners and winter events.",
+        "bullets": [
+          "Best for: dinners, events, elegant evenings.",
+          "Pieces: burgundy knit dress, burgundy knee-high boots, gold earrings.",
+          "Tip: matching dress and boots elongates your silhouette."
+        ],
+        "image": "images/knee-high-boots-07.jpg",
+        "caption": "Burgundy knit dress matching knee high boots outfit."
+      },
+      {
+        "h": "8. All Black With Pointed Boots and a Red Bag",
+        "text": "An all-black outfit with pointed-toe knee-high boots and one red bag is sharp, slimming and timeless. The pointed toe lengthens your leg line, black on black always looks polished, and the red accent stops the outfit from feeling flat. It works for office, evenings and any day you want to look powerful with zero effort.",
+        "bullets": [
+          "Best for: office, evenings, powerful simple style.",
+          "Pieces: black knit and skirt, pointed knee-high boots, red bag.",
+          "Tip: one red accent lifts an all-black outfit instantly."
+        ],
+        "image": "images/knee-high-boots-08.jpg",
+        "caption": "All black outfit pointed knee high boots red bag for women."
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "category": "Fashion",
+    "title": "Leather Pants Outfits for Women This Year: 12 Warm Chic Looks for Day and Night",
+    "excerpt": "Leather pants outfits for women this year: 12 warm chic looks with sweaters, blazers and boots for day and night. Copy these expensive-looking outfits!",
+    "intro": "Leather pants are the winter piece that makes every outfit look intentional. Fashion editors in London and New York are wearing straight-leg leather trousers with everything from chunky knits to ballet flats, and women across the USA and Europe love them because they block wind, wipe clean in rain and snow, and instantly elevate a plain sweater. The secret is balance: soft knit or satin on top, a coat with some length, and boots or flats that match the mood. Below are the 12 leather pants outfits to copy this year, from office polish to evening glamour, including flattering options for women over 40 and curvier bodies.",
+    "image": "images/leather-pants-01.jpg",
+    "date": "Dec 22, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Leather Pants With Cream Sweater and Camel Coat",
+        "text": "Black straight-leg leather pants with a cream chunky sweater and a long camel coat is the most wearable leather outfit there is. The soft cream knit balances the shine of the leather, the camel coat adds warmth and elegance, and black ankle boots finish it cleanly. Wear it for office, lunch and city days all winter.",
+        "bullets": [
+          "Best for: office, lunch, city days.",
+          "Pieces: black leather pants, cream sweater, camel coat.",
+          "Tip: soft knits balance the shine of leather pants."
+        ],
+        "image": "images/leather-pants-01.jpg",
+        "caption": "Black leather pants cream sweater camel coat outfit for women."
+      },
+      {
+        "h": "2. Chocolate Leather Wide-Leg Pants With Ivory Blouse",
+        "text": "Chocolate brown leather wide-leg pants with an ivory satin blouse is rich, modern and surprisingly slimming. The wide leg flows over hips and thighs, the ivory blouse brightens your face, and gold earrings add polish. Tuck the blouse in to define your waist. It is perfect for office events, dinners and women over 40 who want elegance with edge.",
+        "bullets": [
+          "Best for: office events, dinners, over 40 elegance.",
+          "Pieces: chocolate leather wide-leg pants, ivory blouse, gold earrings.",
+          "Tip: wide-leg leather flows beautifully over curves."
+        ],
+        "image": "images/leather-pants-02.jpg",
+        "caption": "Chocolate leather wide leg pants ivory blouse outfit."
+      },
+      {
+        "h": "3. Burgundy Leather Pants With Black Satin Camisole",
+        "text": "Burgundy leather pants with a black satin camisole and a cropped jacket is the evening look of the season. The deep wine color flatters every skin tone, satin adds softness against the leather, and heels lengthen your legs under the trouser hem. Add gold jewelry and a small clutch for dinners and parties.",
+        "bullets": [
+          "Best for: evenings, dinners, parties.",
+          "Pieces: burgundy leather pants, black satin camisole, heels.",
+          "Tip: burgundy leather looks expensive in evening light."
+        ],
+        "image": "images/leather-pants-03.jpg",
+        "caption": "Burgundy leather pants black satin camisole outfit for women."
+      },
+      {
+        "h": "4. Leather Pants With Tailored Blazer and Loafers",
+        "text": "Black leather pants with a white top, tailored blazer and loafers is sharp office style with personality. The blazer structure balances the sleek trouser, loafers keep it comfortable for a full workday, and the whole outfit photographs like a magazine editorial. It is the easiest way to make leather pants work-appropriate.",
+        "bullets": [
+          "Best for: office, meetings, polished days.",
+          "Pieces: black leather pants, white top, blazer, loafers.",
+          "Tip: a blazer makes leather pants office-ready instantly."
+        ],
+        "image": "images/leather-pants-04.jpg",
+        "caption": "Leather pants tailored blazer loafers office outfit for women."
+      },
+      {
+        "h": "5. Leather Leggings With Oversized Turtleneck and Boots",
+        "text": "Black leather leggings with an oversized white turtleneck sweater and knee-high boots is warm, cozy and chic. The long sweater balances the slim legging, the boots add coverage against cold, and a plaid scarf brings pattern near your face. It is perfect for snowy days, travel and weekend walks.",
+        "bullets": [
+          "Best for: snowy days, travel, weekends.",
+          "Pieces: leather leggings, white turtleneck, knee-high boots, scarf.",
+          "Tip: long sweaters balance slim leather leggings perfectly."
+        ],
+        "image": "images/leather-pants-05.jpg",
+        "caption": "Leather leggings oversized turtleneck knee high boots outfit."
+      },
+      {
+        "h": "6. Olive Leather Pants With Cream Knit",
+        "text": "Olive green leather pants with a cream knit sweater and brown boots is the earthy, expensive-looking combination. Olive flatters warm skin tones, cream softens the outfit, and brown accessories tie the palette together. It works for casual office days, lunches and autumn-to-winter transition dressing.",
+        "bullets": [
+          "Best for: casual office, lunch, everyday chic.",
+          "Pieces: olive leather pants, cream knit, brown boots.",
+          "Tip: olive plus cream is an earthy expensive palette."
+        ],
+        "image": "images/leather-pants-06.jpg",
+        "caption": "Olive leather pants cream knit outfit for women."
+      },
+      {
+        "h": "7. Black Leather Pants With Red Sweater",
+        "text": "A red sweater with black leather pants and black heels proves color and leather belong together. Red near your face brings warmth and youthful energy, while the black leather grounds the look and slims your lower body. A small chain bag finishes it for office days, dinners and festive occasions.",
+        "bullets": [
+          "Best for: office, dinners, festive days.",
+          "Pieces: red sweater, black leather pants, black heels.",
+          "Tip: red near the face adds youthful energy instantly."
+        ],
+        "image": "images/leather-pants-07.jpg",
+        "caption": "Red sweater black leather pants outfit for women."
+      },
+      {
+        "h": "8. Leather Trousers With Ballet Flats and Scarf",
+        "text": "Black straight leather trousers with a cream knit, ballet flats with black socks and a draped scarf is the fashion-editor formula of this winter. The sleek flats keep the outfit elegant rather than sporty, and the scarf adds texture and warmth. It is perfect for city days, galleries and lunches when boots feel too heavy.",
+        "bullets": [
+          "Best for: city days, lunch, gallery visits.",
+          "Pieces: black leather trousers, cream knit, ballet flats, scarf.",
+          "Tip: ballet flats make leather trousers look elegant, not sporty."
+        ],
+        "image": "images/leather-pants-08.jpg",
+        "caption": "Leather trousers ballet flats scarf outfit for women."
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "category": "Skin Glow",
+    "title": "New Year's Eve Makeup Looks This Year: 12 Glitter Glam Ideas That Last Past Midnight",
+    "excerpt": "New Year's Eve makeup looks this year: 12 glitter glam ideas with gold eyes, berry lips and glowing skin that last past midnight. Save your party look!",
+    "intro": "New Year's Eve is the one night your makeup gets to be the outfit. Searches for full glam makeup are surging across the USA and Europe, and this year the winning looks are champagne and gold glitter eyes, glowing skin with statement blush, and berry or classic red lips that hold up in midnight photos. The secret is not more product, it is the right order: gripping primer, pressed glitter, waterproof liner and a no-transfer lip, so your glam survives dinner, dancing and the countdown. Below are the 12 New Year's Eve makeup looks women are saving most this year, from soft pink champagne glam to dramatic smoky glitter, including elegant options for women over 40.",
+    "image": "images/nye-makeup-01.jpg",
+    "date": "Dec 22, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Gold Glitter Eyes With Glossy Nude Lips",
+        "text": "Gold glitter eyeshadow with glossy nude lips and Hollywood waves is the classic New Year's Eve glam. The pressed gold glitter catches every light in the room and in photos, while the nude gloss keeps the balance elegant rather than heavy. Gold statement earrings complete it. Apply glitter over a gripping primer so it stays put past midnight.",
+        "bullets": [
+          "Best for: gala parties, photos, classic glam.",
+          "Pieces: gold glitter shadow, nude gloss, gold earrings.",
+          "Tip: pressed glitter over primer lasts all night."
+        ],
+        "image": "images/nye-makeup-01.jpg",
+        "caption": "Gold glitter eyeshadow New Years Eve makeup look glossy lips."
+      },
+      {
+        "h": "2. Champagne Shimmer Eyes With Berry Lips",
+        "text": "Champagne shimmer eyes with glossy berry lips and a sleek low bun is elegant, romantic and perfect for women over 40. The soft shimmer brightens your eyes without harsh lines, berry lips bring festive color, and the low bun shows off crystal earrings. It photographs beautifully at dinner and in candlelight.",
+        "bullets": [
+          "Best for: dinners, women over 40, elegant parties.",
+          "Pieces: champagne shimmer, berry lipstick, crystal earrings.",
+          "Tip: champagne shimmer brightens eyes without harsh lines."
+        ],
+        "image": "images/nye-makeup-02.jpg",
+        "caption": "Champagne shimmer eyes berry lips New Years Eve makeup over 40."
+      },
+      {
+        "h": "3. Silver Chrome Lids With Pink Blush",
+        "text": "Silver chrome eyelids with fresh pink blush and glossy pink lips is the icy, modern party look. The metallic silver reflects light like jewelry, and the blush keeps your skin looking fresh and youthful in flash photos. Soft curls and crystal earrings finish it. It pairs perfectly with silver, black and white outfits.",
+        "bullets": [
+          "Best for: modern parties, silver outfits, flash photos.",
+          "Pieces: silver chrome shadow, pink blush, pink gloss.",
+          "Tip: statement blush keeps metallic eyes looking fresh."
+        ],
+        "image": "images/nye-makeup-03.jpg",
+        "caption": "Silver chrome eyelids pink blush New Years Eve makeup."
+      },
+      {
+        "h": "4. Classic Red Lip With Winged Eyeliner",
+        "text": "A classic red lip with sharp winged eyeliner and a sleek ponytail never fails on New Year's Eve. The red lip is the whole statement, so keep eyes clean with liner and lashes, and skin glowing but simple. Choose a no-transfer matte red so it survives dinner and midnight kisses without smudging.",
+        "bullets": [
+          "Best for: timeless glam, dinners, red lip lovers.",
+          "Pieces: matte red lipstick, liquid liner, sleek ponytail.",
+          "Tip: no-transfer matte lipstick survives the whole night."
+        ],
+        "image": "images/nye-makeup-04.jpg",
+        "caption": "Classic red lip winged eyeliner New Years Eve makeup look."
+      },
+      {
+        "h": "5. Bronze Smoky Eyes With Nude Gloss",
+        "text": "Bronze smoky eyes with nude glossy lips and a bouncy blowout is warm, sultry and flattering on every skin tone. The bronze tones make eyes look bigger and brighter, while the nude gloss keeps the focus on your eyes. Gold hoop earrings and bronzed skin complete this golden-hour glam for parties and photos.",
+        "bullets": [
+          "Best for: warm glam, all skin tones, parties.",
+          "Pieces: bronze eyeshadow, nude gloss, gold hoops.",
+          "Tip: bronze tones make eyes look bigger and brighter."
+        ],
+        "image": "images/nye-makeup-05.jpg",
+        "caption": "Bronze smoky eyes nude gloss New Years Eve makeup."
+      },
+      {
+        "h": "6. Burgundy Wine Lips With Gold Shimmer Eyes",
+        "text": "Burgundy wine lips with gold shimmer eyes and side-parted waves is rich, dramatic and deeply elegant, especially for women over 40. The deep lip brings sophistication, the gold eye keeps it festive, and the combination matches burgundy, black and gold outfits perfectly. Line lips first so the dark color stays crisp all night.",
+        "bullets": [
+          "Best for: elegant evenings, women over 40, burgundy outfits.",
+          "Pieces: burgundy lipstick, gold shimmer, lip liner.",
+          "Tip: line lips first for a crisp dark lip all night."
+        ],
+        "image": "images/nye-makeup-06.jpg",
+        "caption": "Burgundy wine lips gold shimmer New Years Eve makeup over 40."
+      },
+      {
+        "h": "7. Pink Champagne Soft Glam With Crystal Pins",
+        "text": "Pink champagne soft glam with rosy blush, glossy pink lips and half-up curls with crystal pins is romantic and youthful. The soft pink tones make skin glow, and the crystal pins turn your hairstyle into jewelry. It is perfect for cocktail parties, romantic dinners and anyone who wants glam without heavy makeup.",
+        "bullets": [
+          "Best for: cocktail parties, romantic dinners, soft glam.",
+          "Pieces: pink shimmer, rosy blush, crystal hair pins.",
+          "Tip: crystal pins turn hair into party jewelry."
+        ],
+        "image": "images/nye-makeup-07.jpg",
+        "caption": "Pink champagne soft glam crystal pins New Years Eve makeup."
+      },
+      {
+        "h": "8. Dramatic Smoky Glitter With Bold Berry Lip",
+        "text": "Dramatic smoky eyes with pressed silver glitter, a bold berry lip and an elegant updo is full glam for the biggest night of the year. The updo shows off statement earrings, the glitter catches countdown lights, and the berry lip holds its own in every photo. Set everything with fixing spray before you leave.",
+        "bullets": [
+          "Best for: big parties, countdown photos, full glam.",
+          "Pieces: smoky glitter shadow, berry lipstick, statement earrings.",
+          "Tip: fixing spray locks full glam past midnight."
+        ],
+        "image": "images/nye-makeup-08.jpg",
+        "caption": "Dramatic smoky glitter berry lip New Years Eve makeup updo."
       }
     ]
   }
