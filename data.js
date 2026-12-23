@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (85 articles, 5 per category).
+/* Aurelia Luxe — article data (89 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -8173,6 +8173,406 @@ window.ARTICLES = [
         ],
         "image": "images/purple-sweater-08.jpg",
         "caption": "Royal purple sweater chocolate leather pants outfit."
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "category": "Fashion",
+    "title": "Casual Outfit Ideas for Women This Year: 15 Everyday Looks to Copy If You Want to Look Younger and Expensive",
+    "excerpt": "Casual outfit ideas for women: 15 everyday looks to copy if you want to look younger and expensive. Jennifer Aniston ageless style, jeans and loafers!",
+    "intro": "Casual outfits are the most searched outfit ideas women look for every single day, because real life is school runs, coffee, work from home, errands and lunch with friends. The secret to looking expensive in casual clothes is not buying more, it is a simple formula: one polished piece, one relaxed piece, clean shoes and gold jewelry. Cream knits, straight jeans, wide-leg trousers, satin skirts and loafers do the heavy lifting. Below are the everyday casual outfit ideas to copy this year, including the Jennifer Aniston ageless style formula of clean knits, straight jeans and loafers, comfortable options for women over 40 and curvier bodies, and a daily routine you can repeat all week. Copy these looks if you want to look younger and expensive every day.",
+    "image": "images/casual-outfits-01.jpg",
+    "date": "Dec 23, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cream Sweater With Straight Jeans and Loafers",
+        "text": "A cream knit sweater half-tucked into straight blue jeans with tan loafers and gold hoops is the everyday uniform that never fails. Cream brightens your face, straight jeans flatter every body, and loafers instantly make denim look polished instead of sloppy. Add a small shoulder bag and you are ready for coffee, errands, lunch and casual Fridays.",
+        "bullets": [
+          "Best for: coffee, errands, lunch, every day.",
+          "Pieces: cream sweater, straight jeans, loafers, gold hoops.",
+          "Tip: half-tuck the sweater to define your waist."
+        ],
+        "image": "images/casual-outfits-01.jpg",
+        "caption": "Cream sweater straight jeans loafers casual outfit for women."
+      },
+      {
+        "h": "2. White Shirt With Wide-Leg Trousers and Sneakers",
+        "text": "A crisp white button-down shirt with beige wide-leg trousers and clean white sneakers looks expensive with zero effort. The trousers flow over hips and thighs, the shirt gives structure, and sneakers keep it relaxed for a full day on your feet. Roll the sleeves, add gold earrings and a black shoulder bag for contrast.",
+        "bullets": [
+          "Best for: work from home, meetings, city days.",
+          "Pieces: white shirt, beige wide-leg trousers, white sneakers.",
+          "Tip: wide-leg trousers make legs look longer."
+        ],
+        "image": "images/casual-outfits-02.jpg",
+        "caption": "White shirt beige wide leg trousers sneakers casual outfit."
+      },
+      {
+        "h": "3. Burgundy Sweater With Dark Jeans and Ankle Boots",
+        "text": "Burgundy is the rich color women are wearing most this year, and a burgundy sweater with dark straight jeans and black ankle boots is cozy and chic at once. The deep shade flatters every skin tone, dark denim looks dressier than light wash, and ankle boots finish the line. Perfect for dinners, shopping and cold evenings.",
+        "bullets": [
+          "Best for: dinners, shopping, cold days.",
+          "Pieces: burgundy sweater, dark jeans, black ankle boots.",
+          "Tip: dark denim always looks more polished."
+        ],
+        "image": "images/casual-outfits-03.jpg",
+        "caption": "Burgundy sweater dark jeans ankle boots casual outfit."
+      },
+      {
+        "h": "4. Striped Top With Trench Coat and White Jeans",
+        "text": "A navy striped top under a beige trench coat with white jeans and sneakers is classic French casual dressing. The stripes add interest without color clashing, the trench gives instant structure, and white jeans freshen the whole outfit in any season. Carry a tan tote and you look pulled together in five minutes.",
+        "bullets": [
+          "Best for: travel, city walks, spring and fall days.",
+          "Pieces: striped top, trench coat, white jeans, sneakers.",
+          "Tip: a trench coat upgrades any basic outfit."
+        ],
+        "image": "images/casual-outfits-04.jpg",
+        "caption": "Striped top trench coat white jeans casual outfit for women."
+      },
+      {
+        "h": "5. Black Tee With Satin Midi Skirt and Sneakers",
+        "text": "A fitted black tee with a champagne satin midi skirt and white sneakers is the casual outfit that gets compliments everywhere. Satin brings the expensive shine, the tee keeps it relaxed, and sneakers make it walkable all day. Add layered gold necklaces and a small black bag for lunch, dates and events.",
+        "bullets": [
+          "Best for: lunch, casual dates, events.",
+          "Pieces: black tee, satin midi skirt, white sneakers.",
+          "Tip: satin plus cotton is the expensive-casual mix."
+        ],
+        "image": "images/casual-outfits-05.jpg",
+        "caption": "Black tee satin midi skirt sneakers casual outfit."
+      },
+      {
+        "h": "6. Chocolate Cardigan With White Jeans and Ballet Flats",
+        "text": "A chocolate brown cardigan over a white top with white straight jeans and ballet flats is soft, warm and quietly luxurious. Chocolate is the neutral replacing black this year, white jeans keep it fresh, and ballet flats are comfortable and feminine. It suits coffee runs, weekends and women who love a gentle palette.",
+        "bullets": [
+          "Best for: weekends, coffee runs, relaxed days.",
+          "Pieces: chocolate cardigan, white top, white jeans, ballet flats.",
+          "Tip: chocolate brown looks richer than black in daylight."
+        ],
+        "image": "images/casual-outfits-06.jpg",
+        "caption": "Chocolate cardigan white jeans ballet flats casual outfit."
+      },
+      {
+        "h": "7. Denim Jacket Over a Black Slip Dress",
+        "text": "A light denim jacket over a black satin slip midi dress with ankle boots turns a dressy dress into an everyday outfit. The denim relaxes the satin, the midi length keeps it elegant, and boots make it work in cold weather. Swap boots for sneakers in warm weather and the same dress works all year.",
+        "bullets": [
+          "Best for: evenings, casual dinners, city days.",
+          "Pieces: denim jacket, black slip dress, ankle boots.",
+          "Tip: one slip dress plus layers equals many outfits."
+        ],
+        "image": "images/casual-outfits-07.jpg",
+        "caption": "Denim jacket black slip dress ankle boots casual outfit."
+      },
+      {
+        "h": "8. Navy Blazer With White Tee and Jeans: Jennifer Aniston Ageless Style",
+        "text": "Jennifer Aniston ageless style is the blueprint here: for women over 40, a navy blazer over a white tee with straight jeans and loafers is the casual formula that always looks youthful and expensive. The blazer gives structure to the shoulders, straight jeans skim rather than squeeze, and loafers are comfortable all day. Gold hoops and a structured bag finish this timeless daily look.",
+        "bullets": [
+          "Best for: women over 40, lunch, casual meetings.",
+          "Pieces: navy blazer, white tee, straight jeans, loafers.",
+          "Tip: structure on top keeps casual outfits youthful."
+        ],
+        "image": "images/casual-outfits-08.jpg",
+        "caption": "Navy blazer white tee jeans casual outfit women over 40."
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "category": "Fashion",
+    "title": "Business Casual Outfits for Women This Year: 15 Office Looks to Copy, Katie Holmes Style",
+    "excerpt": "Business casual outfits for women: 15 Katie Holmes style office looks to copy with blazers, wide-leg trousers and loafers. Polished, never boring!",
+    "intro": "Business casual is the dress code women search for most, and searches keep climbing as offices settle into hybrid routines across the USA, UK and Europe. The modern formula is relaxed tailoring: a blazer or fine knit on top, wide-leg or straight tailored trousers below, and loafers, ballet flats or clean sneakers instead of painful heels. Navy, cream, grey, burgundy and camel keep everything mix-and-match. Below are the Katie Holmes style business casual office outfits to copy this year, inspired by her relaxed blazers, wide-leg trousers and loafers, including casual Friday jeans done right and elegant options for women over 40.",
+    "image": "images/business-casual-01.jpg",
+    "date": "Dec 23, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Katie Holmes Style Navy Blazer With White Tee and Grey Trousers",
+        "text": "Katie Holmes style starts here: a navy blazer over a plain white tee with grey tailored trousers and loafers is business casual at its easiest. The blazer does the professional work, the tee keeps it modern, and grey trousers go with everything in your wardrobe. Add a structured black tote and gold hoops for meetings, presentations and every office day.",
+        "bullets": [
+          "Best for: meetings, presentations, daily office.",
+          "Pieces: navy blazer, white tee, grey trousers, loafers.",
+          "Tip: a tee under a blazer reads modern, not sloppy."
+        ],
+        "image": "images/business-casual-01.jpg",
+        "caption": "Navy blazer white tee grey trousers business casual outfit."
+      },
+      {
+        "h": "2. Cream Sweater With Charcoal Wide-Leg Trousers",
+        "text": "A cream fine-knit sweater tucked into charcoal wide-leg trousers with ballet flats is soft power dressing. Cream brightens your face on video calls, wide-leg trousers flow comfortably through long sitting days, and flats keep you moving. It is the outfit women over 40 and curvier bodies reach for most.",
+        "bullets": [
+          "Best for: long office days, video calls, women over 40.",
+          "Pieces: cream sweater, charcoal wide-leg trousers, ballet flats.",
+          "Tip: tuck the knit to show the trouser waistband."
+        ],
+        "image": "images/business-casual-02.jpg",
+        "caption": "Cream sweater charcoal wide leg trousers office outfit."
+      },
+      {
+        "h": "3. Burgundy Silk Blouse With Black Trousers",
+        "text": "A burgundy silk blouse with black tailored trousers and pointed flats brings rich color to the office without shouting. Burgundy flatters every skin tone, silk catches the light beautifully, and black trousers keep it grounded and professional. Wear it for client days, dinners after work and any day you want quiet confidence.",
+        "bullets": [
+          "Best for: client days, dinners after work.",
+          "Pieces: burgundy silk blouse, black trousers, pointed flats.",
+          "Tip: one rich color top replaces a whole suit."
+        ],
+        "image": "images/business-casual-03.jpg",
+        "caption": "Burgundy silk blouse black trousers business casual outfit."
+      },
+      {
+        "h": "4. Plaid Blazer With Dark Jeans for Casual Friday",
+        "text": "Casual Friday jeans work when they are dark, straight and paired with a plaid blazer and black turtleneck. The blazer structure balances the denim, loafers keep it office-appropriate, and the plaid adds personality without color risk. This is how to wear jeans to work and still look like the boss.",
+        "bullets": [
+          "Best for: casual Friday, creative offices.",
+          "Pieces: plaid blazer, black turtleneck, dark jeans, loafers.",
+          "Tip: dark straight jeans are the only office-safe denim."
+        ],
+        "image": "images/business-casual-04.jpg",
+        "caption": "Plaid blazer dark jeans casual Friday office outfit."
+      },
+      {
+        "h": "5. Black Turtleneck With Camel Wide-Leg Trousers",
+        "text": "A black turtleneck with camel wide-leg trousers and black ankle boots is sleek, slimming and endlessly repeatable. Black on top draws the eye up, camel trousers look expensive in every light, and the wide leg balances hips beautifully. Add gold earrings and a black shoulder bag for a polished finish.",
+        "bullets": [
+          "Best for: office, conferences, polished days.",
+          "Pieces: black turtleneck, camel wide-leg trousers, ankle boots.",
+          "Tip: camel and black is the richest office pairing."
+        ],
+        "image": "images/business-casual-05.jpg",
+        "caption": "Black turtleneck camel wide leg trousers office outfit."
+      },
+      {
+        "h": "6. Striped Shirt With Navy Trousers and Sneakers",
+        "text": "A blue striped button-down shirt with navy wide-leg trousers and clean white sneakers is the hybrid-office uniform. Stripes feel fresh and European, navy trousers are softer than black, and sneakers suit commute-heavy days. Half-tuck the shirt, roll the sleeves and add a black tote for structure.",
+        "bullets": [
+          "Best for: hybrid office, commute days, creative teams.",
+          "Pieces: striped shirt, navy trousers, white sneakers.",
+          "Tip: keep sneakers spotless for office polish."
+        ],
+        "image": "images/business-casual-06.jpg",
+        "caption": "Striped shirt navy trousers sneakers business casual outfit."
+      },
+      {
+        "h": "7. Sweater Dress With Knee-High Boots and Long Coat",
+        "text": "A chocolate sweater dress with black knee-high boots and a long camel coat is one-piece office dressing for cold months. The knit is warm and comfortable, boots meeting the hem lengthen your legs, and the long coat adds authority. It works for office, lunch meetings and evenings straight after work.",
+        "bullets": [
+          "Best for: winter office, lunch meetings.",
+          "Pieces: sweater dress, knee-high boots, long coat.",
+          "Tip: hem meeting boot tops lengthens legs."
+        ],
+        "image": "images/business-casual-07.jpg",
+        "caption": "Sweater dress knee high boots long coat office outfit."
+      },
+      {
+        "h": "8. Ivory Tweed Jacket With Black Trousers Over 40",
+        "text": "For women over 40, an ivory tweed jacket over a black top with black tailored trousers and loafers is elegant business casual with a French accent. Tweed texture looks expensive, ivory brightens the face, and straight trousers skim comfortably. Pearl or gold earrings complete a look that works from boardroom to lunch.",
+        "bullets": [
+          "Best for: women over 40, boardroom, lunch.",
+          "Pieces: ivory tweed jacket, black top, black trousers, loafers.",
+          "Tip: textured jackets elevate plain trousers instantly."
+        ],
+        "image": "images/business-casual-08.jpg",
+        "caption": "Ivory tweed jacket black trousers office outfit over 40."
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "category": "Gym Wear",
+    "title": "Winter Gym Outfits for Women This Year: 12 Cute Sets to Steal Her Look, Hailey Bieber Style",
+    "excerpt": "Winter gym outfits for women: 12 Hailey Bieber style cute sets to steal her look, with fleece layers and puffers that keep you warm. Copy them now!",
+    "intro": "Winter gym outfits are climbing fast in searches as women in the USA, UK and Europe refuse to let cold, dark mornings cancel their workouts. The formula that works is a matching set for motivation, a thermal or fleece layer for the trip there, and a puffer jacket or long coat you can throw over everything. Burgundy, chocolate, cream, navy and soft pink sets look cute enough for coffee after class. Below are the Hailey Bieber style winter gym outfits to steal her look this year, inspired by her matching sets, cropped puffers and clean sneakers, plus Zendaya inspired long-coat layering and supportive, elegant options for women over 40.",
+    "image": "images/winter-gym-01.jpg",
+    "date": "Dec 23, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Thermal Set With Puffer Vest",
+        "text": "A black thermal long-sleeve top and leggings with a black puffer vest and white sneakers is the winter gym uniform. Thermal fabric keeps muscles warm on the way in, the vest adds core warmth without restricting arms, and all-black always looks sleek. Carry a roomy gym bag and you are ready for any class.",
+        "bullets": [
+          "Best for: early classes, cold commutes, daily training.",
+          "Pieces: black thermal set, puffer vest, white sneakers.",
+          "Tip: a vest warms your core, frees your arms."
+        ],
+        "image": "images/winter-gym-01.jpg",
+        "caption": "Black thermal gym set puffer vest winter outfit women."
+      },
+      {
+        "h": "2. Hailey Bieber Style Burgundy Set With Cropped Puffer",
+        "text": "Steal her look: a burgundy matching sports set in Hailey Bieber style under a cropped burgundy puffer jacket is the cutest winter gym look this year. Matching color makes you look put together instantly, burgundy flatters every skin tone, and the cropped puffer keeps proportions balanced over high-waist leggings. White socks and sneakers finish the fresh contrast.",
+        "bullets": [
+          "Best for: Pilates, strength days, photos after class.",
+          "Pieces: burgundy matching set, cropped puffer, white sneakers.",
+          "Tip: matching sets boost workout motivation."
+        ],
+        "image": "images/winter-gym-02.jpg",
+        "caption": "Burgundy matching gym set cropped puffer winter outfit."
+      },
+      {
+        "h": "3. Cream Fleece Half-Zip With Chocolate Leggings",
+        "text": "A cream fleece half-zip pullover with chocolate leggings, beige sneakers and a knit beanie is cozy gym-to-coffee dressing. Fleece traps warmth on snowy walks, chocolate leggings are softer than black, and the beanie saves your hair on cold mornings. Unzip halfway during warm-up, zip up for the trip home.",
+        "bullets": [
+          "Best for: snowy days, gym to coffee, walks.",
+          "Pieces: cream fleece half-zip, chocolate leggings, beanie.",
+          "Tip: fleece layers beat one heavy coat."
+        ],
+        "image": "images/winter-gym-03.jpg",
+        "caption": "Cream fleece half zip chocolate leggings winter gym outfit."
+      },
+      {
+        "h": "4. Zendaya Style Chocolate Set Under a Long Cream Coat",
+        "text": "Zendaya style layering: a chocolate brown matching gym set under a long cream coat with white sneakers looks expensive enough for brunch after training. The long coat covers you completely on cold streets, chocolate is the richest gym color this year, and cream lifts the whole palette. This is winter gym dressing, European style.",
+        "bullets": [
+          "Best for: city gyms, brunch after class.",
+          "Pieces: chocolate matching set, long cream coat, white sneakers.",
+          "Tip: a long coat makes gym clothes street-ready."
+        ],
+        "image": "images/winter-gym-04.jpg",
+        "caption": "Chocolate gym set long cream coat winter outfit women."
+      },
+      {
+        "h": "5. Grey Hoodie and Leggings Matching Set",
+        "text": "A heather grey hoodie with matching grey leggings and white sneakers is the soft, comfortable set for low-energy winter days. The hoodie doubles as your warm-up layer, matching grey looks calm and clean, and a coffee in hand makes the early class feel doable. Comfort is a valid motivation strategy.",
+        "bullets": [
+          "Best for: yoga, stretching, gentle training days.",
+          "Pieces: grey hoodie, grey leggings, white sneakers.",
+          "Tip: cozy sets get you out the door."
+        ],
+        "image": "images/winter-gym-05.jpg",
+        "caption": "Grey hoodie leggings matching set winter gym outfit."
+      },
+      {
+        "h": "6. Navy Thermal Zip Set With Beanie",
+        "text": "A navy thermal quarter-zip top with navy leggings, a grey beanie and a puffer jacket over your shoulders is sporty and polished. Navy is softer than black in winter light, the zip lets you control temperature, and the beanie keeps heat in where you lose it fastest. Perfect for outdoor runs and cold gym entrances.",
+        "bullets": [
+          "Best for: outdoor runs, cold mornings.",
+          "Pieces: navy thermal set, grey beanie, puffer jacket.",
+          "Tip: cover your head, keep your heat."
+        ],
+        "image": "images/winter-gym-06.jpg",
+        "caption": "Navy thermal gym set beanie winter outfit for women."
+      },
+      {
+        "h": "7. Soft Pink Set With White Cropped Puffer",
+        "text": "A soft pink matching gym set with a white cropped puffer jacket and white sneakers brightens the darkest winter morning. Pink near your face gives a healthy glow, the white puffer reflects light, and the matching set keeps everything intentional. It is the set that makes January training feel fun again.",
+        "bullets": [
+          "Best for: January motivation, Pilates, barre.",
+          "Pieces: pink matching set, white cropped puffer, white sneakers.",
+          "Tip: bright sets fight winter workout slumps."
+        ],
+        "image": "images/winter-gym-07.jpg",
+        "caption": "Pink matching gym set white puffer winter outfit."
+      },
+      {
+        "h": "8. Plum Zip Jacket Set for Women Over 40",
+        "text": "For women over 40, a plum zip-front jacket with matching plum leggings and black sneakers is supportive, elegant and warm. The zip jacket gives coverage and structure, plum is rich without being harsh, and a full matching set looks intentional at any age. Add a smartwatch and you are ready for strength, walking or classes.",
+        "bullets": [
+          "Best for: women over 40, strength, walking.",
+          "Pieces: plum zip jacket, plum leggings, black sneakers.",
+          "Tip: zip jackets add coverage and confidence."
+        ],
+        "image": "images/winter-gym-08.jpg",
+        "caption": "Plum zip jacket gym set women over 40 winter outfit."
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "category": "Fashion",
+    "title": "First Date Outfit Ideas for Women This Year: 15 Looks to Copy, Selena Gomez and Taylor Swift Style",
+    "excerpt": "First date outfit ideas for women: 15 Selena Gomez and Taylor Swift style looks to copy for coffee, dinner and drinks. Cute, classy, comfortable!",
+    "intro": "What to wear on a first date is one of the most searched outfit questions women ask, because the goal is simple: look like the best version of yourself, not a costume. The winning formula depends on the plan. Coffee wants cozy and approachable, dinner wants elegant with a little romance, and drinks want polished with personality. Jeans with a beautiful sweater, satin dresses with coats, and skirts with simple tops cover every plan in the USA, UK and Europe, including Selena Gomez style satin dresses, Taylor Swift style trench and knit looks, cold-weather layering and elegant options for women over 40. Copy the look that matches your plan.",
+    "image": "images/first-date-01.jpg",
+    "date": "Dec 23, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Coffee Date: Cream Sweater and Straight Jeans",
+        "text": "For a coffee date, a cream sweater with straight blue jeans, loafers and a small tan shoulder bag says warm, relaxed and put together. Cream softens your features in cafe light, straight jeans are comfortable for sitting and walking, and loafers keep it polished without trying too hard. Gold hoops and natural makeup complete it.",
+        "bullets": [
+          "Best for: coffee dates, daytime walks.",
+          "Pieces: cream sweater, straight jeans, loafers, shoulder bag.",
+          "Tip: coffee dates reward cozy over dressy."
+        ],
+        "image": "images/first-date-01.jpg",
+        "caption": "Cream sweater jeans loafers coffee first date outfit."
+      },
+      {
+        "h": "2. Dinner Date: Selena Gomez Style Burgundy Satin Dress",
+        "text": "Selena Gomez style for dinner: a burgundy satin midi slip dress under a long black coat with heeled ankle boots is romantic and elegant. Burgundy is the most flattering date-night color this year, satin moves beautifully in restaurant light, and the long coat solves cold evenings without hiding the dress. Add gold earrings and a small bag.",
+        "bullets": [
+          "Best for: dinner dates, cold evenings.",
+          "Pieces: burgundy satin dress, long black coat, ankle boots.",
+          "Tip: burgundy flatters every skin tone at night."
+        ],
+        "image": "images/first-date-02.jpg",
+        "caption": "Burgundy satin dress long coat dinner first date outfit."
+      },
+      {
+        "h": "3. Drinks Date: Black Top and Satin Midi Skirt",
+        "text": "For drinks, a fitted black top with a champagne satin midi skirt, strappy heels and gold earrings is polished with personality. The simple top keeps focus on the glowing skirt, the midi length is elegant and comfortable, and heels lengthen your legs at the bar. It photographs beautifully without feeling overdressed.",
+        "bullets": [
+          "Best for: drinks, cocktail bars, evening dates.",
+          "Pieces: black top, satin midi skirt, strappy heels.",
+          "Tip: one shiny piece is enough sparkle."
+        ],
+        "image": "images/first-date-03.jpg",
+        "caption": "Black top satin midi skirt drinks first date outfit."
+      },
+      {
+        "h": "4. Coffee Date: Taylor Swift Style Trench and Knit Dress",
+        "text": "Taylor Swift style for coffee: a beige trench coat over a white knit midi dress with white sneakers is fresh, feminine and walkable for a coffee date that turns into a stroll. The knit dress hugs softly without clinging, the trench adds European polish, and sneakers keep the whole look relaxed and approachable.",
+        "bullets": [
+          "Best for: coffee, walks, daytime dates.",
+          "Pieces: trench coat, white knit dress, white sneakers.",
+          "Tip: walkable shoes keep dates spontaneous."
+        ],
+        "image": "images/first-date-04.jpg",
+        "caption": "Trench coat white knit dress sneakers first date outfit."
+      },
+      {
+        "h": "5. Dinner Date: Emerald Wrap Midi Dress",
+        "text": "An emerald green wrap midi dress with nude heels and gold jewelry is a dinner date showstopper that still feels like you. The wrap waist flatters every body, emerald suits all skin tones, and flutter sleeves add romance. It is the dress that gets compliments from the waiter and your date.",
+        "bullets": [
+          "Best for: dinner dates, special restaurants.",
+          "Pieces: emerald wrap dress, nude heels, gold jewelry.",
+          "Tip: wrap dresses flatter every body type."
+        ],
+        "image": "images/first-date-05.jpg",
+        "caption": "Emerald wrap midi dress dinner first date outfit women."
+      },
+      {
+        "h": "6. Drinks Date: Jeans, Silk Camisole and Blazer",
+        "text": "Dark straight jeans with an ivory silk camisole, black blazer and pointed heels is the cool-girl drinks outfit. Denim keeps it grounded, silk brings softness near your face, and the blazer adds structure you can remove as the evening warms up. It works for bars, casual dinners and gallery dates.",
+        "bullets": [
+          "Best for: drinks, bars, casual dinners.",
+          "Pieces: dark jeans, silk camisole, black blazer, heels.",
+          "Tip: blazer on or off changes the mood."
+        ],
+        "image": "images/first-date-06.jpg",
+        "caption": "Jeans silk camisole blazer drinks first date outfit."
+      },
+      {
+        "h": "7. Cold Weather Date: Sweater Dress and Knee-High Boots",
+        "text": "When it is freezing, a chocolate sweater dress with black knee-high boots and a camel coat is warm and still date-worthy. The knit hugs your shape, boots meeting the hem lengthen your legs, and the camel coat looks expensive against city lights. No shivering, no sacrificing style.",
+        "bullets": [
+          "Best for: winter dates, cold cities.",
+          "Pieces: sweater dress, knee-high boots, camel coat.",
+          "Tip: warmth lets you relax and enjoy."
+        ],
+        "image": "images/first-date-07.jpg",
+        "caption": "Sweater dress knee high boots camel coat winter date outfit."
+      },
+      {
+        "h": "8. Dinner Date Over 40: Navy Midi Dress",
+        "text": "For women over 40, a navy midi dress with flutter sleeves, gold earrings, black heels and a small clutch is timeless date elegance. Navy is softer than black and flatters mature skin, the defined waist creates shape, and the midi length is graceful sitting or standing. Confidence is the real outfit.",
+        "bullets": [
+          "Best for: women over 40, dinner dates.",
+          "Pieces: navy midi dress, gold earrings, black heels, clutch.",
+          "Tip: navy softens and brightens mature skin."
+        ],
+        "image": "images/first-date-08.jpg",
+        "caption": "Navy midi dress gold earrings first date outfit over 40."
       }
     ]
   }
