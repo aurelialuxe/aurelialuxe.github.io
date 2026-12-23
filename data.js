@@ -8179,8 +8179,8 @@ window.ARTICLES = [
   {
     "id": 86,
     "category": "Fashion",
-    "title": "Casual Outfit Ideas for Women This Year: 15 Everyday Looks to Copy If You Want to Look Younger and Expensive",
-    "excerpt": "Casual outfit ideas for women: 15 everyday looks to copy if you want to look younger and expensive. Jennifer Aniston ageless style, jeans and loafers!",
+    "title": "Jennifer Aniston Casual Outfit Ideas for Women This Year: 15 Everyday Looks to Copy If You Want to Look Younger and Expensive",
+    "excerpt": "Jennifer Aniston casual outfit ideas for women: 15 everyday looks to copy if you want to look younger and expensive, jeans and loafers!",
     "intro": "Casual outfits are the most searched outfit ideas women look for every single day, because real life is school runs, coffee, work from home, errands and lunch with friends. The secret to looking expensive in casual clothes is not buying more, it is a simple formula: one polished piece, one relaxed piece, clean shoes and gold jewelry. Cream knits, straight jeans, wide-leg trousers, satin skirts and loafers do the heavy lifting. Below are the everyday casual outfit ideas to copy this year, including the Jennifer Aniston ageless style formula of clean knits, straight jeans and loafers, comfortable options for women over 40 and curvier bodies, and a daily routine you can repeat all week. Copy these looks if you want to look younger and expensive every day.",
     "image": "images/casual-outfits-01.jpg",
     "date": "Dec 23, 2026",
@@ -8279,8 +8279,8 @@ window.ARTICLES = [
   {
     "id": 87,
     "category": "Fashion",
-    "title": "Business Casual Outfits for Women This Year: 15 Office Looks to Copy, Katie Holmes Style",
-    "excerpt": "Business casual outfits for women: 15 Katie Holmes style office looks to copy with blazers, wide-leg trousers and loafers. Polished, never boring!",
+    "title": "Katie Holmes Business Casual Outfits for Women This Year: 15 Office Looks to Copy",
+    "excerpt": "Katie Holmes business casual outfits for women: 15 office looks to copy with blazers, wide-leg trousers and loafers. Never boring!",
     "intro": "Business casual is the dress code women search for most, and searches keep climbing as offices settle into hybrid routines across the USA, UK and Europe. The modern formula is relaxed tailoring: a blazer or fine knit on top, wide-leg or straight tailored trousers below, and loafers, ballet flats or clean sneakers instead of painful heels. Navy, cream, grey, burgundy and camel keep everything mix-and-match. Below are the Katie Holmes style business casual office outfits to copy this year, inspired by her relaxed blazers, wide-leg trousers and loafers, including casual Friday jeans done right and elegant options for women over 40.",
     "image": "images/business-casual-01.jpg",
     "date": "Dec 23, 2026",
@@ -8379,8 +8379,8 @@ window.ARTICLES = [
   {
     "id": 88,
     "category": "Gym Wear",
-    "title": "Winter Gym Outfits for Women This Year: 12 Cute Sets to Steal Her Look, Hailey Bieber Style",
-    "excerpt": "Winter gym outfits for women: 12 Hailey Bieber style cute sets to steal her look, with fleece layers and puffers that keep you warm. Copy them now!",
+    "title": "Hailey Bieber Winter Gym Outfits for Women This Year: 12 Cute Sets to Steal Her Look",
+    "excerpt": "Hailey Bieber winter gym outfits for women: 12 cute sets to steal her look, with fleece layers and puffers that keep you warm. Copy now!",
     "intro": "Winter gym outfits are climbing fast in searches as women in the USA, UK and Europe refuse to let cold, dark mornings cancel their workouts. The formula that works is a matching set for motivation, a thermal or fleece layer for the trip there, and a puffer jacket or long coat you can throw over everything. Burgundy, chocolate, cream, navy and soft pink sets look cute enough for coffee after class. Below are the Hailey Bieber style winter gym outfits to steal her look this year, inspired by her matching sets, cropped puffers and clean sneakers, plus Zendaya inspired long-coat layering and supportive, elegant options for women over 40.",
     "image": "images/winter-gym-01.jpg",
     "date": "Dec 23, 2026",
@@ -8479,8 +8479,8 @@ window.ARTICLES = [
   {
     "id": 89,
     "category": "Fashion",
-    "title": "First Date Outfit Ideas for Women This Year: 15 Looks to Copy, Selena Gomez and Taylor Swift Style",
-    "excerpt": "First date outfit ideas for women: 15 Selena Gomez and Taylor Swift style looks to copy for coffee, dinner and drinks. Cute, classy, comfortable!",
+    "title": "Selena Gomez and Taylor Swift First Date Outfit Ideas for Women This Year: 15 Looks to Copy",
+    "excerpt": "Selena Gomez and Taylor Swift first date outfit ideas for women: 15 looks to copy for coffee, dinner and drinks. Cute and classy!",
     "intro": "What to wear on a first date is one of the most searched outfit questions women ask, because the goal is simple: look like the best version of yourself, not a costume. The winning formula depends on the plan. Coffee wants cozy and approachable, dinner wants elegant with a little romance, and drinks want polished with personality. Jeans with a beautiful sweater, satin dresses with coats, and skirts with simple tops cover every plan in the USA, UK and Europe, including Selena Gomez style satin dresses, Taylor Swift style trench and knit looks, cold-weather layering and elegant options for women over 40. Copy the look that matches your plan.",
     "image": "images/first-date-01.jpg",
     "date": "Dec 23, 2026",
