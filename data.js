@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (81 articles, 5 per category).
+/* Aurelia Luxe — article data (85 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -7773,6 +7773,406 @@ window.ARTICLES = [
         ],
         "image": "images/nye-makeup-08.jpg",
         "caption": "Dramatic smoky glitter berry lip New Years Eve makeup updo."
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "category": "Fashion",
+    "title": "Sweater Dress Outfits for Women This Year: 12 Cozy Chic Looks With Boots and Coats",
+    "excerpt": "Sweater dress outfits for women this year: 12 cozy chic looks with knee-high boots, long coats and belts. Copy these warm, expensive-looking outfits!",
+    "intro": "The sweater dress is the one-and-done outfit women across the USA, UK and Europe are searching for most this winter, and it is easy to see why: one piece, instant warmth, and a polished silhouette with zero matching required. The modern way to wear it is sleek and rich, with ribbed or cable knits in cream, burgundy, chocolate and black, hems that meet the top of your boots, and a long coat or belt to define your shape. Below are the 12 sweater dress outfits to copy this year, from office and family dinners to date nights, including elegant options for women over 40 and curvier bodies.",
+    "image": "images/sweater-dress-01.jpg",
+    "date": "Dec 23, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cream Turtleneck Sweater Dress With Camel Coat",
+        "text": "A cream turtleneck midi sweater dress under a long camel coat with chocolate knee-high boots is the most elegant winter formula there is. The cream brightens your face in grey winter light, the turtleneck replaces a scarf, and the long coat line makes the whole outfit look expensive. Wear it for office days, lunches and city walks, and let the dress hem meet the top of your boots for longer-looking legs.",
+        "bullets": [
+          "Best for: office, lunch, city days.",
+          "Pieces: cream turtleneck sweater dress, camel coat, chocolate boots.",
+          "Tip: cream near your face brightens winter skin instantly."
+        ],
+        "image": "images/sweater-dress-01.jpg",
+        "caption": "Cream turtleneck sweater dress camel coat chocolate boots outfit."
+      },
+      {
+        "h": "2. Burgundy Sweater Dress With Black Knee-High Boots",
+        "text": "Burgundy is the richest color of this winter, and a ribbed burgundy midi sweater dress with black knee-high boots and gold earrings needs nothing else. The deep wine shade flatters every skin tone, the ribbing skims your body without clinging, and the black boots ground the look. It is perfect for family dinners, holiday gatherings and evenings when you want warmth with glamour.",
+        "bullets": [
+          "Best for: dinners, holiday gatherings, evenings.",
+          "Pieces: burgundy sweater dress, black knee-high boots, gold earrings.",
+          "Tip: burgundy flatters every skin tone in winter light."
+        ],
+        "image": "images/sweater-dress-02.jpg",
+        "caption": "Burgundy sweater dress black knee high boots outfit for women."
+      },
+      {
+        "h": "3. Grey Mini Sweater Dress With Tights and Boots",
+        "text": "A grey mini sweater dress with black opaque tights and heeled knee-high boots is cozy, chic and surprisingly warm. The tights and boots create one long dark line so your legs look longer, while the soft grey knit keeps the outfit relaxed rather than dressy. Add a small quilted bag and gold hoops for coffee dates, shopping and casual evenings.",
+        "bullets": [
+          "Best for: coffee dates, shopping, casual evenings.",
+          "Pieces: grey mini sweater dress, opaque tights, knee-high boots.",
+          "Tip: tights matching your boots lengthen your legs."
+        ],
+        "image": "images/sweater-dress-03.jpg",
+        "caption": "Grey mini sweater dress tights knee high boots outfit."
+      },
+      {
+        "h": "4. Black Sweater Dress With Wide Belt and Red Bag",
+        "text": "A black ribbed midi sweater dress with a wide belt, black ankle boots and one red bag is sharp, slimming and timeless. The belt creates a waist on a straight knit silhouette, black on black always looks polished, and the red accent stops the outfit feeling flat. It works for office, dinners and any day you want to look powerful with zero effort.",
+        "bullets": [
+          "Best for: office, dinners, polished days.",
+          "Pieces: black sweater dress, wide belt, ankle boots, red bag.",
+          "Tip: a wide belt defines your waist on straight knits."
+        ],
+        "image": "images/sweater-dress-04.jpg",
+        "caption": "Black sweater dress wide belt red bag outfit for women."
+      },
+      {
+        "h": "5. Ivory Cable-Knit Sweater Dress With Brown Belt",
+        "text": "An ivory cable-knit sweater dress with a brown belt and brown knee-high boots is classic, warm and especially elegant for women over 40. The cable texture makes a plain knit look rich and crafted, the belt defines your shape gently, and brown leather warms up the ivory. Wear it for family gatherings, church, lunches and cozy evenings by the fire.",
+        "bullets": [
+          "Best for: family gatherings, lunch, women over 40.",
+          "Pieces: ivory cable-knit dress, brown belt, brown knee-high boots.",
+          "Tip: cable texture makes plain knits look expensive."
+        ],
+        "image": "images/sweater-dress-05.jpg",
+        "caption": "Ivory cable knit sweater dress brown belt boots over 40."
+      },
+      {
+        "h": "6. Red Sweater Dress With Long Black Coat",
+        "text": "A red sweater dress under a long black coat with black heels is festive without trying too hard. Red near your face brings warmth and youthful energy, the black coat frames it like a picture, and heels lengthen your legs under the knit hem. It is a perfect Christmas dinner, date night and party outfit that stays warm all evening.",
+        "bullets": [
+          "Best for: Christmas dinner, date night, parties.",
+          "Pieces: red sweater dress, long black coat, black heels.",
+          "Tip: a black coat frames a red dress beautifully."
+        ],
+        "image": "images/sweater-dress-06.jpg",
+        "caption": "Red sweater dress long black coat outfit for women."
+      },
+      {
+        "h": "7. Olive Sweater Dress With Cream Scarf",
+        "text": "An olive green sweater dress with a cream scarf and brown ankle boots is the earthy, expensive-looking combination. Olive flatters warm skin tones, the cream scarf brightens your face and adds texture, and brown boots tie the palette together. It works for casual office days, weekend walks and autumn-to-winter dressing when black feels too heavy.",
+        "bullets": [
+          "Best for: casual office, weekends, everyday chic.",
+          "Pieces: olive sweater dress, cream scarf, brown ankle boots.",
+          "Tip: a cream scarf brightens olive near your face."
+        ],
+        "image": "images/sweater-dress-07.jpg",
+        "caption": "Olive sweater dress cream scarf brown boots outfit."
+      },
+      {
+        "h": "8. Chocolate Maxi Sweater Dress With Cream Coat",
+        "text": "A chocolate brown maxi sweater dress with a long cream coat and gold jewelry is quiet luxury in one outfit. The deep chocolate column elongates your silhouette, the cream coat adds contrast and warmth, and gold lifts the whole palette. It is ideal for evenings, winter events and women over 40 who want elegance that feels like a hug.",
+        "bullets": [
+          "Best for: evenings, winter events, over 40 elegance.",
+          "Pieces: chocolate maxi sweater dress, cream coat, gold jewelry.",
+          "Tip: a dark column plus light coat always looks luxurious."
+        ],
+        "image": "images/sweater-dress-08.jpg",
+        "caption": "Chocolate maxi sweater dress cream coat outfit for women."
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "category": "Fashion",
+    "title": "Sherpa Jacket Outfits for Women This Year: 12 Cozy Cute Looks With Jeans and Leggings",
+    "excerpt": "Sherpa jacket outfits for women this year: 12 cozy cute looks with jeans, leggings, satin skirts and snow boots. Copy these warm winter outfits!",
+    "intro": "Sherpa jackets are having a huge winter moment, with searches climbing fast across the USA and Europe, because they deliver the warmth of a puffer with the soft, teddy texture everyone wants to photograph. The secret to wearing sherpa without looking bulky is balance: a cropped or hip-length jacket, a slim layer underneath, and a clean bottom like straight jeans, leggings or a satin skirt. Below are the 12 sherpa jacket outfits to copy this year, from snowy school runs and lodge weekends to polished city looks for women over 40.",
+    "image": "images/sherpa-jacket-01.jpg",
+    "date": "Dec 23, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cream Sherpa Jacket With Straight Jeans",
+        "text": "A cream sherpa jacket over a white turtleneck with straight blue jeans and white sneakers is the easiest cute winter outfit there is. The cream texture brightens grey days, straight denim balances the jacket volume, and white sneakers keep it fresh. It is perfect for coffee runs, shopping and casual lunches all winter long.",
+        "bullets": [
+          "Best for: weekends, coffee runs, shopping.",
+          "Pieces: cream sherpa jacket, white turtleneck, straight jeans, sneakers.",
+          "Tip: straight jeans balance sherpa volume perfectly."
+        ],
+        "image": "images/sherpa-jacket-01.jpg",
+        "caption": "Cream sherpa jacket straight jeans white sneakers outfit."
+      },
+      {
+        "h": "2. Fawn Sherpa Jacket With Leggings and Snow Boots",
+        "text": "A fawn tan sherpa jacket with black leggings, cream snow boots and a knit beanie is the cozy snow-day uniform. The slim legging balances the fluffy jacket, snow boots keep your feet warm and dry, and the beanie finishes the lodge look. Wear it for snowy walks, cabin weekends and winter travel days.",
+        "bullets": [
+          "Best for: snow days, cabin weekends, travel.",
+          "Pieces: fawn sherpa jacket, black leggings, snow boots, beanie.",
+          "Tip: slim leggings stop sherpa looking bulky."
+        ],
+        "image": "images/sherpa-jacket-02.jpg",
+        "caption": "Fawn sherpa jacket leggings snow boots outfit for women."
+      },
+      {
+        "h": "3. Chocolate Sherpa Jacket With Cream Trousers",
+        "text": "A chocolate brown sherpa jacket with a cream sweater and cream tailored trousers is sherpa dressed up. The rich brown and cream palette looks expensive, tailored trousers add polish, and loafers keep it smart. It works for casual office days, lunches and city errands when you want warmth that still looks put together.",
+        "bullets": [
+          "Best for: casual office, lunch, city days.",
+          "Pieces: chocolate sherpa jacket, cream sweater, cream trousers, loafers.",
+          "Tip: tailored trousers dress sherpa up instantly."
+        ],
+        "image": "images/sherpa-jacket-03.jpg",
+        "caption": "Chocolate sherpa jacket cream trousers outfit for women."
+      },
+      {
+        "h": "4. Cropped Sherpa Jacket With Satin Midi Skirt",
+        "text": "A cropped cream sherpa jacket with a champagne satin midi skirt and brown knee-high boots mixes cozy and glamorous textures beautifully. The cropped length defines your waist, satin catches winter light, and tall boots keep your legs warm. It is perfect for dinners, winter events and photos.",
+        "bullets": [
+          "Best for: dinners, winter events, photos.",
+          "Pieces: cropped sherpa jacket, satin midi skirt, knee-high boots.",
+          "Tip: cropped sherpa defines your waist over skirts."
+        ],
+        "image": "images/sherpa-jacket-04.jpg",
+        "caption": "Cropped sherpa jacket satin midi skirt boots outfit."
+      },
+      {
+        "h": "5. Long Sherpa Coat Over a Burgundy Dress",
+        "text": "A long cream sherpa coat over a burgundy sweater dress with black knee-high boots is warmth and elegance together. The long teddy coat feels like a blanket, the burgundy dress brings rich color underneath, and tall boots finish the line. Wear it for evenings, family dinners and the coldest city days.",
+        "bullets": [
+          "Best for: evenings, family dinners, coldest days.",
+          "Pieces: long sherpa coat, burgundy sweater dress, black boots.",
+          "Tip: rich color under cream sherpa looks luxurious."
+        ],
+        "image": "images/sherpa-jacket-05.jpg",
+        "caption": "Long sherpa coat burgundy sweater dress outfit."
+      },
+      {
+        "h": "6. Taupe Sherpa Jacket With Red Plaid Scarf",
+        "text": "A taupe sherpa jacket with a red plaid scarf, dark straight jeans and brown ankle boots is classic winter layering. The plaid scarf brings pattern and color near your face, dark denim grounds the outfit, and the sherpa keeps you warm without a heavy coat. It is ideal for markets, walks and festive days out.",
+        "bullets": [
+          "Best for: winter markets, walks, festive days.",
+          "Pieces: taupe sherpa jacket, red plaid scarf, dark jeans, ankle boots.",
+          "Tip: a plaid scarf adds instant festive color."
+        ],
+        "image": "images/sherpa-jacket-06.jpg",
+        "caption": "Taupe sherpa jacket red plaid scarf jeans outfit."
+      },
+      {
+        "h": "7. Black Sherpa Jacket With Leather Pants",
+        "text": "A black sherpa jacket with black leather pants and ankle boots is sleek, warm and a little bit edgy. The matte sherpa softens the shine of the leather, gold earrings add polish, and the all-black palette slims your silhouette. Wear it for evenings, dinners and city nights.",
+        "bullets": [
+          "Best for: evenings, dinners, city nights.",
+          "Pieces: black sherpa jacket, leather pants, ankle boots, gold earrings.",
+          "Tip: matte sherpa balances shiny leather beautifully."
+        ],
+        "image": "images/sherpa-jacket-07.jpg",
+        "caption": "Black sherpa jacket leather pants outfit for women."
+      },
+      {
+        "h": "8. Blush Sherpa Jacket With White Winter Jeans",
+        "text": "A blush pink sherpa jacket with white winter jeans and cream ankle boots is soft, fresh and photogenic. Blush brightens winter skin, white denim makes the outfit feel light rather than heavy, and cream boots keep the palette gentle. It is perfect for brunch, weekends and women over 40 who love a soft winter look.",
+        "bullets": [
+          "Best for: brunch, weekends, soft winter style.",
+          "Pieces: blush sherpa jacket, white jeans, cream ankle boots.",
+          "Tip: blush plus white brightens grey winter days."
+        ],
+        "image": "images/sherpa-jacket-08.jpg",
+        "caption": "Blush sherpa jacket white jeans outfit for women."
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "category": "Fashion",
+    "title": "Plaid Outfits for Women This Year: 12 Chic Tartan Coat, Skirt and Knit Looks",
+    "excerpt": "Plaid outfits for women this year: 12 chic tartan coat, skirt, blazer and scarf looks from London to New York. Copy these polished winter outfits!",
+    "intro": "Plaid is the pattern of this winter, from British tartan coats in London to checked skirts in Paris, Milan, Berlin and New York. Searches for tartan are climbing fast, and the modern rule is simple: one plaid piece, everything else solid and clean, so the check looks polished rather than busy. A plaid coat over cream and black, a tartan midi skirt with a black turtleneck, or just a big plaid scarf can transform your simplest winter wardrobe. Below are the 12 plaid outfits to copy this year, including elegant options for women over 40.",
+    "image": "images/plaid-outfits-01.jpg",
+    "date": "Dec 23, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Long Plaid Coat With Cream Sweater",
+        "text": "A long brown and burgundy plaid wool coat over a cream sweater and black tailored trousers is the statement look of the season. The solid neutrals underneath let the check do all the talking, loafers keep it polished, and the long line elongates your silhouette. Wear it for city days, office and dinners, especially if you are over 40.",
+        "bullets": [
+          "Best for: city days, office, dinners.",
+          "Pieces: long plaid coat, cream sweater, black trousers, loafers.",
+          "Tip: solid layers make plaid look expensive."
+        ],
+        "image": "images/plaid-outfits-01.jpg",
+        "caption": "Long plaid coat cream sweater black trousers outfit."
+      },
+      {
+        "h": "2. Red Tartan Midi Skirt With Black Turtleneck",
+        "text": "A red tartan midi skirt with a fitted black turtleneck and black knee-high boots is festive, elegant and easy. The black top calms the bold check, the fluid skirt moves beautifully, and tall boots keep it winter-ready. Add a long black coat for Christmas dinners, markets and evenings.",
+        "bullets": [
+          "Best for: Christmas dinners, markets, evenings.",
+          "Pieces: red tartan midi skirt, black turtleneck, knee-high boots.",
+          "Tip: black on top makes tartan look classy."
+        ],
+        "image": "images/plaid-outfits-02.jpg",
+        "caption": "Red tartan midi skirt black turtleneck boots outfit."
+      },
+      {
+        "h": "3. Plaid Blazer With Jeans and Loafers",
+        "text": "A plaid blazer over a white top with straight blue jeans and loafers is smart-casual perfection. The blazer structure polishes denim instantly, the check adds personality to basics, and loafers keep it comfortable all day. It works for casual office, lunch and weekend city style.",
+        "bullets": [
+          "Best for: casual office, lunch, weekends.",
+          "Pieces: plaid blazer, white top, straight jeans, loafers.",
+          "Tip: a plaid blazer upgrades jeans in seconds."
+        ],
+        "image": "images/plaid-outfits-03.jpg",
+        "caption": "Plaid blazer jeans loafers outfit for women."
+      },
+      {
+        "h": "4. Burgundy Plaid Wrap Midi Dress",
+        "text": "A burgundy plaid wrap midi dress with black heels defines your waist and needs almost no styling. The V-neckline elongates your neck, the wrap shape flatters curves and women over 40, and the deep check feels festive without being costume-like. Add a black coat and tights on colder days.",
+        "bullets": [
+          "Best for: dinners, parties, festive events.",
+          "Pieces: burgundy plaid wrap dress, black heels, small bag.",
+          "Tip: wrap dresses define the waist and flatter curves."
+        ],
+        "image": "images/plaid-outfits-04.jpg",
+        "caption": "Burgundy plaid wrap midi dress black heels outfit."
+      },
+      {
+        "h": "5. Camel Coat With a Big Red Plaid Scarf",
+        "text": "Not ready for a full plaid piece? Start with the scarf. A long camel coat over all black with a large red plaid scarf and black ankle boots looks intentional, warm and completely wearable at any age. The scarf brings color near your face, which brightens winter skin beautifully.",
+        "bullets": [
+          "Best for: everyday, office, first plaid try.",
+          "Pieces: camel coat, black outfit, red plaid scarf, ankle boots.",
+          "Tip: a plaid scarf brightens neutrals instantly."
+        ],
+        "image": "images/plaid-outfits-05.jpg",
+        "caption": "Camel coat red plaid scarf all black outfit."
+      },
+      {
+        "h": "6. Plaid Wide-Leg Trousers With Cream Blouse",
+        "text": "Plaid wide-leg trousers with a cream satin blouse is the fashion-editor way to wear checks. The fluid trousers move like a skirt, the cream blouse softens the pattern, and nude heels lengthen your legs under the wide hem. Tuck the blouse in fully to define your waist for office events and lunches.",
+        "bullets": [
+          "Best for: office events, lunch, evenings.",
+          "Pieces: plaid wide-leg trousers, cream blouse, nude heels.",
+          "Tip: a full tuck defines your waist with wide trousers."
+        ],
+        "image": "images/plaid-outfits-06.jpg",
+        "caption": "Plaid wide leg trousers cream blouse outfit."
+      },
+      {
+        "h": "7. Tartan Cape Over a Black Knit Dress",
+        "text": "A tartan plaid cape over a black knit midi dress with a beret and suede knee-high boots is pure London winter elegance. The cape drapes dramatically over a simple dress, the beret adds Parisian polish, and tall boots keep you warm. It is perfect for city days, galleries and festive outings, and flatters women over 40 beautifully.",
+        "bullets": [
+          "Best for: city days, galleries, festive outings.",
+          "Pieces: tartan cape, black knit dress, beret, suede boots.",
+          "Tip: a cape over a plain dress always looks elegant."
+        ],
+        "image": "images/plaid-outfits-07.jpg",
+        "caption": "Tartan cape black knit dress beret outfit London style."
+      },
+      {
+        "h": "8. Plaid Mini Skirt With Tights and Blazer",
+        "text": "A plaid mini skirt with black opaque tights, a black blazer and heeled knee-high boots is the chic evening formula. The tights and boots create one long dark line, the blazer keeps it classy, and the check adds festive personality. Wear it for dinners, parties and date nights.",
+        "bullets": [
+          "Best for: dinners, parties, date night.",
+          "Pieces: plaid mini skirt, opaque tights, black blazer, knee-high boots.",
+          "Tip: tights matching your boots lengthen your legs."
+        ],
+        "image": "images/plaid-outfits-08.jpg",
+        "caption": "Plaid mini skirt tights blazer knee high boots outfit."
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "category": "Fashion",
+    "title": "Purple Sweater Outfits for Women This Year: 12 Royal Chic Looks That Look Expensive",
+    "excerpt": "Purple sweater outfits for women this year: 12 royal chic looks with black trousers, satin skirts and jeans. Copy this trending winter color!",
+    "intro": "Royal purple is the surprise color of this winter, with purple sweater searches climbing fast in the USA and the shade showing up from Paris runways to London high streets. The good news: purple is far easier to wear than it looks. Treat deep royal purple and plum like a rich neutral with black, cream, chocolate and burgundy, or soften it with lilac and lavender for daytime. Below are the 12 purple sweater outfits to copy this year, from office polish to evening glamour, including elegant options for women over 40.",
+    "image": "images/purple-sweater-01.jpg",
+    "date": "Dec 23, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Royal Purple Sweater With Black Trousers",
+        "text": "A royal purple chunky knit sweater with black tailored trousers and black heels is bold, polished and instantly expensive-looking. The deep purple brings color near your face, black trousers ground the outfit, and gold earrings finish it. Wear it for office, dinners and any day your black wardrobe needs energy.",
+        "bullets": [
+          "Best for: office, dinners, statement days.",
+          "Pieces: royal purple sweater, black trousers, black heels, gold earrings.",
+          "Tip: black grounds royal purple perfectly."
+        ],
+        "image": "images/purple-sweater-01.jpg",
+        "caption": "Royal purple sweater black trousers outfit for women."
+      },
+      {
+        "h": "2. Purple Turtleneck With Cream Satin Skirt",
+        "text": "A deep purple turtleneck sweater with a cream satin midi skirt and nude heels mixes rich color with soft shine. The turtleneck looks elegant and warm, satin catches winter light, and cream softens the purple. It is perfect for dinners, events and elegant evenings.",
+        "bullets": [
+          "Best for: dinners, events, elegant evenings.",
+          "Pieces: purple turtleneck, cream satin skirt, nude heels.",
+          "Tip: cream satin softens deep purple beautifully."
+        ],
+        "image": "images/purple-sweater-02.jpg",
+        "caption": "Purple turtleneck cream satin midi skirt outfit."
+      },
+      {
+        "h": "3. Lilac Sweater With White Winter Jeans",
+        "text": "A soft lilac sweater with white winter jeans, cream ankle boots and a camel coat is fresh, gentle and photogenic. Lilac brightens winter skin without shouting, white denim keeps the outfit light, and the camel coat adds warmth. It is ideal for brunch, weekends and daytime city style.",
+        "bullets": [
+          "Best for: brunch, weekends, daytime style.",
+          "Pieces: lilac sweater, white jeans, cream boots, camel coat.",
+          "Tip: lilac plus white is the softest winter palette."
+        ],
+        "image": "images/purple-sweater-03.jpg",
+        "caption": "Lilac sweater white jeans camel coat outfit."
+      },
+      {
+        "h": "4. Plum Sweater With Burgundy Skirt and Boots",
+        "text": "A plum purple sweater with a burgundy midi skirt and matching burgundy knee-high boots is jewel-tone dressing at its richest. Plum and burgundy sit side by side on the color wheel, so the outfit feels coordinated rather than clashing. Gold jewelry and a checked coat complete this European city look.",
+        "bullets": [
+          "Best for: European city style, dinners, events.",
+          "Pieces: plum sweater, burgundy skirt, burgundy boots.",
+          "Tip: plum and burgundy are a rich jewel pairing."
+        ],
+        "image": "images/purple-sweater-04.jpg",
+        "caption": "Plum purple sweater burgundy skirt boots outfit."
+      },
+      {
+        "h": "5. Purple Cardigan With Jeans and Sneakers",
+        "text": "A long purple cardigan over a white top with straight blue jeans and white sneakers is cozy color for everyday. The long cardigan elongates your silhouette, denim keeps it relaxed, and white sneakers freshen the purple. Wear it for coffee runs, shopping and casual weekends.",
+        "bullets": [
+          "Best for: weekends, coffee runs, casual days.",
+          "Pieces: purple cardigan, white top, straight jeans, sneakers.",
+          "Tip: long cardigans elongate your silhouette."
+        ],
+        "image": "images/purple-sweater-05.jpg",
+        "caption": "Purple cardigan jeans white sneakers outfit."
+      },
+      {
+        "h": "6. Purple Sweater With Leopard Midi Skirt",
+        "text": "A royal purple sweater tucked into a leopard print midi skirt with black ankle boots proves purple and leopard belong together. The warm tones in leopard pick up the richness of purple, the tuck defines your waist, and black boots ground it. It is a confident look for lunches, events and photos.",
+        "bullets": [
+          "Best for: lunch, events, confident style.",
+          "Pieces: royal purple sweater, leopard midi skirt, black ankle boots.",
+          "Tip: leopard warm tones enrich royal purple."
+        ],
+        "image": "images/purple-sweater-06.jpg",
+        "caption": "Purple sweater leopard midi skirt outfit for women."
+      },
+      {
+        "h": "7. Lavender Sweater With Grey Trousers",
+        "text": "A lavender knit sweater with grey tailored trousers and loafers is soft office elegance, especially for women over 40. Lavender brightens your face gently, grey trousers keep it professional, and loafers are comfortable all day. Gold hoops add just enough polish for meetings and lunch.",
+        "bullets": [
+          "Best for: office, meetings, women over 40.",
+          "Pieces: lavender sweater, grey trousers, loafers, gold hoops.",
+          "Tip: lavender brightens skin gently at any age."
+        ],
+        "image": "images/purple-sweater-07.jpg",
+        "caption": "Lavender sweater grey trousers office outfit over 40."
+      },
+      {
+        "h": "8. Royal Purple Sweater With Chocolate Leather Pants",
+        "text": "A royal purple sweater with chocolate brown leather wide-leg pants and gold jewelry is rich, modern and slimming. Chocolate warms up the purple, the wide leg flows over hips and thighs, and gold lifts the whole palette. It is perfect for evenings, dinners and women who want color with edge.",
+        "bullets": [
+          "Best for: evenings, dinners, color with edge.",
+          "Pieces: royal purple sweater, chocolate leather pants, gold jewelry.",
+          "Tip: chocolate brown warms royal purple beautifully."
+        ],
+        "image": "images/purple-sweater-08.jpg",
+        "caption": "Royal purple sweater chocolate leather pants outfit."
       }
     ]
   }
