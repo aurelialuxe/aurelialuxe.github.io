@@ -1753,7 +1753,7 @@ window.ARTICLES = [
           "Frosted lilac looks fresh against cream and grey winter knits, softening the whole outfit beautifully.",
           "It works beautifully on short nails, where pale shades can otherwise look washed out easily."
         ],
-        "image": "https://images.unsplash.com/photo-1610992015762-45dca7fa80a0?auto=format&fit=crop&w=1200&q=80",
+        "image": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1200&q=80",
         "caption": "9. Frosted Lilac"
       },
       {
@@ -2115,7 +2115,7 @@ window.ARTICLES = [
         "caption": "Secret 5: Top Coat, Then Oil"
       }
     ],
-    "image": "https://images.unsplash.com/photo-1610992015762-45dca7fa80a0?auto=format&fit=crop&w=1200&q=80",
+    "image": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1200&q=80",
     "date": "Dec 3, 2026",
     "readTime": "5 min read"
   },
@@ -2439,7 +2439,7 @@ window.ARTICLES = [
           "Square is the strongest natural shape, resisting breaks better than any other shape for active hands.",
           "It looks best with a crisp, sharp edge, which makes dark glossy colors look especially chic."
         ],
-        "image": "https://images.unsplash.com/photo-1610992015762-45dca7fa80a0?auto=format&fit=crop&w=1200&q=80",
+        "image": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1200&q=80",
         "caption": "3. Square"
       },
       {
