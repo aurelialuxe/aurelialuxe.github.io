@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (89 articles, 5 per category).
+/* Aurelia Luxe — article data (93 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -8573,6 +8573,406 @@ window.ARTICLES = [
         ],
         "image": "images/first-date-08.jpg",
         "caption": "Navy midi dress gold earrings first date outfit over 40."
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "category": "Fashion",
+    "title": "Zendaya Winter Dress Outfits for Women This Year: 15 Chic Looks to Copy That Look Expensive",
+    "excerpt": "Zendaya winter dress outfits for women: 15 chic looks to copy that look expensive, in burgundy velvet and lace. Steal her style now!",
+    "intro": "Winter dress outfits are what women across the USA, UK and Europe reach for when they want one piece that does everything: warm enough for cold streets, polished enough for dinner, and easy enough for busy days. The Zendaya style formula is sharp tailoring, rich color, a little lace or leather, and confidence. Burgundy and plum velvet, winter white knits, jewel tones and long coats are the colors and fabrics women are searching for most this season. Below are the Zendaya inspired winter dress outfits to copy this year, styled for real plans from office days to evenings out, with cold-weather layering for New York, London and European winters, plus an elegant option for women over 40. Copy these looks if you want to look expensive without a designer budget.",
+    "image": "images/winter-dress-01.jpg",
+    "date": "Dec 24, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Burgundy Velvet Midi Dress With a Long Black Coat",
+        "text": "A burgundy velvet midi dress under a long black coat with black knee-high boots is the richest winter dress look of the season. Velvet catches the light beautifully in evening photos, burgundy flatters every skin tone, and the long coat keeps you warm on cold city streets. Add gold earrings and a small black bag for a dinner-ready finish that looks far more expensive than it is.",
+        "bullets": [
+          "Best for: dinners, evenings out, cold cities.",
+          "Pieces: burgundy velvet dress, long black coat, knee-high boots.",
+          "Tip: velvet in jewel tones always looks expensive."
+        ],
+        "image": "images/winter-dress-01.jpg",
+        "caption": "Burgundy velvet midi dress long black coat winter outfit women."
+      },
+      {
+        "h": "2. Winter White Sweater Dress With Camel Coat",
+        "text": "A winter white knit sweater dress with a camel long coat, cream ankle boots and gold hoops is soft, bright and elegant against grey winter days. The knit hugs your shape without clinging, winter white lifts your whole face, and camel adds warmth to the palette. It works for lunch, office days with a blazer instead of the coat, and weekend city walks.",
+        "bullets": [
+          "Best for: lunch, office, city walks.",
+          "Pieces: winter white sweater dress, camel coat, cream boots.",
+          "Tip: winter white brightens skin in cold light."
+        ],
+        "image": "images/winter-dress-02.jpg",
+        "caption": "Winter white sweater dress camel coat outfit for women."
+      },
+      {
+        "h": "3. Lace Slip Dress With a Leather Jacket",
+        "text": "Zendaya style edge: a black lace-trim slip dress layered under a black leather jacket with ankle boots mixes soft and sharp in one outfit. Lace is one of the fastest-rising details women are searching for, and the leather jacket makes a delicate dress winter-ready and cool. Add sheer tights on freezing nights and gold jewelry to warm up the black.",
+        "bullets": [
+          "Best for: evenings, concerts, city nights.",
+          "Pieces: lace slip dress, leather jacket, ankle boots, tights.",
+          "Tip: lace plus leather is the cool-girl winter mix."
+        ],
+        "image": "images/winter-dress-03.jpg",
+        "caption": "Black lace slip dress leather jacket winter outfit women."
+      },
+      {
+        "h": "4. Plum Satin Dress With a Cream Boucle Coat",
+        "text": "A plum satin midi dress under a long cream boucle coat with nude heels is romantic and polished for winter occasions. Plum is the deep shade joining burgundy in search demand this season, satin moves beautifully, and the textured cream coat keeps the look soft instead of heavy. Perfect for dinners, theater nights and dressy lunches.",
+        "bullets": [
+          "Best for: dinners, theater, dressy lunches.",
+          "Pieces: plum satin dress, cream boucle coat, nude heels.",
+          "Tip: textured coats elevate plain satin dresses."
+        ],
+        "image": "images/winter-dress-04.jpg",
+        "caption": "Plum satin dress cream boucle coat winter outfit women."
+      },
+      {
+        "h": "5. Black Tailored Shirt Dress With a Gold Belt",
+        "text": "A black tailored shirt dress cinched with a gold-buckle belt, knee-high boots and a structured bag is sharp Zendaya style tailoring for daytime. The shirt collar and defined waist create instant polish, black works for every plan, and boots keep legs warm. Wear it to the office, meetings and gallery days when jeans feel too casual.",
+        "bullets": [
+          "Best for: office, meetings, gallery days.",
+          "Pieces: black shirt dress, gold belt, knee-high boots.",
+          "Tip: a belt turns a shirt dress into tailoring."
+        ],
+        "image": "images/winter-dress-05.jpg",
+        "caption": "Black tailored shirt dress gold belt winter outfit women."
+      },
+      {
+        "h": "6. Emerald Velvet Wrap Dress With Gold Heels",
+        "text": "An emerald green velvet wrap midi dress with gold strappy heels and gold earrings is a jewel-tone showstopper for winter evenings. The wrap waist flatters every body, emerald suits all skin tones, and velvet makes the color glow under restaurant light. Throw a long black coat over your shoulders for the walk there.",
+        "bullets": [
+          "Best for: parties, dinners, special evenings.",
+          "Pieces: emerald velvet wrap dress, gold heels, long coat.",
+          "Tip: wrap dresses flatter every body type."
+        ],
+        "image": "images/winter-dress-06.jpg",
+        "caption": "Emerald velvet wrap dress gold heels winter outfit."
+      },
+      {
+        "h": "7. Plaid Skirt Dress Look With a Cream Sweater",
+        "text": "The skirt-uniform idea, winter edition: a cream fitted sweater tucked into a plaid pleated midi skirt with loafers and a long navy coat. Plaid brings European polish, the cream knit softens it, and loafers keep it smart for daytime. It is a dress-like outfit that works for office, campus and coffee dates alike.",
+        "bullets": [
+          "Best for: office, coffee, daytime plans.",
+          "Pieces: cream sweater, plaid pleated skirt, loafers, navy coat.",
+          "Tip: tuck the knit to define your waist."
+        ],
+        "image": "images/winter-dress-07.jpg",
+        "caption": "Cream sweater plaid pleated skirt winter outfit women."
+      },
+      {
+        "h": "8. Ivory Knit Dress With a Burgundy Coat Over 40",
+        "text": "For women over 40, an ivory fine-knit midi dress under a long burgundy coat with black ankle boots and pearl earrings is timeless winter elegance. Ivory brightens mature skin, the burgundy coat adds rich color near your face, and the knit skims comfortably without clinging. It moves from lunch to dinner without changing a thing.",
+        "bullets": [
+          "Best for: women over 40, lunch to dinner.",
+          "Pieces: ivory knit dress, burgundy coat, ankle boots.",
+          "Tip: rich coat colors lift the whole outfit."
+        ],
+        "image": "images/winter-dress-08.jpg",
+        "caption": "Ivory knit dress burgundy coat winter outfit over 40."
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "category": "Fashion",
+    "title": "Wide Leg Trousers Outfits for Women This Year: 15 Office and Everyday Looks to Copy",
+    "excerpt": "Wide leg trousers outfits for women: 15 office and everyday looks to copy with knits, blazers and loafers. Look polished daily!",
+    "intro": "Wide leg trousers are the trousers women in the USA, UK and Europe are wearing on repeat, because they solve every outfit problem at once: comfortable for long days, polished for the office, and flattering on hips, thighs and tummies. Pleated tailored styles in navy, charcoal, camel, cream and black pair with fine knits, blazers, silk blouses and loafers or clean sneakers. Below are the wide leg trousers outfits to copy this year for office days, hybrid work, errands and evenings, including cold-weather layering and an elegant option for women over 40. One good pair, styled eight ways, can carry your whole week.",
+    "image": "images/wide-leg-trousers-01.jpg",
+    "date": "Dec 24, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Navy Wide Leg Trousers With a Cream Sweater",
+        "text": "Navy pleated wide leg trousers with a cream fine-knit sweater half-tucked, tan loafers and gold hoops is the office uniform that never fails. Navy is softer than black in winter light, cream brightens your face, and the pleats give the trousers expensive movement. Add a structured tote and you are ready for meetings and lunch.",
+        "bullets": [
+          "Best for: office, meetings, every day.",
+          "Pieces: navy wide leg trousers, cream sweater, loafers.",
+          "Tip: half-tuck knits to show the pleated waist."
+        ],
+        "image": "images/wide-leg-trousers-01.jpg",
+        "caption": "Navy wide leg trousers cream sweater office outfit women."
+      },
+      {
+        "h": "2. Camel Wide Leg Trousers With a White Shirt",
+        "text": "A crisp white button-down shirt tucked into camel wide leg trousers with white sneakers looks expensive with zero effort. Camel trousers photograph beautifully, the white shirt gives structure, and sneakers keep long commute days comfortable. Roll the sleeves, add gold earrings and a black shoulder bag for contrast.",
+        "bullets": [
+          "Best for: hybrid office, commute days, city walks.",
+          "Pieces: white shirt, camel wide leg trousers, sneakers.",
+          "Tip: camel and white is a rich, clean pairing."
+        ],
+        "image": "images/wide-leg-trousers-02.jpg",
+        "caption": "White shirt camel wide leg trousers sneakers outfit women."
+      },
+      {
+        "h": "3. Black Wide Leg Trousers With a Burgundy Blouse",
+        "text": "A burgundy silk blouse tucked into black wide leg trousers with pointed black flats brings rich color to work without shouting. Burgundy flatters every skin tone, silk catches the light, and black trousers keep it grounded and professional. Wear it for client days and dinners straight after work.",
+        "bullets": [
+          "Best for: client days, dinners after work.",
+          "Pieces: burgundy silk blouse, black wide leg trousers, flats.",
+          "Tip: one rich color top replaces a whole suit."
+        ],
+        "image": "images/wide-leg-trousers-03.jpg",
+        "caption": "Burgundy blouse black wide leg trousers office outfit."
+      },
+      {
+        "h": "4. Grey Wide Leg Trousers With a Striped Shirt",
+        "text": "A blue striped button-down shirt with grey wide leg trousers and clean white sneakers is fresh European office dressing. Stripes add interest without color clashing, grey trousers soften the look, and sneakers suit creative offices and travel days. Half-tuck the shirt and carry a black tote for structure.",
+        "bullets": [
+          "Best for: creative offices, travel, casual Fridays.",
+          "Pieces: striped shirt, grey wide leg trousers, sneakers.",
+          "Tip: stripes make basics look intentional."
+        ],
+        "image": "images/wide-leg-trousers-04.jpg",
+        "caption": "Striped shirt grey wide leg trousers outfit for women."
+      },
+      {
+        "h": "5. Ivory Wide Leg Trousers With a Black Turtleneck",
+        "text": "A black turtleneck with ivory wide leg trousers, black ankle boots and gold earrings is sleek, slimming and endlessly repeatable. Black on top draws the eye up, ivory trousers look expensive in every light, and the wide leg balances hips beautifully. Add a long black coat on cold mornings.",
+        "bullets": [
+          "Best for: office, conferences, polished days.",
+          "Pieces: black turtleneck, ivory wide leg trousers, boots.",
+          "Tip: dark top, light trousers lengthens legs."
+        ],
+        "image": "images/wide-leg-trousers-05.jpg",
+        "caption": "Black turtleneck ivory wide leg trousers winter outfit."
+      },
+      {
+        "h": "6. Charcoal Trousers With a Navy Blazer and White Tee",
+        "text": "A navy blazer over a white tee with charcoal wide leg trousers and loafers is relaxed tailoring at its best. The blazer adds authority, the tee keeps it modern, and charcoal trousers hide a long day of wear. It is the outfit for presentations, interviews and any day you want quiet confidence.",
+        "bullets": [
+          "Best for: presentations, interviews, office days.",
+          "Pieces: navy blazer, white tee, charcoal trousers, loafers.",
+          "Tip: blazer plus tee is modern business casual."
+        ],
+        "image": "images/wide-leg-trousers-06.jpg",
+        "caption": "Navy blazer white tee charcoal wide leg trousers outfit."
+      },
+      {
+        "h": "7. Beige Wide Leg Trousers With a Chocolate Sweater",
+        "text": "A chocolate brown sweater with beige wide leg trousers, cream sneakers and a tan shoulder bag is cozy everyday dressing with a rich winter palette. Chocolate is one of the most-searched winter colors, beige trousers soften it, and the whole outfit works for errands, coffee and casual work days.",
+        "bullets": [
+          "Best for: errands, coffee, casual work days.",
+          "Pieces: chocolate sweater, beige wide leg trousers, sneakers.",
+          "Tip: chocolate and beige is the cozy rich pairing."
+        ],
+        "image": "images/wide-leg-trousers-07.jpg",
+        "caption": "Chocolate sweater beige wide leg trousers casual outfit."
+      },
+      {
+        "h": "8. Navy Trousers With an Ivory Tweed Jacket Over 40",
+        "text": "For women over 40, an ivory tweed jacket over a navy top with navy wide leg trousers and loafers is elegant office dressing with a French accent. Tweed texture looks expensive, ivory brightens the face, and wide leg trousers skim comfortably all day. Pearl or gold earrings complete a boardroom-to-lunch look.",
+        "bullets": [
+          "Best for: women over 40, boardroom, lunch.",
+          "Pieces: ivory tweed jacket, navy top, navy trousers.",
+          "Tip: textured jackets elevate plain trousers instantly."
+        ],
+        "image": "images/wide-leg-trousers-08.jpg",
+        "caption": "Ivory tweed jacket navy wide leg trousers outfit over 40."
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "category": "Gym Wear",
+    "title": "Workout Sets for Women This Year: 12 Cute Gym Sets to Copy for January Motivation",
+    "excerpt": "Workout sets for women: 12 cute gym sets to copy for January motivation, in bold red, purple and soft Pilates styles. Start now!",
+    "intro": "Workout sets are the motivation trick women across the USA, UK and Europe swear by every January: when the set is cute and already matched, getting dressed for the gym takes thirty seconds and skipping feels harder. Searches for winter gym outfits climb through December and peak in late January, so now is the moment to build your rotation. Bold red and purple sets, retro flare leggings, soft Pilates sets and rich burgundy and chocolate tones are the styles women are copying this year. Below are the workout sets to copy for strength days, Pilates, barre and early classes, with warm layers for cold trips to the gym and a supportive, elegant option for women over 40.",
+    "image": "images/workout-sets-01.jpg",
+    "date": "Dec 24, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Bold Red Matching Workout Set",
+        "text": "A bold red sports bra and high-waist leggings set with white sneakers is pure January motivation. Red is the statement gym color of the season, matching sets make you look put together instantly, and the energy of the color genuinely helps on dark mornings. Throw a black puffer jacket over it for the trip there.",
+        "bullets": [
+          "Best for: strength days, January motivation.",
+          "Pieces: red matching set, white sneakers, black puffer.",
+          "Tip: bold sets make skipping harder."
+        ],
+        "image": "images/workout-sets-01.jpg",
+        "caption": "Bold red matching workout set gym outfit for women."
+      },
+      {
+        "h": "2. Soft Purple Pilates Set With a Wrap Top",
+        "text": "A soft lavender-purple Pilates set with a ballet wrap top and grip socks is gentle, feminine and made for reformer days. Soft purple is the calm color women are choosing for low-impact training, the wrap top adds coverage for the studio, and matching tones keep it elegant. Perfect for Pilates, barre and stretching.",
+        "bullets": [
+          "Best for: Pilates, barre, stretching.",
+          "Pieces: purple Pilates set, wrap top, grip socks.",
+          "Tip: soft sets suit low-impact training days."
+        ],
+        "image": "images/workout-sets-02.jpg",
+        "caption": "Soft purple Pilates workout set wrap top women."
+      },
+      {
+        "h": "3. Retro Black Flare Leggings Set",
+        "text": "A black fitted tank with retro flare leggings and white sneakers brings seventies energy to the gym. Flare leggings balance hips, lengthen legs and move beautifully for dance cardio, yoga and walking workouts. Add a cropped zip jacket for warm-up and you have a set that works in and out of the studio.",
+        "bullets": [
+          "Best for: dance cardio, yoga, walking.",
+          "Pieces: black tank, flare leggings, cropped zip jacket.",
+          "Tip: flare hems lengthen your legs instantly."
+        ],
+        "image": "images/workout-sets-03.jpg",
+        "caption": "Black retro flare leggings workout set for women."
+      },
+      {
+        "h": "4. Burgundy Set With a Cropped Puffer",
+        "text": "A burgundy matching set under a cropped burgundy puffer jacket is the cutest cold-weather gym look this year. Burgundy flatters every skin tone, matching color looks intentional, and the cropped puffer keeps proportions balanced over high-waist leggings. White socks and sneakers finish the fresh contrast for coffee after class.",
+        "bullets": [
+          "Best for: cold mornings, gym to coffee.",
+          "Pieces: burgundy matching set, cropped puffer, sneakers.",
+          "Tip: matching layers look styled, not rushed."
+        ],
+        "image": "images/workout-sets-04.jpg",
+        "caption": "Burgundy workout set cropped puffer winter gym outfit."
+      },
+      {
+        "h": "5. Cream Soft Set With a Fleece Half-Zip",
+        "text": "A cream soft matching set layered with a cream fleece half-zip and beige sneakers is cozy gym-to-errands dressing. Cream brightens winter mornings, fleece traps warmth on the walk in, and the tonal palette looks expensive. Unzip halfway during warm-up, zip up for the trip home.",
+        "bullets": [
+          "Best for: early classes, errands after gym.",
+          "Pieces: cream matching set, fleece half-zip, beige sneakers.",
+          "Tip: tonal cream always looks expensive."
+        ],
+        "image": "images/workout-sets-05.jpg",
+        "caption": "Cream workout set fleece half zip gym outfit women."
+      },
+      {
+        "h": "6. Navy Zip Jacket Set With a Beanie",
+        "text": "A navy zip-front jacket with matching navy leggings, a grey beanie and white sneakers is sporty and polished for outdoor training. Navy is softer than black in winter light, the zip lets you control temperature, and the beanie keeps heat in where you lose it fastest. Ideal for runs and cold gym entrances.",
+        "bullets": [
+          "Best for: outdoor runs, cold mornings.",
+          "Pieces: navy zip set, grey beanie, white sneakers.",
+          "Tip: cover your head, keep your heat."
+        ],
+        "image": "images/workout-sets-06.jpg",
+        "caption": "Navy zip jacket workout set beanie winter outfit."
+      },
+      {
+        "h": "7. Soft Pink Set for January Motivation",
+        "text": "A soft pink matching set with a white cropped puffer jacket and white sneakers brightens the darkest January morning. Pink near your face gives a healthy glow, the white puffer reflects light, and the matching set keeps everything intentional. It is the set that makes winter training feel fun again.",
+        "bullets": [
+          "Best for: January motivation, Pilates, barre.",
+          "Pieces: pink matching set, white puffer, white sneakers.",
+          "Tip: bright sets fight winter workout slumps."
+        ],
+        "image": "images/workout-sets-07.jpg",
+        "caption": "Soft pink workout set white puffer gym outfit women."
+      },
+      {
+        "h": "8. Plum Supportive Set for Women Over 40",
+        "text": "For women over 40, a plum zip-front jacket with matching plum leggings and black sneakers is supportive, elegant and warm. The zip jacket gives coverage and structure, plum is rich without being harsh, and a full matching set looks intentional at any age. Add a smartwatch and you are ready for strength, walking or classes.",
+        "bullets": [
+          "Best for: women over 40, strength, walking.",
+          "Pieces: plum zip jacket set, black sneakers.",
+          "Tip: zip jackets add coverage and confidence."
+        ],
+        "image": "images/workout-sets-08.jpg",
+        "caption": "Plum supportive workout set women over 40 gym outfit."
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "category": "Fashion",
+    "title": "Taylor Swift Winter Date Night Outfits for Women This Year: 15 Romantic Looks to Copy",
+    "excerpt": "Taylor Swift winter date night outfits for women: 15 romantic looks to copy, from ice-blue dresses to burgundy satin. Dress up now!",
+    "intro": "Winter date night outfits are the looks women across the USA, UK and Europe search for when the plan is dinner, drinks or a theater night and the temperature says otherwise. The Taylor Swift style formula is romantic but wearable: a pretty dress or skirt, a long elegant coat, polished boots or heels, and a small bag. Ice-blue mini dresses with cream boucle coats, burgundy satin, black lace, winter white knits and emerald velvet are the combinations turning heads this season. Below are the Taylor Swift inspired winter date night outfits to copy this year, matched to your plan and the cold, with an elegant option for women over 40. Romantic, warm and never overdressed.",
+    "image": "images/date-night-01.jpg",
+    "date": "Dec 24, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Ice-Blue Mini Dress With a Long Cream Boucle Coat",
+        "text": "Taylor Swift style at its prettiest: an ice-blue mini dress under a long cream boucle coat with black ankle boots and a small bag. The pale blue glows against winter skin, the textured cream coat keeps you genuinely warm, and ankle boots make the mini walkable on cold city streets. It is romantic without trying too hard.",
+        "bullets": [
+          "Best for: dinner dates, city nights.",
+          "Pieces: ice-blue mini dress, cream boucle coat, ankle boots.",
+          "Tip: pale blue plus cream is winter romance."
+        ],
+        "image": "images/date-night-01.jpg",
+        "caption": "Ice blue mini dress cream boucle coat date night outfit."
+      },
+      {
+        "h": "2. Burgundy Satin Dress With a Long Black Coat",
+        "text": "A burgundy satin midi slip dress under a long black coat with heeled ankle boots is the most flattering date night look of the season. Burgundy suits every skin tone in restaurant light, satin moves beautifully, and the long coat solves cold evenings without hiding the dress. Add gold earrings and a small black bag.",
+        "bullets": [
+          "Best for: dinner dates, cold evenings.",
+          "Pieces: burgundy satin dress, long black coat, boots.",
+          "Tip: burgundy flatters every skin tone at night."
+        ],
+        "image": "images/date-night-02.jpg",
+        "caption": "Burgundy satin dress long black coat date night outfit."
+      },
+      {
+        "h": "3. Black Lace Dress With a Camel Coat",
+        "text": "A black lace midi dress with a camel long coat, black heels and gold earrings mixes romance with polish. Lace is one of the fastest-rising details this season, camel warms up the black, and the midi length is elegant sitting or standing. Perfect for theater nights, anniversaries and dressy dinners.",
+        "bullets": [
+          "Best for: theater, anniversaries, dressy dinners.",
+          "Pieces: black lace dress, camel coat, black heels.",
+          "Tip: camel coats soften black lace beautifully."
+        ],
+        "image": "images/date-night-03.jpg",
+        "caption": "Black lace dress camel coat winter date night outfit."
+      },
+      {
+        "h": "4. Winter White Knit Dress With Knee-High Boots",
+        "text": "A winter white knit midi dress with tan knee-high boots and a beige trench-style coat is soft, feminine and warm. The knit hugs gently without clinging, winter white brightens your face in evening light, and boots meeting the hem lengthen your legs. It suits dinner, drinks and a walk afterward.",
+        "bullets": [
+          "Best for: dinner, drinks, evening walks.",
+          "Pieces: white knit dress, knee-high boots, beige coat.",
+          "Tip: hem meeting boot tops lengthens legs."
+        ],
+        "image": "images/date-night-04.jpg",
+        "caption": "Winter white knit dress knee high boots date outfit."
+      },
+      {
+        "h": "5. Emerald Velvet Dress With Gold Heels",
+        "text": "An emerald green velvet wrap dress with gold strappy heels and a long black coat over your shoulders is a jewel-tone showstopper. The wrap waist flatters every body, emerald glows under warm restaurant light, and velvet makes the whole look feel luxurious. It is the dress that gets compliments all evening.",
+        "bullets": [
+          "Best for: special dinners, celebrations.",
+          "Pieces: emerald velvet dress, gold heels, black coat.",
+          "Tip: jewel velvet is made for evening light."
+        ],
+        "image": "images/date-night-05.jpg",
+        "caption": "Emerald velvet dress gold heels date night outfit women."
+      },
+      {
+        "h": "6. Plaid Skirt With a Cream Sweater and Loafers",
+        "text": "For a cozy daytime-to-evening date, a cream fitted sweater tucked into a plaid pleated midi skirt with loafers and a long navy coat is sweet and polished. Plaid brings European charm, the cream knit softens it, and loafers keep you comfortable for coffee, markets and a movie. Romantic in a relaxed way.",
+        "bullets": [
+          "Best for: coffee dates, markets, movies.",
+          "Pieces: cream sweater, plaid skirt, loafers, navy coat.",
+          "Tip: cozy dates reward sweet over dressy."
+        ],
+        "image": "images/date-night-06.jpg",
+        "caption": "Cream sweater plaid skirt loafers winter date outfit."
+      },
+      {
+        "h": "7. Red Midi Dress With a Black Coat",
+        "text": "A red midi dress with a long black coat, black heels and gold jewelry is classic date night confidence. Red is the color of romance for a reason, the midi length keeps it elegant, and the black coat grounds the look for cold streets. Choose a wrap or fit-and-flare shape you can sit, eat and laugh in comfortably.",
+        "bullets": [
+          "Best for: dinner dates, romantic evenings.",
+          "Pieces: red midi dress, black coat, black heels.",
+          "Tip: comfort lets confidence do the talking."
+        ],
+        "image": "images/date-night-07.jpg",
+        "caption": "Red midi dress black coat winter date night outfit."
+      },
+      {
+        "h": "8. Navy Midi Dress With Gold Earrings Over 40",
+        "text": "For women over 40, a navy midi dress with flutter sleeves, a long burgundy coat, gold earrings and black heels is timeless date night elegance. Navy is softer than black and flatters mature skin, the burgundy coat adds rich color, and the defined waist creates shape. Graceful, warm and completely confident.",
+        "bullets": [
+          "Best for: women over 40, dinner dates.",
+          "Pieces: navy midi dress, burgundy coat, gold earrings.",
+          "Tip: navy softens and brightens mature skin."
+        ],
+        "image": "images/date-night-08.jpg",
+        "caption": "Navy midi dress burgundy coat date outfit over 40."
       }
     ]
   }
