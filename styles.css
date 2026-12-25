@@ -346,4 +346,46 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline-color:var(--gol
 .read-more{color:var(--accent)}
 .art-body>p:first-of-type::first-letter{font-family:var(--font-head);font-size:3.2em;float:left;line-height:.85;padding:4px 10px 0 0;color:var(--accent)}
 footer,.site-footer{background:var(--accent-2);color:#EAF3ED}
+/* EMERALD-DOMINANT-V2-2026-12-25 demo emerald dominant */
+/* Demo look: deep emerald dominant, antique gold accents only, ivory base */
+:root{--accent:#0A6B4F;--accent-2:#04382A;--emerald:#07503B;--emerald-deep:#032E22}
+.topbar{background:linear-gradient(90deg,#032E22,#07503B 50%,#032E22);color:#E8CF9E;border-bottom:2px solid var(--gold);padding:10px 16px}
+.site-header{background:rgba(255,254,249,.98);border-bottom:3px double var(--gold)}
+.logo-text{color:#04382A;font-size:clamp(36px,6vw,58px)}
+.logo-text em{color:var(--gold-2);letter-spacing:.18em}
+.logo-mark{background:#04382A;border:2px solid var(--gold);color:#E8CF9E}
+.main-nav{border-top:1px solid var(--gold);border-bottom:2px solid #04382A}
+.main-nav a{color:#04382A}
+.main-nav a:hover,.main-nav a.active{color:#0A6B4F;border-bottom-color:var(--gold)}
+.menu-toggle{border:1.5px solid #04382A;color:#04382A;background:#fff}
+#searchInput{border:1.5px solid #9DBFA9;background:#EEF5F0;color:#04382A}
+#searchInput:focus{border-color:#0A6B4F;box-shadow:0 0 0 3px #DCEEE4}
+.banner-title,.section-head h2,.cat-section-head h2,.hero-text h2,.hero-mini h3,.card h3,.most-read h3,.related h2,.related li a,.newsletter h2,.article-wrap h1,.art-body h2,.modal-card h2{color:#04382A}
+.banner-eyebrow,.eyebrow,.pill{color:var(--gold-2)}
+.banner-eyebrow::before,.banner-eyebrow::after{color:#0A6B4F}
+.section-head h2::after{background:linear-gradient(90deg,#0A6B4F,var(--gold));height:3px;width:80px}
+.cat-section-head{border-bottom:3px double var(--gold)}
+.cat-section-head a,.read-more{color:#0A6B4F}
+.card:hover h3,.hero-mini:hover h3,.most-read a:hover h3,.related li a:hover{color:#0A6B4F}
+.hero-feature{border:2px solid #04382A;box-shadow:0 16px 44px rgba(4,56,42,.20)}
+.hero-text{background:linear-gradient(160deg,#EEF5F0,#FFFEF9)}
+.most-read a::before{color:var(--gold)}
+.read-time{background:#04382A;color:#E8CF9E}
+.btn{background:#04382A;border-color:#04382A;color:#F3EAD8}
+.btn:hover{background:#0A6B4F;border-color:#0A6B4F;color:#fff}
+.btn.ghost{background:transparent;color:#04382A;border-color:var(--gold)}
+.newsletter{background:linear-gradient(135deg,#E6F0E9,#F3EAD8);border:1.5px solid var(--gold)}
+.editor-note cite{color:#0A6B4F}
+.art-body h3{color:#0A6B4F}
+.art-body>p:first-of-type::first-letter{color:#0A6B4F}
+.related{background:linear-gradient(180deg,#EEF5F0,#EAF3ED);border:1px solid #CFE0D4}
+.related>p a,.art-more a{color:#0A6B4F}
+footer,.site-footer{background:linear-gradient(180deg,#07503B,#032E22);color:#EAF3ED;border-top:3px double var(--gold)}
+.site-footer h3{color:#E8CF9E}
+.site-footer a{color:#EAF3ED}
+.site-footer a:hover{color:#E8CF9E}
+.site-footer .logo-text{color:#F3EAD8}
+.site-footer .logo-text em{color:#E8CF9E}
+.footer-bottom{color:#B9D2C2;border-top:1px solid rgba(232,207,158,.35)}
+@media (max-width:640px){.logo-text{font-size:34px}.banner-title{font-size:33px}.topbar{font-size:10px}}
 
