@@ -1,11 +1,11 @@
 /* Aurelia Luxe — Light Editorial Theme (Vogue/Elle/Glamour-inspired patterns) */
 :root{
-  --bg:#FFFCF8; --band:#FBF1EA; --surface:#FFFFFF; --surface-2:#F8ECE4;
-  --text:#2A1C1E; --text-2:#554147; --muted:#7A5F64;
-  --accent:#7A1E2B; --accent-2:#5E1220; --accent-soft:#F6E1DC; --blush:#F9E7E1;
+  --bg:#FFFEF9; --band:#EEF5F0; --surface:#FFFFFF; --surface-2:#E6F0E9;
+  --text:#12211B; --text-2:#33473E; --muted:#5F7568;
+  --accent:#0B5D43; --accent-2:#063D2C; --accent-soft:#DCEEE4; --blush:#EAF3ED;
   --gold:#B08D4C; --gold-2:#8C6D2F; --gold-soft:#F3EAD8;
-  --navy:#5E1220; --border:#EAD3C8; --hairline:#F0DFD4;
-  --shadow:0 6px 24px rgba(94,18,32,.08); --radius:14px;
+  --navy:#063D2C; --border:#CFE0D4; --hairline:#E1ECE3;
+  --shadow:0 6px 24px rgba(6,61,44,.10); --radius:14px;
   --font-head:'Playfair Display',Georgia,'Times New Roman',serif;
   --font-body:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
 }
@@ -64,10 +64,10 @@ button{font-family:var(--font-body);cursor:pointer}
 .cat-card{position:relative;border-radius:var(--radius);overflow:hidden;min-height:200px;display:flex;align-items:flex-end;color:#fff;box-shadow:var(--shadow);border:none;padding:0;text-align:left}
 .cat-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .6s ease}
 .cat-card:hover img{transform:scale(1.06)}
-.cat-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(62,10,20,.80))}
+.cat-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(4,43,31,.82))}
 .cat-card .cat-info{position:relative;z-index:2;padding:18px}
 .cat-card h3{font-size:22px;color:#fff}
-.cat-card p{color:#F9EDE6;font-size:13.5px;margin:0}
+.cat-card p{color:#EAF3ED;font-size:13.5px;margin:0}
 .cat-count{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#E8CF9E;font-weight:700}
 
 /* Article cards — light, editorial, full image never cropped */
@@ -128,7 +128,7 @@ button{font-family:var(--font-body);cursor:pointer}
 .art-hero-img{width:auto;max-width:100%;max-height:82vh;margin:24px auto 8px;border-radius:var(--radius);object-fit:contain;background:var(--surface-2)}
 .art-body h2{font-size:28px;margin:38px 0 12px}
 .art-body h3{font-size:21px;margin:24px 0 8px}
-.art-body p{font-size:17.5px;color:#332227;line-height:1.8}
+.art-body p{font-size:17.5px;color:#1C2E26;line-height:1.8}
 .art-body .lead p,.art-body p.lead{font-size:19px;color:var(--text-2)}
 .art-body ul{margin:0 0 16px;padding-left:22px}
 .art-body li{margin-bottom:8px;font-size:17px}
@@ -154,7 +154,7 @@ button{font-family:var(--font-body);cursor:pointer}
 
 /* Modal */
 .modal[hidden]{display:none}
-.modal{position:fixed;inset:0;background:rgba(62,10,20,.5);display:flex;align-items:flex-start;justify-content:center;z-index:100;padding:40px 16px;overflow:auto}
+.modal{position:fixed;inset:0;background:rgba(4,43,31,.5);display:flex;align-items:flex-start;justify-content:center;z-index:100;padding:40px 16px;overflow:auto}
 .modal-card{background:#fff;border-radius:var(--radius);max-width:760px;width:100%;padding:36px;position:relative;box-shadow:0 30px 60px rgba(0,0,0,.18)}
 .modal-close{position:absolute;top:14px;right:14px;border:1px solid var(--border);background:#fff;border-radius:50%;width:36px;height:36px;font-size:15px}
 .modal-card h2{font-size:30px}
@@ -199,7 +199,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 
 /* RESPONSIVE-UPGRADE-2026-12-21 */
 /* ===== Responsive upgrade: laptop / tablet / mobile official editorial ===== */
-body{background:linear-gradient(180deg,#FBF1EA 0,#FFFCF8 420px)}
+body{background:linear-gradient(180deg,#EEF5F0 0,#FFFEF9 420px)}
 .section,.hero,.header-inner,.footer-inner{max-width:1320px}
 .section{padding-left:32px;padding-right:32px}
 .hero{padding-left:32px;padding-right:32px}
@@ -298,7 +298,7 @@ body{background:linear-gradient(180deg,#FBF1EA 0,#FFFCF8 420px)}
 .cat-section-head{border-bottom:2px solid var(--accent)}
 .cat-section-head h2{color:var(--accent-2)}
 .cat-section-head a{color:var(--accent)}
-.cat-count{color:#EFC9A8}
+.cat-count{color:#E8CF9E}
 .card-img-wrap{background:linear-gradient(180deg,var(--surface-2),var(--accent-soft))}
 .card:hover h3,.hero-mini:hover h3,.most-read a:hover h3,.related li a:hover{color:var(--accent)}
 .read-time{background:var(--accent-soft);color:var(--accent-2)}
@@ -324,3 +324,26 @@ body{background:linear-gradient(180deg,#FBF1EA 0,#FFFCF8 420px)}
 .site-footer a:hover{color:var(--accent)}
 a:focus-visible,button:focus-visible,input:focus-visible{outline-color:var(--gold)}
 ::selection{background:var(--accent-soft);color:var(--accent-2)}
+/* EMERALD-MAGAZINE-2026-12-25 emerald + antique gold on ivory */
+/* Royal magazine touches */
+.topbar{background:linear-gradient(90deg,var(--accent-2),var(--accent),var(--accent-2));color:#F3EAD8}
+.site-header{border-bottom:3px double var(--gold)}
+.logo-text{font-size:clamp(38px,6vw,58px);letter-spacing:.02em;color:var(--accent-2)}
+.logo-text em{color:var(--gold-2)}
+.logo-mark{border-color:var(--gold);color:var(--accent);background:var(--blush)}
+.main-nav{border-top:1px solid var(--gold);border-bottom:1px solid var(--hairline)}
+.main-nav a:hover,.main-nav a.active{color:var(--accent);border-bottom-color:var(--gold)}
+.banner-title{font-size:clamp(36px,5.5vw,62px);color:var(--accent-2)}
+.section-head h2{color:var(--accent-2)}
+.section-head h2::after{background:linear-gradient(90deg,var(--accent),var(--gold));height:3px;width:72px}
+.cat-section-head{border-bottom:3px double var(--gold)}
+.cat-section-head h2{color:var(--accent-2)}
+.hero-feature{border:1px solid var(--gold);box-shadow:0 14px 40px rgba(6,61,44,.14)}
+.hero-text h2{color:var(--accent-2)}
+.card h3{color:var(--text)}
+.card:hover h3{color:var(--accent)}
+.pill,.eyebrow,.banner-eyebrow{color:var(--accent)}
+.read-more{color:var(--accent)}
+.art-body>p:first-of-type::first-letter{font-family:var(--font-head);font-size:3.2em;float:left;line-height:.85;padding:4px 10px 0 0;color:var(--accent)}
+footer,.site-footer{background:var(--accent-2);color:#EAF3ED}
+
