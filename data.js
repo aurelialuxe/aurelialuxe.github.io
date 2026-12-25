@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (97 articles, 5 per category).
+/* Aurelia Luxe — article data (99 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -9373,6 +9373,206 @@ window.ARTICLES = [
         ],
         "image": "images/cobalt-blue-08.jpg",
         "caption": "Cobalt blue midi dress navy coat outfit over 40."
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "category": "Fashion",
+    "title": "Valentine's Nails for Women This Year: 15 Almond Pink and Red Designs to Copy",
+    "excerpt": "Valentine's nails for women: 15 almond pink and red designs to copy, from micro hearts to chrome, burgundy velvet and lace.",
+    "intro": "Valentine's nails are the biggest Valentine search women make, because a romantic manicure finishes every date night, Galentine brunch and office-to-dinner outfit. Almond pink nails with tiny red hearts, red French tips, milky pink chrome, burgundy velvet, pink and red ombre, nude micro hearts, chocolate brown with pink hearts and lace detail are the designs women across the USA and Europe are saving now. Below are the Valentine's nails to copy this year, with shapes for short natural nails and medium almond lengths, plus an elegant option for women over 40. Book early, salons fill fast before February.",
+    "image": "images/valentine-nails-01.jpg",
+    "date": "Dec 25, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Almond Pink Valentine Nails With Tiny Red Hearts",
+        "text": "Almond pink Valentine nails with tiny red hearts are the most saved romantic manicure because the soft pink base suits every skin tone and the micro hearts read sweet, not costume. Almond shape lengthens fingers, glossy top coat keeps the pink fresh for date night photos, and one accent heart per hand is enough. Ask your nail tech for a milky pink base and hand-painted micro hearts.",
+        "bullets": [
+          "Best for: date night, Galentine brunch.",
+          "Shape: almond, medium length.",
+          "Tip: micro hearts look grown-up and chic."
+        ],
+        "image": "images/valentine-nails-01.jpg",
+        "caption": "Almond pink Valentine nails tiny red hearts women."
+      },
+      {
+        "h": "2. Red French Tip Valentine Nails",
+        "text": "Red French tip Valentine nails swap white tips for cherry red and add one tiny heart at the cuticle. The nude base keeps them office-friendly, the red tip photographs beautifully with a red dress or lip, and short almond or squoval shapes both work. It is the classic French manicure with a romantic twist.",
+        "bullets": [
+          "Best for: office to dinner.",
+          "Shape: short almond or squoval.",
+          "Tip: cherry red tips suit every skin tone."
+        ],
+        "image": "images/valentine-nails-02.jpg",
+        "caption": "Red French tip Valentine nails heart accent."
+      },
+      {
+        "h": "3. Milky Pink Chrome Valentine Nails",
+        "text": "Milky pink chrome Valentine nails give a glazed, expensive shine that pairs with pink, red and burgundy outfits alike. Chrome powder over a sheer pink base catches candlelight, hides regrowth longer than solid color, and looks clean in close-up photos. Add one tiny pearl or heart gem for detail.",
+        "bullets": [
+          "Best for: dinners, photos, soft glam.",
+          "Shape: almond, medium.",
+          "Tip: chrome over milky pink looks expensive."
+        ],
+        "image": "images/valentine-nails-03.jpg",
+        "caption": "Milky pink chrome Valentine nails glazed shine."
+      },
+      {
+        "h": "4. Burgundy Velvet Valentine Nails With Gold",
+        "text": "Burgundy velvet Valentine nails with fine gold accents are the dark romantic choice for evening dates. Velvet cat-eye polish shifts in the light, burgundy flatters warm and cool skin, and thin gold lines or dots add jewelry-like detail without glitter overload. Pair with gold hoops and a burgundy or black dress.",
+        "bullets": [
+          "Best for: evening dates, dinners.",
+          "Shape: almond or coffin, medium.",
+          "Tip: gold accents warm up burgundy polish."
+        ],
+        "image": "images/valentine-nails-04.jpg",
+        "caption": "Burgundy velvet Valentine nails gold accents."
+      },
+      {
+        "h": "5. Pink and Red Ombre Almond Nails",
+        "text": "Pink and red ombre almond nails blend blush at the cuticle into cherry red at the tip for a soft romantic gradient. Ombre hides growth, the almond shape keeps it elegant, and the two Valentine colors together match almost any outfit. A glossy finish makes the blend look seamless.",
+        "bullets": [
+          "Best for: date night, parties.",
+          "Shape: almond, medium-long.",
+          "Tip: blend pink into red for softness."
+        ],
+        "image": "images/valentine-nails-05.jpg",
+        "caption": "Pink red ombre almond Valentine nails."
+      },
+      {
+        "h": "6. Nude Valentine Nails With Micro Heart Art",
+        "text": "Nude Valentine nails with micro heart art are for women who want romance without bright color. A sheer nude base, one tiny red or pink heart per nail, and a glossy finish look polished at work and sweet at dinner. Short natural shapes keep them practical for everyday life.",
+        "bullets": [
+          "Best for: office, everyday, minimal style.",
+          "Shape: short natural or squoval.",
+          "Tip: one micro heart per nail is enough."
+        ],
+        "image": "images/valentine-nails-06.jpg",
+        "caption": "Nude Valentine nails micro heart art minimal."
+      },
+      {
+        "h": "7. Chocolate Brown Valentine Nails With Pink Hearts",
+        "text": "Chocolate brown Valentine nails with soft pink hearts are the unexpected color pairing women are saving this season. Chocolate looks rich like burgundy but softer, pink hearts keep it romantic, and the combination suits gold jewelry and camel or cream outfits. It is Valentine style beyond red.",
+        "bullets": [
+          "Best for: trendy dates, daytime plans.",
+          "Shape: almond, medium.",
+          "Tip: chocolate plus pink is the new romantic pair."
+        ],
+        "image": "images/valentine-nails-07.jpg",
+        "caption": "Chocolate brown Valentine nails pink hearts."
+      },
+      {
+        "h": "8. Lace Detail Pink Valentine Nails Over 40",
+        "text": "For women over 40, soft pink Valentine nails with delicate white lace detail on two accent nails look elegant and feminine. Lace art over a blush base reads romantic without glitter, almond shape flatters mature hands, and a glossy finish keeps nails looking healthy and polished for lunch or dinner.",
+        "bullets": [
+          "Best for: women over 40, lunch to dinner.",
+          "Shape: almond, medium.",
+          "Tip: lace accents on two nails only."
+        ],
+        "image": "images/valentine-nails-08.jpg",
+        "caption": "Pink lace detail Valentine nails women over 40."
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "category": "Fashion",
+    "title": "Valentine's Gifts for Boyfriend This Year: 15 Ideas He Will Actually Love",
+    "excerpt": "Valentine's gifts for boyfriend: 15 ideas he will actually love, from watches and cologne to experiences and gift baskets.",
+    "intro": "Valentine's gifts for a boyfriend are searched early because the best gifts need planning, personalization or reservations. Women across the USA and Europe look for gifts he will actually use: a classic watch, cologne gift set, leather wallet with a hidden note, cozy sweater, wireless earbuds, gourmet chocolate and coffee basket, engraved bracelet, or a date night experience he chooses. Below are the Valentine's gift ideas for him to copy this year, for every budget, from affordable thoughtful gifts to premium keepsakes. Add a handwritten card, it is the part he keeps.",
+    "image": "images/valentine-gifts-boyfriend-01.jpg",
+    "date": "Dec 25, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. A Classic Watch He Will Wear Every Day",
+        "text": "A classic watch with a clean dial and metal or leather strap is the Valentine gift for a boyfriend that never misses, because he will actually wear it daily. Choose navy, black or silver faces that match his wardrobe, present it in a gift box with a red ribbon and a handwritten note, and it feels personal without guessing his size.",
+        "bullets": [
+          "Best for: boyfriends who love timeless style.",
+          "Budget: mid to premium.",
+          "Tip: navy and silver faces match everything."
+        ],
+        "image": "images/valentine-gifts-boyfriend-01.jpg",
+        "caption": "Valentine gift for boyfriend classic watch gift box."
+      },
+      {
+        "h": "2. Cologne Gift Set in His Favorite Scent Family",
+        "text": "A cologne gift set is one of the most searched Valentine gifts for him, especially fresh citrus, woody or warm spicy scents. If you know a fragrance he already wears, buy the set with travel spray and shower gel. If not, choose a discovery set so he can pick his favorite together with you.",
+        "bullets": [
+          "Best for: fragrance lovers.",
+          "Budget: flexible.",
+          "Tip: discovery sets remove the guessing."
+        ],
+        "image": "images/valentine-gifts-boyfriend-02.jpg",
+        "caption": "Valentine cologne gift set for boyfriend."
+      },
+      {
+        "h": "3. Leather Wallet With a Hidden Love Note",
+        "text": "A slim leather wallet in black or brown is practical, handsome and easy to personalize with a hidden love note inside the card slot. Men rarely replace worn wallets themselves, so a quality upgrade feels thoughtful. Add a photo of you two in one slot for the romantic detail he will find later.",
+        "bullets": [
+          "Best for: practical boyfriends.",
+          "Budget: affordable to mid.",
+          "Tip: hide a note inside for surprise."
+        ],
+        "image": "images/valentine-gifts-boyfriend-03.jpg",
+        "caption": "Leather wallet Valentine gift boyfriend love note."
+      },
+      {
+        "h": "4. Cozy Sweater in His Best Color",
+        "text": "A cozy crewneck or quarter-zip sweater in navy, charcoal, burgundy or cream is a Valentine gift he will reach for all winter. Choose soft knit that is not itchy, his usual size, and fold it with a card on top. It photographs beautifully for matching couple photos too.",
+        "bullets": [
+          "Best for: cozy, stylish boyfriends.",
+          "Budget: affordable to mid.",
+          "Tip: navy and charcoal suit almost everyone."
+        ],
+        "image": "images/valentine-gifts-boyfriend-04.jpg",
+        "caption": "Cozy sweater Valentine gift for boyfriend."
+      },
+      {
+        "h": "5. Wireless Earbuds for Gym and Commute",
+        "text": "Wireless earbuds are the tech Valentine gift boyfriends actually ask for, for gym sessions, commutes and calls. Look for long battery life, a charging case and water resistance. Wrap the box with a note saying your playlist is inside, and add a shared playlist link for a personal touch.",
+        "bullets": [
+          "Best for: gym and music lovers.",
+          "Budget: mid.",
+          "Tip: add a shared playlist for romance."
+        ],
+        "image": "images/valentine-gifts-boyfriend-05.jpg",
+        "caption": "Wireless earbuds Valentine gift for boyfriend."
+      },
+      {
+        "h": "6. Gourmet Chocolate and Coffee Gift Basket",
+        "text": "A gourmet gift basket with chocolates, coffee, snacks he loves and a card is the easiest Valentine gift for a boyfriend who says he wants nothing. Build it around his favorites, add a small framed photo, and it becomes personal. Perfect when you are celebrating at home.",
+        "bullets": [
+          "Best for: foodie boyfriends, home dates.",
+          "Budget: flexible.",
+          "Tip: build around his favorite snacks."
+        ],
+        "image": "images/valentine-gifts-boyfriend-06.jpg",
+        "caption": "Chocolate coffee gift basket Valentine boyfriend."
+      },
+      {
+        "h": "7. Engraved Bracelet With Your Initials",
+        "text": "An engraved bracelet with your initials or a meaningful date is a romantic Valentine gift he can wear daily without it looking like costume jewelry. Matte black, silver or leather styles suit most men. Keep the engraving short and private, on the inside where only he knows.",
+        "bullets": [
+          "Best for: sentimental boyfriends.",
+          "Budget: affordable to mid.",
+          "Tip: engrave inside for a private message."
+        ],
+        "image": "images/valentine-gifts-boyfriend-07.jpg",
+        "caption": "Engraved bracelet Valentine gift for boyfriend."
+      },
+      {
+        "h": "8. A Date Night Experience He Chooses",
+        "text": "An experience gift, dinner reservation, concert tickets, cooking class or weekend getaway envelope with roses, often beats another object. Put the plan in a card with two or three date options so he chooses, and the anticipation becomes part of the gift. Memories outlast things.",
+        "bullets": [
+          "Best for: boyfriends who value time together.",
+          "Budget: flexible.",
+          "Tip: give date options, not one fixed day."
+        ],
+        "image": "images/valentine-gifts-boyfriend-08.jpg",
+        "caption": "Date night experience Valentine gift boyfriend roses."
       }
     ]
   }
