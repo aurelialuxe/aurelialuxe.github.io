@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (93 articles, 5 per category).
+/* Aurelia Luxe — article data (97 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -8973,6 +8973,406 @@ window.ARTICLES = [
         ],
         "image": "images/date-night-08.jpg",
         "caption": "Navy midi dress burgundy coat date outfit over 40."
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "category": "Fashion",
+    "title": "Silk Skirt Outfits for Women This Year: 15 Chic Looks to Copy That Look Expensive",
+    "excerpt": "Silk skirt outfits for women: 15 chic looks to copy that look expensive, with knits, blazers and boots for day and evening.",
+    "intro": "Silk skirt outfits are the quiet-luxury formula women across the USA, UK and Europe are wearing on repeat, because one flowing midi skirt makes knitwear, blazers and even a plain white shirt look expensive. Searches for silk skirts have surged as women swap stiff trousers for movement, shine and comfort that works from morning coffee to dinner. Champagne, black, ivory, emerald, burgundy and chocolate silk pair beautifully with cream knits, navy blazers, long coats and boots in cold weather. Below are the silk skirt outfits to copy this year for daytime, office and evenings, with warm layering for New York, London and European winters, plus an elegant option for women over 40. Copy these looks if you want to look expensive without a designer budget.",
+    "image": "images/silk-skirt-01.jpg",
+    "date": "Dec 25, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Champagne Silk Skirt With a Cream Knit Sweater",
+        "text": "A champagne silk midi skirt with a cream fitted knit sweater and tan ankle boots is the daytime silk skirt outfit that started the trend. The tonal palette looks expensive in every light, the knit balances the shine of the skirt, and ankle boots make it walkable for city days. Add a small tan bag and gold hoops for a polished finish.",
+        "bullets": [
+          "Best for: daytime, lunch, city walks.",
+          "Pieces: champagne silk skirt, cream knit, ankle boots.",
+          "Tip: tonal cream and champagne always looks expensive."
+        ],
+        "image": "images/silk-skirt-01.jpg",
+        "caption": "Champagne silk midi skirt cream knit sweater outfit women."
+      },
+      {
+        "h": "2. Black Silk Skirt With a Burgundy Sweater and Boots",
+        "text": "A black silk midi skirt with a burgundy sweater and black knee-high boots is rich, warm and endlessly repeatable in winter. Burgundy flatters every skin tone, black silk moves beautifully as you walk, and boots meeting the hem lengthen your legs. Wear it for dinners, office days and evenings when jeans feel too casual.",
+        "bullets": [
+          "Best for: dinners, office, winter evenings.",
+          "Pieces: black silk skirt, burgundy sweater, knee-high boots.",
+          "Tip: hem meeting boot tops lengthens legs."
+        ],
+        "image": "images/silk-skirt-02.jpg",
+        "caption": "Black silk skirt burgundy sweater knee high boots outfit."
+      },
+      {
+        "h": "3. Ivory Silk Skirt With a Navy Blazer for the Office",
+        "text": "An ivory silk midi skirt with a navy blazer, white top and loafers brings quiet luxury to the office. The blazer adds structure over the fluid skirt, navy and ivory is a timeless European pairing, and loafers keep long days comfortable. Carry a structured tote and you are ready for meetings and lunch.",
+        "bullets": [
+          "Best for: office, meetings, polished days.",
+          "Pieces: ivory silk skirt, navy blazer, loafers.",
+          "Tip: structured blazers balance fluid silk skirts."
+        ],
+        "image": "images/silk-skirt-03.jpg",
+        "caption": "Ivory silk skirt navy blazer office outfit for women."
+      },
+      {
+        "h": "4. Emerald Silk Skirt With a Black Turtleneck",
+        "text": "An emerald green silk midi skirt with a black turtleneck and gold heels is a jewel-tone evening look that photographs beautifully. Emerald suits all skin tones, the black top keeps the color as the hero, and gold heels warm up the whole outfit. Add a long black coat on cold nights.",
+        "bullets": [
+          "Best for: evenings, dinners, celebrations.",
+          "Pieces: emerald silk skirt, black turtleneck, gold heels.",
+          "Tip: one jewel color, everything else black."
+        ],
+        "image": "images/silk-skirt-04.jpg",
+        "caption": "Emerald silk midi skirt black turtleneck evening outfit."
+      },
+      {
+        "h": "5. Burgundy Silk Skirt With a Long Camel Coat",
+        "text": "A burgundy silk midi skirt under a long camel coat with a cream knit and ankle boots is the coziest expensive-looking winter combination. Burgundy and camel glow together, the long coat keeps silk warm on freezing streets, and the cream knit brightens your face. Perfect for winter lunches and city days.",
+        "bullets": [
+          "Best for: winter lunch, city days, cold streets.",
+          "Pieces: burgundy silk skirt, camel coat, cream knit.",
+          "Tip: long coats make silk skirts winter-ready."
+        ],
+        "image": "images/silk-skirt-05.jpg",
+        "caption": "Burgundy silk skirt long camel coat winter outfit women."
+      },
+      {
+        "h": "6. Chocolate Silk Skirt With a White Shirt and Sneakers",
+        "text": "A chocolate brown silk midi skirt with a crisp white shirt half-tucked and white sneakers is fresh daytime dressing with zero effort. Chocolate is one of the most-searched winter colors, the white shirt gives structure, and sneakers keep errands and coffee runs comfortable. Roll the sleeves and add gold earrings.",
+        "bullets": [
+          "Best for: errands, coffee, casual days.",
+          "Pieces: chocolate silk skirt, white shirt, sneakers.",
+          "Tip: half-tuck shirts to show the silk waistband."
+        ],
+        "image": "images/silk-skirt-06.jpg",
+        "caption": "Chocolate silk skirt white shirt sneakers outfit women."
+      },
+      {
+        "h": "7. Silver Silk Skirt With a Black Blazer for Dinner",
+        "text": "A silver grey silk midi skirt with a black blazer, black top and ankle boots is sleek dinner dressing that catches candlelight beautifully. Silver silk looks like liquid metal, the blazer adds polish, and boots keep it grounded for winter evenings. Gold or silver jewelry both work, so wear your favorites.",
+        "bullets": [
+          "Best for: dinners, theater, dressy evenings.",
+          "Pieces: silver silk skirt, black blazer, ankle boots.",
+          "Tip: metallic silk replaces sequins elegantly."
+        ],
+        "image": "images/silk-skirt-07.jpg",
+        "caption": "Silver silk skirt black blazer dinner outfit for women."
+      },
+      {
+        "h": "8. Navy Silk Skirt With an Ivory Knit Over 40",
+        "text": "For women over 40, a navy silk midi skirt with an ivory fine-knit sweater under a long burgundy coat is timeless elegance. Navy silk skims comfortably without clinging, ivory brightens mature skin, and the burgundy coat adds rich color near your face. Ankle boots and a structured bag complete a lunch-to-dinner look.",
+        "bullets": [
+          "Best for: women over 40, lunch to dinner.",
+          "Pieces: navy silk skirt, ivory knit, burgundy coat.",
+          "Tip: rich coat colors lift silk skirts instantly."
+        ],
+        "image": "images/silk-skirt-08.jpg",
+        "caption": "Navy silk skirt ivory knit burgundy coat outfit over 40."
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "category": "Fashion",
+    "title": "Brown Jeans Outfits for Women This Year: 15 Everyday Looks to Copy and Look Younger",
+    "excerpt": "Brown jeans outfits for women: 15 everyday looks to copy and look younger, with barrel-leg, wide-leg and denim skirt styles.",
+    "intro": "Brown jeans are the denim update women in the USA, UK and Europe are reaching for instead of basic blue, because chocolate, tan and caramel denim makes everyday outfits look warmer, richer and younger. Breakout brown denim, barrel-leg shapes and denim skirts are all climbing in searches as women build daily-routine wardrobes around pieces that go with cream knits, white shirts, burgundy blouses and camel coats. Below are the brown jeans outfits to copy this year for errands, office-casual days, coffee and evenings, with cold-weather layering and an elegant option for women over 40. One pair of brown jeans, styled eight ways, can refresh your whole week.",
+    "image": "images/brown-jeans-01.jpg",
+    "date": "Dec 25, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Chocolate Barrel-Leg Jeans With a Cream Sweater",
+        "text": "Chocolate brown barrel-leg jeans with a cream sweater half-tucked and white sneakers is the everyday outfit of the season. The barrel shape gives room through the leg and a modern silhouette, cream brightens your face, and sneakers keep busy days comfortable. Add gold hoops and a tan shoulder bag for polish.",
+        "bullets": [
+          "Best for: everyday, errands, coffee.",
+          "Pieces: chocolate barrel-leg jeans, cream sweater, sneakers.",
+          "Tip: half-tuck knits to show the waist."
+        ],
+        "image": "images/brown-jeans-01.jpg",
+        "caption": "Chocolate barrel leg brown jeans cream sweater outfit."
+      },
+      {
+        "h": "2. Tan Wide-Leg Brown Jeans With a White Shirt",
+        "text": "A crisp white button-down shirt tucked into tan wide-leg brown jeans with loafers looks expensive with zero effort. Tan denim photographs beautifully, the white shirt gives structure for office-casual days, and loafers keep the look smart. Roll the sleeves and add a black shoulder bag for contrast.",
+        "bullets": [
+          "Best for: office casual, hybrid work, lunch.",
+          "Pieces: white shirt, tan wide-leg jeans, loafers.",
+          "Tip: tan denim plus white is a rich pairing."
+        ],
+        "image": "images/brown-jeans-02.jpg",
+        "caption": "White shirt tan wide leg brown jeans loafers outfit."
+      },
+      {
+        "h": "3. Dark Brown Straight Jeans With a Burgundy Blouse",
+        "text": "A burgundy silk blouse tucked into dark brown straight jeans with pointed flats brings rich color to everyday dressing. Burgundy and chocolate are a luxurious winter pairing, straight jeans skim hips and thighs, and flats keep it walkable. Wear it for client days and dinners straight after work.",
+        "bullets": [
+          "Best for: client days, dinners, polished days.",
+          "Pieces: burgundy blouse, dark brown jeans, pointed flats.",
+          "Tip: burgundy and chocolate glow together."
+        ],
+        "image": "images/brown-jeans-03.jpg",
+        "caption": "Burgundy blouse dark brown jeans outfit for women."
+      },
+      {
+        "h": "4. Caramel Brown Jeans With a Striped Shirt",
+        "text": "A blue striped button-down shirt with light caramel brown jeans and white sneakers is fresh European everyday dressing. Stripes add interest without clashing, caramel denim softens the look, and sneakers suit travel and casual Fridays. Half-tuck the shirt and carry a structured tote.",
+        "bullets": [
+          "Best for: casual Fridays, travel, city walks.",
+          "Pieces: striped shirt, caramel jeans, white sneakers.",
+          "Tip: stripes make basics look intentional."
+        ],
+        "image": "images/brown-jeans-04.jpg",
+        "caption": "Striped shirt caramel brown jeans sneakers outfit women."
+      },
+      {
+        "h": "5. Brown Jeans With a Black Turtleneck and Blazer",
+        "text": "A black turtleneck and black blazer with dark brown jeans and ankle boots is sleek, slimming and endlessly repeatable. Black on top draws the eye up, brown denim warms the palette so it never looks harsh, and the blazer adds authority for meetings and evenings.",
+        "bullets": [
+          "Best for: meetings, evenings, polished days.",
+          "Pieces: black turtleneck, black blazer, brown jeans.",
+          "Tip: brown denim softens all-black outfits."
+        ],
+        "image": "images/brown-jeans-05.jpg",
+        "caption": "Black turtleneck blazer brown jeans winter outfit women."
+      },
+      {
+        "h": "6. Brown Denim Midi Skirt With a Cream Knit",
+        "text": "The denim skirt cousin of brown jeans: a brown denim midi skirt with a cream knit sweater and knee-high boots is cozy and feminine for winter days. The midi length keeps legs warm, cream brightens the brown, and boots meeting the hem lengthen your legs for lunch and city walks.",
+        "bullets": [
+          "Best for: lunch, city walks, weekend days.",
+          "Pieces: brown denim skirt, cream knit, knee-high boots.",
+          "Tip: denim skirts are the skirt version of jeans."
+        ],
+        "image": "images/brown-jeans-06.jpg",
+        "caption": "Brown denim midi skirt cream knit boots outfit women."
+      },
+      {
+        "h": "7. Brown Jeans With a Camel Coat and Turtleneck",
+        "text": "Brown jeans with a cream turtleneck under a long camel coat and loafers is tonal winter dressing at its richest. Camel and chocolate layers look expensive in every light, the long coat keeps you warm, and loafers keep it smart for office and errands alike.",
+        "bullets": [
+          "Best for: winter office, errands, cold days.",
+          "Pieces: brown jeans, cream turtleneck, camel coat.",
+          "Tip: tonal browns always look expensive."
+        ],
+        "image": "images/brown-jeans-07.jpg",
+        "caption": "Brown jeans camel coat cream turtleneck winter outfit."
+      },
+      {
+        "h": "8. Dark Brown Jeans With an Ivory Tweed Jacket Over 40",
+        "text": "For women over 40, dark brown straight jeans with an ivory tweed jacket over a navy top and loafers is elegant everyday dressing with a French accent. Tweed texture looks expensive, ivory brightens the face, and straight brown jeans skim comfortably all day. Gold earrings complete the look.",
+        "bullets": [
+          "Best for: women over 40, lunch, office casual.",
+          "Pieces: brown jeans, ivory tweed jacket, loafers.",
+          "Tip: textured jackets elevate plain denim instantly."
+        ],
+        "image": "images/brown-jeans-08.jpg",
+        "caption": "Dark brown jeans ivory tweed jacket outfit over 40."
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "category": "Fashion",
+    "title": "Mock Neck Sweater Outfits for Women This Year: 15 Office and Everyday Looks to Copy",
+    "excerpt": "Mock neck sweater outfits for women: 15 office and everyday looks to copy, with trousers, skirts, jeans and leather pants.",
+    "intro": "Mock neck sweaters are the layering hero women across the USA, UK and Europe are wearing under coats and blazers, because the short high collar looks polished like a turtleneck but feels lighter and works with necklaces, scarves and open collars. High-neck knit searches have climbed as Paris, London, Berlin and Copenhagen street style made the mock neck the base of winter office and everyday outfits. Cream, black, burgundy, navy and chocolate mock necks pair with wide-leg trousers, pleated skirts, jeans and leather pants. Below are the mock neck sweater outfits to copy this year for office days and daily routine styling, with cold-weather layers and an elegant option for women over 40.",
+    "image": "images/mock-neck-01.jpg",
+    "date": "Dec 25, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cream Mock Neck Sweater With Navy Trousers",
+        "text": "A cream mock neck sweater half-tucked into navy wide-leg trousers with loafers is the office uniform that never fails. Cream brightens your face in winter light, the mock neck looks polished under blazers and coats, and navy trousers are softer than black. Add gold hoops and a structured tote.",
+        "bullets": [
+          "Best for: office, meetings, every day.",
+          "Pieces: cream mock neck, navy trousers, loafers.",
+          "Tip: half-tuck knits to define your waist."
+        ],
+        "image": "images/mock-neck-01.jpg",
+        "caption": "Cream mock neck sweater navy trousers office outfit."
+      },
+      {
+        "h": "2. Black Mock Neck Sweater With Camel Trousers",
+        "text": "A black mock neck sweater with camel wide-leg trousers and ankle boots is sleek, slimming and endlessly repeatable. Black on top draws the eye up, camel trousers look expensive in every light, and the wide leg balances hips beautifully. Add a long black coat on cold mornings.",
+        "bullets": [
+          "Best for: office, conferences, polished days.",
+          "Pieces: black mock neck, camel trousers, ankle boots.",
+          "Tip: dark top, light trousers lengthens legs."
+        ],
+        "image": "images/mock-neck-02.jpg",
+        "caption": "Black mock neck sweater camel trousers outfit women."
+      },
+      {
+        "h": "3. Burgundy Mock Neck With a Pleated Midi Skirt",
+        "text": "A burgundy mock neck sweater tucked into a black pleated midi skirt with knee-high boots is rich and feminine for winter days. Burgundy flatters every skin tone, pleats move beautifully as you walk, and boots meeting the hem keep legs warm and long. Perfect for office to dinner.",
+        "bullets": [
+          "Best for: office to dinner, winter days.",
+          "Pieces: burgundy mock neck, pleated skirt, knee-high boots.",
+          "Tip: tuck knits into pleats to show your waist."
+        ],
+        "image": "images/mock-neck-03.jpg",
+        "caption": "Burgundy mock neck sweater pleated skirt boots outfit."
+      },
+      {
+        "h": "4. Grey Mock Neck Sweater With Jeans and Plaid Blazer",
+        "text": "A grey mock neck sweater with blue jeans, a plaid blazer and white sneakers is relaxed European everyday dressing. The plaid blazer adds polish over denim, grey knit softens the pattern, and sneakers keep commute and coffee days comfortable. It is smart casual without trying.",
+        "bullets": [
+          "Best for: casual office, coffee, commute days.",
+          "Pieces: grey mock neck, jeans, plaid blazer, sneakers.",
+          "Tip: plaid blazers elevate jeans instantly."
+        ],
+        "image": "images/mock-neck-04.jpg",
+        "caption": "Grey mock neck sweater jeans plaid blazer outfit."
+      },
+      {
+        "h": "5. Navy Mock Neck Sweater With Ivory Trousers",
+        "text": "A navy mock neck sweater with ivory wide-leg trousers and loafers is fresh, bright and elegant against grey winter days. Navy is softer than black near your face, ivory trousers look expensive, and the mock neck keeps the whole outfit polished for meetings and lunch.",
+        "bullets": [
+          "Best for: meetings, lunch, office days.",
+          "Pieces: navy mock neck, ivory trousers, loafers.",
+          "Tip: navy and ivory is timeless European polish."
+        ],
+        "image": "images/mock-neck-05.jpg",
+        "caption": "Navy mock neck sweater ivory trousers outfit women."
+      },
+      {
+        "h": "6. Chocolate Mock Neck With a Beige Midi Skirt",
+        "text": "A chocolate brown mock neck sweater with a beige midi skirt and tan boots is cozy everyday dressing with a rich winter palette. Chocolate is one of the most-searched winter colors, beige softens it, and the skirt-and-boots combination works for errands, coffee and casual work days.",
+        "bullets": [
+          "Best for: errands, coffee, casual work days.",
+          "Pieces: chocolate mock neck, beige skirt, tan boots.",
+          "Tip: chocolate and beige is the cozy rich pairing."
+        ],
+        "image": "images/mock-neck-06.jpg",
+        "caption": "Chocolate mock neck sweater beige midi skirt outfit."
+      },
+      {
+        "h": "7. White Mock Neck Sweater With Leather Pants",
+        "text": "A white mock neck sweater with black leather trousers and black heels mixes soft and sharp for evenings and dressy office days. The white knit brightens your face, leather adds edge and warmth, and the mock neck keeps it classy. Add gold earrings and a small black bag.",
+        "bullets": [
+          "Best for: evenings, dressy office, dinners.",
+          "Pieces: white mock neck, leather pants, black heels.",
+          "Tip: white knit softens black leather beautifully."
+        ],
+        "image": "images/mock-neck-07.jpg",
+        "caption": "White mock neck sweater leather pants evening outfit."
+      },
+      {
+        "h": "8. Ivory Mock Neck With a Burgundy Coat Over 40",
+        "text": "For women over 40, an ivory mock neck sweater with navy trousers under a long burgundy coat and loafers is timeless winter elegance. Ivory brightens mature skin, the mock neck frames your face without bulk, and the burgundy coat adds rich color. Pearl or gold earrings complete it.",
+        "bullets": [
+          "Best for: women over 40, office, lunch.",
+          "Pieces: ivory mock neck, navy trousers, burgundy coat.",
+          "Tip: mock necks frame the face elegantly."
+        ],
+        "image": "images/mock-neck-08.jpg",
+        "caption": "Ivory mock neck sweater burgundy coat outfit over 40."
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "category": "Fashion",
+    "title": "Kendall Jenner Cobalt Blue Outfits for Women This Year: 15 Chic Looks to Copy",
+    "excerpt": "Kendall Jenner cobalt blue outfits for women: 15 chic looks to copy, from satin dresses to cobalt knits, blazers and trousers.",
+    "intro": "Cobalt blue is the jewel-tone color women across the USA, UK and Europe are choosing when burgundy feels too familiar, and Kendall Jenner style cobalt dresses and cobalt knits have made the electric blue impossible to ignore this season. Cobalt flatters every skin tone, photographs vividly in winter light, and pairs with black, cream, white, navy and gold. A cobalt satin dress, a cobalt knit with black trousers, a cobalt blazer with jeans and cobalt wide-leg trousers all copy the look for real plans. Below are the Kendall Jenner inspired cobalt blue outfits to copy this year for dates, evenings, office and daytime, with cold-weather layering and an elegant option for women over 40. Style inspired only, made wearable for your wardrobe.",
+    "image": "images/cobalt-blue-01.jpg",
+    "date": "Dec 25, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cobalt Blue Satin Dress With a Long Black Coat",
+        "text": "A cobalt blue satin midi dress under a long black coat with black heels is the Kendall Jenner style evening look to copy. Cobalt satin glows against winter skin, the long coat keeps you warm on cold city streets, and black accessories let the blue stay the hero. Add a small black bag and gold earrings.",
+        "bullets": [
+          "Best for: evenings, dinners, date nights.",
+          "Pieces: cobalt satin dress, long black coat, heels.",
+          "Tip: cobalt satin is made for evening light."
+        ],
+        "image": "images/cobalt-blue-01.jpg",
+        "caption": "Cobalt blue satin dress long black coat outfit women."
+      },
+      {
+        "h": "2. Cobalt Blue Knit Sweater With Black Trousers",
+        "text": "A cobalt blue knit sweater half-tucked into black tailored trousers with loafers brings the color to daytime. The knit softens the electric blue, black trousers ground it for office and lunch, and loafers keep it polished. It is the easiest cobalt outfit to wear on repeat.",
+        "bullets": [
+          "Best for: office, lunch, daytime plans.",
+          "Pieces: cobalt knit sweater, black trousers, loafers.",
+          "Tip: black trousers tame bright cobalt knits."
+        ],
+        "image": "images/cobalt-blue-02.jpg",
+        "caption": "Cobalt blue knit sweater black trousers outfit women."
+      },
+      {
+        "h": "3. Cobalt Blue Blazer With Jeans and White Tee",
+        "text": "A cobalt blue blazer over a white tee with blue jeans and white sneakers is relaxed tailoring with a color pop. The blazer adds structure, the white tee keeps it modern, and jeans make cobalt feel effortless for coffee, travel and casual office days.",
+        "bullets": [
+          "Best for: casual office, coffee, travel.",
+          "Pieces: cobalt blazer, white tee, jeans, sneakers.",
+          "Tip: one cobalt piece lifts basic denim."
+        ],
+        "image": "images/cobalt-blue-03.jpg",
+        "caption": "Cobalt blue blazer white tee jeans sneakers outfit."
+      },
+      {
+        "h": "4. Cobalt Blue Silk Skirt With a Cream Knit",
+        "text": "A cobalt blue silk midi skirt with a cream knit sweater and ankle boots mixes jewel color with quiet luxury. Cream softens the cobalt, silk moves beautifully as you walk, and boots make it winter-ready for lunch and city days. Add a small cream bag to tie it together.",
+        "bullets": [
+          "Best for: lunch, city days, daytime events.",
+          "Pieces: cobalt silk skirt, cream knit, ankle boots.",
+          "Tip: cream knit softens electric blue silk."
+        ],
+        "image": "images/cobalt-blue-04.jpg",
+        "caption": "Cobalt blue silk skirt cream knit sweater outfit."
+      },
+      {
+        "h": "5. Cobalt Blue Wide-Leg Trousers With a White Shirt",
+        "text": "A crisp white shirt tucked into cobalt blue wide-leg trousers with loafers is bold office dressing that still looks professional. White gives the cobalt structure, pleated wide legs skim hips and thighs, and loafers keep long days comfortable. Carry a black tote for contrast.",
+        "bullets": [
+          "Best for: office, presentations, polished days.",
+          "Pieces: white shirt, cobalt trousers, loafers.",
+          "Tip: white shirts make cobalt office-ready."
+        ],
+        "image": "images/cobalt-blue-05.jpg",
+        "caption": "White shirt cobalt blue wide leg trousers office outfit."
+      },
+      {
+        "h": "6. Cobalt Blue Velvet Dress With Gold Heels",
+        "text": "A cobalt blue velvet wrap dress with gold strappy heels and a gold clutch is a jewel-tone showstopper for winter evenings. The wrap waist flatters every body, velvet makes cobalt glow under restaurant light, and gold warms up the blue. Throw a long black coat over your shoulders.",
+        "bullets": [
+          "Best for: parties, dinners, special evenings.",
+          "Pieces: cobalt velvet dress, gold heels, clutch.",
+          "Tip: gold accessories warm up cobalt blue."
+        ],
+        "image": "images/cobalt-blue-06.jpg",
+        "caption": "Cobalt blue velvet wrap dress gold heels outfit."
+      },
+      {
+        "h": "7. Cobalt Blue Sweater Dress With Knee-High Boots",
+        "text": "A cobalt blue knit sweater dress with black knee-high boots is cozy, bold and warm for cold city days. The knit hugs gently without clinging, cobalt brightens grey winter streets, and boots meeting the hem lengthen your legs. Add a plaid scarf for a European touch.",
+        "bullets": [
+          "Best for: winter days, lunch, city walks.",
+          "Pieces: cobalt sweater dress, knee-high boots, scarf.",
+          "Tip: sweater dresses are winter's easiest outfit."
+        ],
+        "image": "images/cobalt-blue-07.jpg",
+        "caption": "Cobalt blue sweater dress knee high boots outfit."
+      },
+      {
+        "h": "8. Cobalt Blue Midi Dress With a Navy Coat Over 40",
+        "text": "For women over 40, a cobalt blue midi dress under a long navy coat with gold earrings and black heels is elegant jewel-tone dressing. Cobalt brightens mature skin, navy layers the blue family without clashing, and the defined waist creates shape. Graceful for lunch, theater and dinner.",
+        "bullets": [
+          "Best for: women over 40, theater, dinner.",
+          "Pieces: cobalt midi dress, navy coat, gold earrings.",
+          "Tip: navy and cobalt layer beautifully together."
+        ],
+        "image": "images/cobalt-blue-08.jpg",
+        "caption": "Cobalt blue midi dress navy coat outfit over 40."
       }
     ]
   }
