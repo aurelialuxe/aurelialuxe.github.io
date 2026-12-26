@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (99 articles, 5 per category).
+/* Aurelia Luxe — article data (103 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -9573,6 +9573,406 @@ window.ARTICLES = [
         ],
         "image": "images/valentine-gifts-boyfriend-08.jpg",
         "caption": "Date night experience Valentine gift boyfriend roses."
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "category": "Fashion",
+    "title": "Mary Jane Shoes Outfits for Women This Year: 15 Chic Looks to Copy",
+    "excerpt": "Mary Jane shoes outfits for women: 15 chic looks to copy with jeans, skirts, dresses, coats and wide-leg trousers this year.",
+    "intro": "Mary Jane shoes are the flat women across the USA, UK and Europe cannot stop searching for, because the strap makes them polished like a heel and comfortable like a sneaker. Black patent Mary Janes with a camel coat and straight jeans, burgundy Mary Janes with a plaid midi skirt and tights, red Mary Jane heels with a black knit dress, silver Mary Janes with wide-leg trousers, cream Mary Janes with a sweater dress, and navy Mary Janes for women over 40 are the outfits to copy this year. Below are the Mary Jane shoes outfits for work, dates, weekends and cold city days, with tights and sock styling so the look works all winter.",
+    "image": "images/mary-jane-01.jpg",
+    "date": "Dec 26, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Mary Jane Flats With Camel Coat and Jeans",
+        "text": "Black Mary Jane flats with a long camel coat, white knit and straight light-wash jeans is the easiest Mary Jane outfit to copy every day. The patent strap shoe dresses up denim instantly, the camel coat adds warmth and polish, and cropped jeans show the shoe properly. Add a black shoulder bag and gold hoops for a clean New York to London look.",
+        "bullets": [
+          "Best for: everyday, coffee runs, casual office.",
+          "Pieces: black Mary Janes, camel coat, straight jeans.",
+          "Tip: crop jeans above the ankle to show the strap."
+        ],
+        "image": "images/mary-jane-01.jpg",
+        "caption": "Black Mary Jane flats camel coat jeans outfit women."
+      },
+      {
+        "h": "2. Burgundy Mary Janes With Plaid Midi Skirt and Tights",
+        "text": "Burgundy Mary Jane shoes with a plaid midi skirt, black turtleneck, long black coat and opaque tights is polished winter dressing with personality. The deep red shoe picks up the plaid, tights solve the cold, and the strap keeps the flat secure on wet pavements. Perfect for London and Paris winter days.",
+        "bullets": [
+          "Best for: office, dinner, city days.",
+          "Pieces: burgundy Mary Janes, plaid skirt, tights.",
+          "Tip: fleece-lined tights for the coldest days."
+        ],
+        "image": "images/mary-jane-02.jpg",
+        "caption": "Burgundy Mary Jane shoes plaid midi skirt tights outfit."
+      },
+      {
+        "h": "3. Red Mary Jane Heels With Black Knit Dress",
+        "text": "Red Mary Jane heels with a black knit midi dress and sheer tights is the date-night Mary Jane look women are copying. The block heel is walkable, the red patent finish photographs beautifully, and the simple black dress lets the shoe be the statement. Add a small red bag and gold jewelry to finish.",
+        "bullets": [
+          "Best for: date night, dinners, parties.",
+          "Pieces: red Mary Jane heels, black knit dress.",
+          "Tip: a block heel keeps the look comfortable all night."
+        ],
+        "image": "images/mary-jane-03.jpg",
+        "caption": "Red Mary Jane heels black knit dress outfit women."
+      },
+      {
+        "h": "4. Silver Mary Janes With Wide-Leg Trousers and Blazer",
+        "text": "Silver Mary Jane flats with cream wide-leg trousers, a silk camisole and a beige blazer is the office Mary Jane outfit that looks expensive. Metallic flats act like jewelry for your feet, wide trousers move elegantly, and the blazer keeps it professional. Ideal for creative offices and lunch meetings.",
+        "bullets": [
+          "Best for: office, meetings, lunch dates.",
+          "Pieces: silver Mary Janes, wide-leg trousers, blazer.",
+          "Tip: metallic shoes lift neutral outfits instantly."
+        ],
+        "image": "images/mary-jane-04.jpg",
+        "caption": "Silver Mary Jane flats wide-leg trousers blazer outfit."
+      },
+      {
+        "h": "5. Cream Mary Jane Flats With Sweater Dress and Coat",
+        "text": "Cream Mary Jane flats with a cream sweater dress and matching long coat is soft winter dressing at its prettiest. The tonal outfit looks expensive, the flat keeps it comfortable for walking, and bare legs work on milder days while sheer tights extend it into deep winter. Add a small quilted bag.",
+        "bullets": [
+          "Best for: brunch, daytime dates, weekends.",
+          "Pieces: cream Mary Janes, sweater dress, long coat.",
+          "Tip: tonal cream always looks expensive."
+        ],
+        "image": "images/mary-jane-05.jpg",
+        "caption": "Cream Mary Jane flats sweater dress coat outfit women."
+      },
+      {
+        "h": "6. Black Patent Mary Janes With Mini Skirt and Long Coat",
+        "text": "Black patent Mary Janes with a pleated mini skirt, black knit, sheer tights and a long black coat is the downtown Mary Jane uniform. The long coat balances the short skirt, tights keep it winter-appropriate, and patent flats add shine. Wear it for dinners, galleries and city nights.",
+        "bullets": [
+          "Best for: evenings, dinners, city nights.",
+          "Pieces: patent Mary Janes, mini skirt, long coat.",
+          "Tip: a long coat makes mini skirts winter-ready."
+        ],
+        "image": "images/mary-jane-06.jpg",
+        "caption": "Black patent Mary Janes mini skirt long coat outfit."
+      },
+      {
+        "h": "7. Brown Mary Janes With Barrel Jeans and Cardigan",
+        "text": "Brown Mary Jane flats with barrel jeans, a white tank and a striped cardigan is the relaxed weekend Mary Jane look. Barrel jeans are climbing fast in searches, brown suede-look flats warm up light denim, and the cardigan keeps it cozy. Add a brown tote and gold hoops.",
+        "bullets": [
+          "Best for: weekends, errands, casual days.",
+          "Pieces: brown Mary Janes, barrel jeans, cardigan.",
+          "Tip: roll barrel jeans once to show the shoe."
+        ],
+        "image": "images/mary-jane-07.jpg",
+        "caption": "Brown Mary Jane flats barrel jeans cardigan outfit."
+      },
+      {
+        "h": "8. Navy Mary Jane Outfit for Women Over 40",
+        "text": "For women over 40, navy Mary Jane flats with navy wide-leg trousers, a cream knit and a long navy coat look elegant, modern and comfortable. The low strap shoe supports the foot better than a ballet flat, monochrome navy lengthens the body, and gold jewelry warms the look. Perfect for work and smart lunches.",
+        "bullets": [
+          "Best for: women over 40, work, lunches.",
+          "Pieces: navy Mary Janes, wide trousers, long coat.",
+          "Tip: monochrome dressing looks taller and polished."
+        ],
+        "image": "images/mary-jane-08.jpg",
+        "caption": "Navy Mary Jane shoes outfit women over 40 elegant."
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "category": "Fashion",
+    "title": "Quarter-Zip Sweater Outfits for Women This Year: 15 Cozy Looks to Copy",
+    "excerpt": "Quarter-zip sweater outfits for women: 15 cozy looks to copy for office, jeans days, satin skirts, gym coffee runs and dates.",
+    "intro": "Quarter-zip sweaters are one of the most searched how-to-style pieces in the USA this year, because the zip neckline looks polished like a collar and feels cozy like a sweatshirt. Cream quarter-zips with wide-leg trousers for the office, navy quarter-zips with straight jeans and loafers, burgundy quarter-zips with satin midi skirts for dinner, grey quarter-zips layered over white shirts, chocolate quarter-zips with cream pants, and soft pink quarter-zips for dates are the outfits women across the USA and Europe are copying. Below are the quarter-zip sweater outfits for work, weekends, gym-to-coffee runs and women over 40.",
+    "image": "images/quarter-zip-01.jpg",
+    "date": "Dec 26, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cream Quarter-Zip With Wide-Leg Trousers for Office",
+        "text": "A cream quarter-zip sweater tucked into cream wide-leg trousers is the office outfit that looks expensive with zero effort. The tonal palette reads quiet luxury, the zip collar replaces a shirt, and black loafers ground the look. Add a black tote and gold hoops for meetings.",
+        "bullets": [
+          "Best for: office, meetings, smart days.",
+          "Pieces: cream quarter-zip, wide-leg trousers, loafers.",
+          "Tip: half-tuck the front to define your waist."
+        ],
+        "image": "images/quarter-zip-01.jpg",
+        "caption": "Cream quarter-zip sweater wide-leg trousers office outfit."
+      },
+      {
+        "h": "2. Navy Quarter-Zip With Straight Jeans and Loafers",
+        "text": "A navy quarter-zip sweater with straight blue jeans and brown loafers is the everyday uniform women reach for all winter. Navy is softer than black, straight jeans keep it classic, and loafers make it polished enough for casual offices and school runs. Add a tan crossbody bag.",
+        "bullets": [
+          "Best for: everyday, casual office, errands.",
+          "Pieces: navy quarter-zip, straight jeans, loafers.",
+          "Tip: navy and brown leather always look rich together."
+        ],
+        "image": "images/quarter-zip-02.jpg",
+        "caption": "Navy quarter-zip sweater straight jeans loafers outfit."
+      },
+      {
+        "h": "3. Burgundy Quarter-Zip With Satin Midi Skirt",
+        "text": "A burgundy quarter-zip sweater with a champagne satin midi skirt and black heels is the dinner look that proves quarter-zips can be glamorous. The knit texture contrasts the satin shine, burgundy flatters every skin tone, and a small quilted bag finishes it. Perfect for date night in cold weather.",
+        "bullets": [
+          "Best for: date night, dinners, evenings.",
+          "Pieces: burgundy quarter-zip, satin skirt, heels.",
+          "Tip: mix knit with satin for expensive texture contrast."
+        ],
+        "image": "images/quarter-zip-03.jpg",
+        "caption": "Burgundy quarter-zip sweater satin midi skirt outfit."
+      },
+      {
+        "h": "4. Grey Quarter-Zip Layered Over White Shirt",
+        "text": "A grey quarter-zip layered over a white button-down shirt with charcoal wide-leg trousers is smart layering for cold offices. The shirt hem and cuffs peeking out look styled on purpose, grey tones stay professional, and white sneakers keep it modern. Add sunglasses and a black tote.",
+        "bullets": [
+          "Best for: office, work travel, smart casual.",
+          "Pieces: grey quarter-zip, white shirt, wide trousers.",
+          "Tip: let the shirt hem show below the sweater."
+        ],
+        "image": "images/quarter-zip-04.jpg",
+        "caption": "Grey quarter-zip layered white shirt trousers outfit."
+      },
+      {
+        "h": "5. Chocolate Brown Quarter-Zip With Cream Pants",
+        "text": "A chocolate brown quarter-zip sweater with cream wide-leg pants and white sneakers is the cozy color combination of the season. Chocolate looks rich against cream, the relaxed trousers balance the fitted knit, and sneakers keep it walkable all day. Add a brown tote bag.",
+        "bullets": [
+          "Best for: weekends, travel, casual days.",
+          "Pieces: chocolate quarter-zip, cream pants, sneakers.",
+          "Tip: chocolate and cream is the new black and white."
+        ],
+        "image": "images/quarter-zip-05.jpg",
+        "caption": "Chocolate brown quarter-zip cream pants outfit women."
+      },
+      {
+        "h": "6. Black Quarter-Zip With Leggings and Puffer Vest",
+        "text": "A black quarter-zip top with black leggings, a cropped puffer vest and white sneakers is the gym-to-coffee outfit for January motivation. The zip controls temperature during workouts, the vest adds warmth without bulk, and the monochrome set looks put together for errands after class.",
+        "bullets": [
+          "Best for: gym, Pilates, coffee runs.",
+          "Pieces: black quarter-zip, leggings, puffer vest.",
+          "Tip: monochrome activewear always looks intentional."
+        ],
+        "image": "images/quarter-zip-06.jpg",
+        "caption": "Black quarter-zip leggings puffer vest gym outfit."
+      },
+      {
+        "h": "7. Soft Pink Quarter-Zip With Jeans for Date Day",
+        "text": "A soft pink quarter-zip sweater with light straight jeans and pink ballet flats is the sweet daytime date outfit. Pink brightens winter skin, the zip neckline frames gold jewelry, and ballet flats keep it feminine and comfortable for brunch or a museum date.",
+        "bullets": [
+          "Best for: brunch dates, daytime plans.",
+          "Pieces: pink quarter-zip, jeans, ballet flats.",
+          "Tip: soft pink suits every skin tone in winter light."
+        ],
+        "image": "images/quarter-zip-07.jpg",
+        "caption": "Soft pink quarter-zip sweater jeans date outfit women."
+      },
+      {
+        "h": "8. Camel Quarter-Zip Outfit for Women Over 40",
+        "text": "For women over 40, a camel quarter-zip sweater under a long camel coat with charcoal wide-leg trousers looks elegant and modern. Tonal camel layers look expensive, the zip collar flatters the neckline, and wide trousers move beautifully. Add brown loafers and a black bag.",
+        "bullets": [
+          "Best for: women over 40, work, lunches.",
+          "Pieces: camel quarter-zip, long coat, wide trousers.",
+          "Tip: tonal layers in camel never date."
+        ],
+        "image": "images/quarter-zip-08.jpg",
+        "caption": "Camel quarter-zip sweater coat outfit women over 40."
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "category": "Fashion",
+    "title": "Cherry Red Outfits for Women This Year: 15 Bold Looks to Steal Her Look",
+    "excerpt": "Cherry red outfits for women: 15 bold looks to steal her look, from coats and satin dresses to sweaters, blazers and knit dresses.",
+    "intro": "Cherry red is the color women are searching for most on Pinterest this year, because one deep red piece makes a whole winter outfit look styled. A cherry red coat over black tailoring, a cherry red satin slip dress for date night, a cherry red sweater with cream wide-leg pants, a cherry red blazer with jeans for the office, a cherry red knit dress with matching boots, and cherry red accessories with a camel coat are the looks to steal this year. Below are the cherry red outfits for work, dates, evenings and women over 40 across the USA, UK and Europe.",
+    "image": "images/cherry-red-01.jpg",
+    "date": "Dec 26, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cherry Red Coat With Black Turtleneck and Trousers",
+        "text": "A long cherry red coat over a black turtleneck and black tailored trousers is the statement winter outfit that turns heads on any street. Keep everything else black so the coat is the whole story, add black ankle boots and a small black bag, and gold hoops for warmth.",
+        "bullets": [
+          "Best for: city days, dinners, events.",
+          "Pieces: cherry red coat, black turtleneck, trousers.",
+          "Tip: one red piece per outfit is enough."
+        ],
+        "image": "images/cherry-red-01.jpg",
+        "caption": "Cherry red coat black turtleneck trousers outfit women."
+      },
+      {
+        "h": "2. Cherry Red Satin Slip Dress for Date Night",
+        "text": "A cherry red satin slip dress under a long black coat is the date-night look women are copying everywhere. Satin catches candlelight, the cowl neckline is romantic without trying, and black heels and a clutch keep it elegant. Perfect for dinner dates and evening events.",
+        "bullets": [
+          "Best for: date night, dinners, evenings.",
+          "Pieces: cherry satin dress, black coat, heels.",
+          "Tip: satin in deep red photographs beautifully."
+        ],
+        "image": "images/cherry-red-02.jpg",
+        "caption": "Cherry red satin slip dress black coat date outfit."
+      },
+      {
+        "h": "3. Cherry Red Sweater With Cream Wide-Leg Pants",
+        "text": "A cherry red sweater with cream wide-leg pants, a camel scarf and white sneakers is the daytime way to wear bold red. Cream softens the red, wide pants keep it relaxed, and sneakers make it walkable for weekends and travel days in Paris, London or New York.",
+        "bullets": [
+          "Best for: weekends, travel, casual days.",
+          "Pieces: cherry sweater, cream pants, sneakers.",
+          "Tip: cream pants make red feel fresh, not loud."
+        ],
+        "image": "images/cherry-red-03.jpg",
+        "caption": "Cherry red sweater cream wide-leg pants outfit women."
+      },
+      {
+        "h": "4. Cherry Red Blazer With Jeans for Office",
+        "text": "A cherry red blazer over a white tee with straight jeans and black loafers is the office-casual outfit with personality. The blazer structure keeps it professional, jeans keep it modern, and red brings energy to grey winter workdays. Add a black tote for meetings.",
+        "bullets": [
+          "Best for: office casual, meetings, lunch.",
+          "Pieces: cherry blazer, white tee, straight jeans.",
+          "Tip: a red blazer replaces a whole accessory set."
+        ],
+        "image": "images/cherry-red-04.jpg",
+        "caption": "Cherry red blazer jeans office outfit women."
+      },
+      {
+        "h": "5. Cherry Red Knit Dress With Matching Boots",
+        "text": "A cherry red knit midi dress with matching red knee-high boots and a black coat draped over the shoulders is monochrome dressing at its boldest. The knit hugs comfortably, matching boots lengthen the leg, and the black coat grounds the red for cold evenings.",
+        "bullets": [
+          "Best for: evenings, dinners, parties.",
+          "Pieces: cherry knit dress, red boots, black coat.",
+          "Tip: matching dress and boots look designer."
+        ],
+        "image": "images/cherry-red-05.jpg",
+        "caption": "Cherry red knit dress matching boots outfit women."
+      },
+      {
+        "h": "6. Cherry Red Accessories With Camel Coat Neutrals",
+        "text": "Cherry red accessories, a chunky red scarf, red gloves and a red bag, with a camel coat, cream knit and cream pants is the easiest way to try the trend. Neutrals let the red pop, and you can remove the scarf indoors. Ideal if a full red outfit feels like too much.",
+        "bullets": [
+          "Best for: everyday, beginners to red.",
+          "Pieces: red scarf, red bag, camel coat, neutrals.",
+          "Tip: start with accessories, then add bigger red pieces."
+        ],
+        "image": "images/cherry-red-06.jpg",
+        "caption": "Cherry red accessories camel coat neutral outfit women."
+      },
+      {
+        "h": "7. Cherry Red Velvet Dress for Evening Glam",
+        "text": "A cherry red velvet evening dress with a sweetheart neckline and black strappy heels is pure glamour for formal nights. Velvet absorbs light for a rich, expensive finish, deep red suits every skin tone, and minimal jewelry keeps the dress the focus. Made for galas and celebrations.",
+        "bullets": [
+          "Best for: galas, formal evenings, celebrations.",
+          "Pieces: cherry velvet dress, strappy heels, clutch.",
+          "Tip: velvet in deep red needs almost no jewelry."
+        ],
+        "image": "images/cherry-red-07.jpg",
+        "caption": "Cherry red velvet evening dress glam outfit women."
+      },
+      {
+        "h": "8. Cherry Red Cardigan Outfit for Women Over 40",
+        "text": "For women over 40, a cherry red cardigan with gold buttons over a white top and navy wide-leg trousers looks polished and youthful. Navy balances the red, gold buttons add jewelry-like detail, and wide trousers keep it elegant for lunch, work and daytime events.",
+        "bullets": [
+          "Best for: women over 40, lunch, work.",
+          "Pieces: cherry cardigan, navy trousers, white top.",
+          "Tip: navy and cherry red is a classic rich pairing."
+        ],
+        "image": "images/cherry-red-08.jpg",
+        "caption": "Cherry red cardigan navy trousers outfit women over 40."
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "category": "Fashion",
+    "title": "Downtown Girl Outfits for Women This Year: 15 Effortless Looks to Copy",
+    "excerpt": "Downtown girl outfits for women: 15 effortless looks to copy with long coats, baggy jeans, mini skirts, trench coats and loafers.",
+    "intro": "Downtown girl is the most searched outfit style in the USA this year, and the formula is simple: vintage-inspired pieces, one oversized layer, good shoes and nothing that looks like it tried too hard. A long brown coat over a black slip dress, baggy jeans with a fitted knit and long black coat for coffee runs, a mini skirt with an oversized blazer and loafers, wide-leg trousers with a cropped cardigan, a leather jacket with a satin midi skirt, and a trench coat with jeans and Mary Janes are the downtown girl outfits to copy this year, from New York to London and Paris.",
+    "image": "images/downtown-girl-01.jpg",
+    "date": "Dec 26, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Oversized Brown Coat With Black Slip Dress and Boots",
+        "text": "An oversized brown wool coat over a black satin slip dress with knee-high black boots is the downtown girl signature. The coat looks borrowed and vintage, the slip dress adds romance underneath, and boots make it winter-proof. Perfect for dinners and gallery nights.",
+        "bullets": [
+          "Best for: evenings, dinners, city nights.",
+          "Pieces: brown coat, slip dress, knee boots.",
+          "Tip: mix one romantic piece with one oversized layer."
+        ],
+        "image": "images/downtown-girl-01.jpg",
+        "caption": "Downtown girl oversized coat slip dress boots outfit."
+      },
+      {
+        "h": "2. Baggy Jeans With Fitted Knit and Long Black Coat",
+        "text": "Baggy light-wash jeans with a fitted cream knit and a long black coat is the coffee-run downtown uniform. The volume contrast, fitted top and loose jeans, is the whole trick, and white sneakers keep it walkable all day. Add a black shoulder bag and messy hair.",
+        "bullets": [
+          "Best for: everyday, coffee runs, weekends.",
+          "Pieces: baggy jeans, fitted knit, long coat.",
+          "Tip: fitted top plus baggy jeans is the downtown formula."
+        ],
+        "image": "images/downtown-girl-02.jpg",
+        "caption": "Downtown girl baggy jeans long black coat outfit women."
+      },
+      {
+        "h": "3. Mini Skirt With Oversized Blazer and Loafers",
+        "text": "A black mini skirt with sheer tights, an oversized grey blazer, white socks and black loafers is downtown dressing with a preppy twist. The blazer balances the mini, socks with loafers add personality, and sunglasses finish the off-duty look for city days.",
+        "bullets": [
+          "Best for: city days, brunch, shopping.",
+          "Pieces: mini skirt, oversized blazer, loafers.",
+          "Tip: white socks with loafers make the look intentional."
+        ],
+        "image": "images/downtown-girl-03.jpg",
+        "caption": "Downtown girl mini skirt oversized blazer loafers outfit."
+      },
+      {
+        "h": "4. Wide-Leg Trousers With Cropped Cardigan and Ballet Flats",
+        "text": "Black wide-leg trousers with a white tank, cropped cream cardigan and beige ballet flats is the soft downtown look for work and lunch. Wide trousers move elegantly, the cropped cardigan defines the waist, and ballet flats keep it feminine and comfortable.",
+        "bullets": [
+          "Best for: office casual, lunch, daytime.",
+          "Pieces: wide trousers, cropped cardigan, ballet flats.",
+          "Tip: cropped tops balance wide-leg trousers best."
+        ],
+        "image": "images/downtown-girl-04.jpg",
+        "caption": "Downtown girl wide-leg trousers cropped cardigan outfit."
+      },
+      {
+        "h": "5. Leather Jacket With Satin Midi Skirt and Sneakers",
+        "text": "A black leather jacket over a white tank with a black satin midi skirt and white sneakers mixes tough and romantic, the heart of downtown style. The satin skirt moves beautifully, sneakers keep it real, and the jacket adds edge for evenings that start casual.",
+        "bullets": [
+          "Best for: evenings, concerts, casual dates.",
+          "Pieces: leather jacket, satin skirt, sneakers.",
+          "Tip: satin plus leather is the downtown texture mix."
+        ],
+        "image": "images/downtown-girl-05.jpg",
+        "caption": "Downtown girl leather jacket satin midi skirt outfit."
+      },
+      {
+        "h": "6. Trench Coat With Jeans, White Tee and Mary Janes",
+        "text": "A beige trench coat over a white tee and straight blue jeans with black Mary Jane flats is timeless downtown dressing for rainy city days. The trench adds structure, Mary Janes replace sneakers for polish, and a brown shoulder bag warms the neutrals.",
+        "bullets": [
+          "Best for: rainy days, everyday, travel.",
+          "Pieces: trench coat, jeans, white tee, Mary Janes.",
+          "Tip: Mary Janes make jeans and a tee look styled."
+        ],
+        "image": "images/downtown-girl-06.jpg",
+        "caption": "Downtown girl trench coat jeans Mary Jane outfit women."
+      },
+      {
+        "h": "7. Cozy Sweater With Satin Skirt for Date Night",
+        "text": "A cream cable-knit sweater with a champagne satin midi skirt and black ankle boots is the cozy downtown date look. The chunky knit contrasts the fluid satin, boots keep it grounded, and candlelight does the rest. Perfect for wine bars and winter dinners.",
+        "bullets": [
+          "Best for: date night, wine bars, dinners.",
+          "Pieces: cream sweater, satin skirt, ankle boots.",
+          "Tip: half-tuck chunky knits into satin skirts."
+        ],
+        "image": "images/downtown-girl-07.jpg",
+        "caption": "Downtown girl cozy sweater satin skirt date outfit."
+      },
+      {
+        "h": "8. Long Grey Coat Downtown Outfit for Women Over 40",
+        "text": "For women over 40, a long grey coat over a black knit and straight blue jeans with pointed black boots is downtown style grown up. The long coat line is elegant, straight jeans keep it modern, and sunglasses add the effortless finish. Ideal for city lunches and travel.",
+        "bullets": [
+          "Best for: women over 40, city days, travel.",
+          "Pieces: grey coat, black knit, straight jeans, boots.",
+          "Tip: a long coat over jeans works at every age."
+        ],
+        "image": "images/downtown-girl-08.jpg",
+        "caption": "Downtown girl long grey coat jeans outfit women over 40."
       }
     ]
   }
