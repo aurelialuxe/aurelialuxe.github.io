@@ -234,7 +234,7 @@ body{background:linear-gradient(180deg,#EEF5F0 0,#FFFEF9 420px)}
 @media (min-width:1024px){
   .article-wrap{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:34px;align-items:start}
   .related{margin-top:0;position:sticky;top:150px}
-  .main-nav{flex-wrap:nowrap;overflow-x:auto;justify-content:center;scrollbar-width:none}
+  .main-nav{flex-wrap:wrap;overflow:visible;justify-content:center}
   .main-nav::-webkit-scrollbar{display:none}
   .main-nav a{white-space:nowrap;padding:6px 10px;font-size:12px}
 }
