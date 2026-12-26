@@ -5079,7 +5079,7 @@ window.ARTICLES = [
   {
     "id": 55,
     "category": "Hair Tips",
-    "title": "Top 8 Holiday Party Hairstyles This Year: Easy Velvet Bow, Sleek Bun and Soft Wave Ideas",
+    "title": "8 Holiday Party Hairstyles for Women That Look Expensive in 15 Minutes",
     "excerpt": "Velvet bows, sleek low buns, half-up half-down styles and Hollywood waves: eight easy holiday party hairstyles for women this year that take fifteen minutes and last all night.",
     "intro": "Looking for easy holiday party hairstyles that look expensive but take fifteen minutes? This year, the biggest party hair trends are velvet bows, half-up half-down styles, sleek low buns and soft Hollywood waves. These eight holiday hairstyles for women work for office parties, Christmas dinners and New Year's Eve, suit beginners, and last all night with two simple tricks: style on second-day hair, and match the hairstyle to your neckline, updos for high necks and waves for strapless dresses. Here is exactly how to do each look at home.",
     "image": "images/holiday-hair-02.jpg",
