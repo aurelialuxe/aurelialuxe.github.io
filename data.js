@@ -4568,7 +4568,7 @@ window.ARTICLES = [
   {
     "id": 50,
     "category": "Fashion",
-    "title": "10 Stunning New Year's Eve Outfits for Women 2026 That Turn Heads",
+    "title": "10 New Year's Eve Outfits for Women That Turn Every Head",
     "excerpt": "Gold sequins, black velvet, silver satin and burgundy wrap dresses: ten stunning New Year's Eve outfits for women in 2026, with the shoes, bags and layers that finish every look.",
     "intro": "If you are searching for New Year's Eve outfits for women that actually turn heads, start with texture. Sequins, velvet, satin and metallics catch candlelight and camera flash in a way plain fabric never will, which is why the best New Year party outfits for women in 2026 are built around one shining piece and calm, expensive-looking styling everywhere else. These ten looks cover every invitation, from a rooftop countdown and a black-tie gala to a house party where you still want to look like the best-dressed woman in the room. Each outfit includes who it suits, which shoes and bag to pair, and how to stay warm on a real December 31 night, so you can choose by dress code first and let the sparkle do the rest.",
     "image": "images/nye-outfits-01.jpg",
@@ -4779,7 +4779,7 @@ window.ARTICLES = [
   {
     "id": 52,
     "category": "Fashion",
-    "title": "Velvet and Satin New Year's Eve Dresses in Burgundy, Gold and Purple",
+    "title": "6 Velvet New Year's Eve Dresses for Women That Steal the Night",
     "excerpt": "Burgundy velvet midis, gold satin slip gowns and deep purple wrap dresses: the most elegant velvet and satin New Year's Eve dresses for 2026 in rich jewel tones.",
     "intro": "The most elegant New Year's Eve dresses for 2026 are not covered in sequins. Velvet and satin in deep jewel tones, burgundy, gold and purple, look richer, feel warmer and photograph more luxuriously than all-over sparkle, which is why stylists reach for them when the invitation says elegant. Velvet absorbs candlelight for a soft, regal glow, while satin reflects it in a liquid shine that moves with you. These six dresses show how to wear both fabrics in the three colors that flatter almost every woman in evening light, with the shoes, bags and jewelry that complete each look for galas, dinners and midnight countdowns.",
     "image": "images/velvet-satin-01.jpg",
@@ -5379,7 +5379,7 @@ window.ARTICLES = [
   {
     "id": 58,
     "category": "Skin Glow",
-    "title": "15 Christmas Makeup Looks This Year: Frosted Eyes, Berry Lips and Party Glam",
+    "title": "15 Christmas Makeup Looks for Women That Look Stunning in Every Photo",
     "excerpt": "Frosted eyes, cold-flush blush, burgundy smoky eyes and glossy berry lips: the prettiest Christmas makeup looks this year, with simple steps for every party, dinner and photo.",
     "intro": "Searching for Christmas makeup looks that feel festive without looking costume-like? This year the prettiest holiday makeup is all about frosted eyes, cold-flush blush, glossy berry lips and soft gold shimmer. These Christmas party makeup ideas work with red, burgundy, emerald, black and champagne dresses, photograph beautifully in warm party light, and most of them take under fifteen minutes. Below are the looks women are wearing to Christmas dinners, office parties and New Year celebrations this season, with exactly which lip, blush and eyeshadow pairing makes each one work.",
     "image": "images/christmas-makeup-01.jpg",
@@ -5479,7 +5479,7 @@ window.ARTICLES = [
   {
     "id": 59,
     "category": "Skin Glow",
-    "title": "Easy Christmas Makeup at Home: 10 Simple Looks in 15 Minutes",
+    "title": "Easy Christmas Makeup for Women: 10 Simple Looks in 15 Minutes",
     "excerpt": "Easy Christmas makeup at home in fifteen minutes: tinted base, cream blush, shimmer stick eyes and berry lip stain looks that need no makeup skills and only a few products.",
     "intro": "Want easy Christmas makeup at home that looks polished but needs no makeup skills? You do not need a full glam routine or a drawer of products. These simple Christmas makeup looks use five products or fewer, take fifteen minutes or less, and still look festive in photos. Tinted moisturizer instead of heavy foundation, cream blush that doubles as lip color, a shimmer stick swept over the lids, and a berry lip stain are the whole secret. Here is exactly how to do each easy holiday look step by step.",
     "image": "images/easy-makeup-08.jpg",
@@ -5579,7 +5579,7 @@ window.ARTICLES = [
   {
     "id": 60,
     "category": "Skin Glow",
-    "title": "Burgundy Lip Makeup for Christmas Parties: 12 Classy Wine and Merlot Looks",
+    "title": "12 Burgundy Lip Makeup Looks for Women That Look Stunning at Every Party",
     "excerpt": "Burgundy lipstick, merlot gloss, oxblood matte and berry wine stains: twelve classy burgundy lip makeup looks for Christmas parties, with the eye makeup and dress colors that suit each one.",
     "intro": "Burgundy lip makeup is the classiest Christmas party look this year. Wine, merlot, oxblood and berry tones match the burgundy dresses, velvet and chocolate brown outfits everywhere this winter, and they make teeth look whiter and skin look richer in photos. The secret is pairing: burgundy lips with soft neutral eyes for elegance, gold shimmer for glamour, or a matching burgundy smoky eye for full drama. Below are the burgundy lip looks to copy for every Christmas party, plus how to choose your shade and make it last through dinner.",
     "image": "images/burgundy-lip-01.jpg",
@@ -6279,7 +6279,7 @@ window.ARTICLES = [
   {
     "id": 67,
     "category": "Fashion",
-    "title": "Apres-Ski Outfits for Women This Year: 12 Chic Lodge, Chalet and Snow Boot Looks",
+    "title": "12 Apres-Ski Outfits for Women That Look Chic and Expensive in the Snow",
     "excerpt": "Apres-ski outfits for women this year: Fair Isle knits, winter white puffers, faux fur, moon boots and chic lodge and chalet looks for ski trips and snowy city days.",
     "intro": "Apres-ski outfits have become a fashion moment of their own, searched by women planning ski trips to Aspen, Park City and the Alps, and by women who simply love the cozy-glam lodge look in the city. A great apres-ski outfit for women has three parts: a knit with personality, boots that handle snow and slush, and one glamorous piece that photographs well in warm lodge light. This year the look splits into two camps, classic Fair Isle and faux fur, or quiet winter-white monochrome with cashmere layers. Below are the apres-ski looks to copy for the lodge bar, a chalet dinner, a snowy village stroll and an apres-ski party, with layering tips so you stay warm outside and comfortable inside.",
     "image": "images/apres-ski-outfits-01.jpg",
@@ -6579,7 +6579,7 @@ window.ARTICLES = [
   {
     "id": 70,
     "category": "Fashion",
-    "title": "Faux Fur Coat Outfits for Women This Year: 12 Cropped, Long and Teddy Looks That Look Expensive",
+    "title": "12 Faux Fur Coat Outfits for Women That Look Expensive All Winter",
     "excerpt": "Faux fur coat outfits for women this year: cropped brown, long cream, burgundy, teddy and leopard faux fur looks with jeans, dresses and trousers that look expensive.",
     "intro": "Faux fur coat outfits are the winter look women are searching for most right now, and it is easy to see why. A faux fur coat makes the simplest jeans and turtleneck look expensive, it is genuinely warm in real cold, and this year the shapes are better than ever: cropped vintage-style jackets, long cream coats, burgundy party jackets and soft teddy coats for everyday. The secret to wearing faux fur well is balance. Keep everything underneath simple and fitted, choose one rich color story, and let the coat be the statement. Below are the faux fur outfits to copy this year, from a cropped brown coat with flared jeans to an ivory coat over an evening dress, including elegant options for women over 40.",
     "image": "images/faux-fur-outfits-01.jpg",
@@ -7479,7 +7479,7 @@ window.ARTICLES = [
   {
     "id": 79,
     "category": "Fashion",
-    "title": "Knee-High Boots Outfits for Women This Year: 12 Chic Winter Looks With Dresses and Jeans",
+    "title": "12 Knee-High Boots Outfits for Women That Look Chic All Winter",
     "excerpt": "Knee-high boots outfits for women this year: 12 chic winter looks with knit dresses, jeans, skirts and coats. Copy these warm, polished outfits!",
     "intro": "Knee-high boots are the hardest-working shoe of winter, and women in the USA, UK and Europe are styling them with everything from knit dresses to straight jeans. The modern way to wear them is sleek and rich: chocolate brown, burgundy or black leather, hems that meet the top of the boot, and long coats that create one elegant line. They keep your legs warm, make simple outfits look polished, and work for office, weekends and evenings. Below are the 12 knee-high boots outfits to copy this year, including comfortable block-heel and flat riding styles for women over 40 and wide-calf friendly tips.",
     "image": "images/knee-high-boots-01.jpg",
@@ -7779,7 +7779,7 @@ window.ARTICLES = [
   {
     "id": 82,
     "category": "Fashion",
-    "title": "Sweater Dress Outfits for Women This Year: 12 Cozy Chic Looks With Boots and Coats",
+    "title": "12 Sweater Dress Outfits for Women That Look Expensive and Cozy",
     "excerpt": "Sweater dress outfits for women this year: 12 cozy chic looks with knee-high boots, long coats and belts. Copy these warm, expensive-looking outfits!",
     "intro": "The sweater dress is the one-and-done outfit women across the USA, UK and Europe are searching for most this winter, and it is easy to see why: one piece, instant warmth, and a polished silhouette with zero matching required. The modern way to wear it is sleek and rich, with ribbed or cable knits in cream, burgundy, chocolate and black, hems that meet the top of your boots, and a long coat or belt to define your shape. Below are the 12 sweater dress outfits to copy this year, from office and family dinners to date nights, including elegant options for women over 40 and curvier bodies.",
     "image": "images/sweater-dress-01.jpg",
@@ -8679,7 +8679,7 @@ window.ARTICLES = [
   {
     "id": 91,
     "category": "Fashion",
-    "title": "Wide Leg Trousers Outfits for Women This Year: 15 Office and Everyday Looks to Copy",
+    "title": "15 Wide Leg Trousers Outfits for Women That Look Expensive",
     "excerpt": "Wide leg trousers outfits for women: 15 office and everyday looks to copy with knits, blazers and loafers. Look polished daily!",
     "intro": "Wide leg trousers are the trousers women in the USA, UK and Europe are wearing on repeat, because they solve every outfit problem at once: comfortable for long days, polished for the office, and flattering on hips, thighs and tummies. Pleated tailored styles in navy, charcoal, camel, cream and black pair with fine knits, blazers, silk blouses and loafers or clean sneakers. Below are the wide leg trousers outfits to copy this year for office days, hybrid work, errands and evenings, including cold-weather layering and an elegant option for women over 40. One good pair, styled eight ways, can carry your whole week.",
     "image": "images/wide-leg-trousers-01.jpg",
