@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (107 articles, 5 per category).
+/* Aurelia Luxe — article data (111 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -10373,6 +10373,406 @@ window.ARTICLES = [
         ],
         "image": "images/glamoratti-08.jpg",
         "caption": "Glamoratti charcoal suit outfit women over 40 elegant."
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "category": "Fashion",
+    "title": "Ballet Flats Outfits for Women This Year: 15 Chic Looks to Copy",
+    "excerpt": "Ballet flats outfits for women: 15 chic looks to copy with jeans, dresses, office trousers, skirts and long coats this year.",
+    "intro": "Ballet flats are the shoe women across the USA are searching for most, because they make jeans, dresses and office trousers look instantly polished without heels. Black ballet flats with straight jeans, nude flats with a floral midi dress, office trousers with pointed flats, a satin skirt look, a camel coat outfit and an elegant over-40 look are below, with comfort tips for walking all day.",
+    "image": "images/ballet-flats-01.jpg",
+    "date": "Dec 27, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Ballet Flats With Straight Jeans and White Tank",
+        "text": "Black Ballet Flats With Straight Jeans and White Tank is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/ballet-flats-01.jpg",
+        "caption": "Black Ballet Flats With Straight Jeans and White Tank outfit for women this year."
+      },
+      {
+        "h": "2. Nude Ballet Flats With Floral Midi Dress",
+        "text": "Nude Ballet Flats With Floral Midi Dress is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/ballet-flats-02.jpg",
+        "caption": "Nude Ballet Flats With Floral Midi Dress outfit for women this year."
+      },
+      {
+        "h": "3. Ballet Flats With Navy Office Trousers and White Shirt",
+        "text": "Ballet Flats With Navy Office Trousers and White Shirt is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/ballet-flats-03.jpg",
+        "caption": "Ballet Flats With Navy Office Trousers and White Shirt outfit for women this year."
+      },
+      {
+        "h": "4. Ballet Flats With Satin Midi Skirt and Fitted Tee",
+        "text": "Ballet Flats With Satin Midi Skirt and Fitted Tee is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/ballet-flats-04.jpg",
+        "caption": "Ballet Flats With Satin Midi Skirt and Fitted Tee outfit for women this year."
+      },
+      {
+        "h": "5. Ballet Flats With Camel Coat and Black Jeans",
+        "text": "Ballet Flats With Camel Coat and Black Jeans is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/ballet-flats-05.jpg",
+        "caption": "Ballet Flats With Camel Coat and Black Jeans outfit for women this year."
+      },
+      {
+        "h": "6. Blush Ballet Flats With Sweater and Black Trousers",
+        "text": "Blush Ballet Flats With Sweater and Black Trousers is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/ballet-flats-06.jpg",
+        "caption": "Blush Ballet Flats With Sweater and Black Trousers outfit for women this year."
+      },
+      {
+        "h": "7. Black Ballet Flats With Slip Dress for Date Night",
+        "text": "Black Ballet Flats With Slip Dress for Date Night is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/ballet-flats-07.jpg",
+        "caption": "Black Ballet Flats With Slip Dress for Date Night outfit for women this year."
+      },
+      {
+        "h": "8. Ballet Flats Outfit for Women Over 40",
+        "text": "Ballet Flats Outfit for Women Over 40 is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/ballet-flats-08.jpg",
+        "caption": "Ballet Flats Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "category": "Fashion",
+    "title": "Burgundy Dress Outfits for Women This Year: 15 Elegant Looks to Steal Her Look",
+    "excerpt": "Burgundy dress outfits for women: 15 elegant looks to steal her look, from velvet midi and satin slip to wrap and sweater dresses.",
+    "intro": "Burgundy dresses are winter's richest color story in the USA and Europe, flattering every skin tone and photographing beautifully in candlelight. Velvet midi, satin slip, wrap, sweater, evening and office burgundy dresses are below, styled with gold jewelry, long coats and boots so the deep wine color looks expensive for dinners, dates, work and events.",
+    "image": "images/burgundy-dress-01.jpg",
+    "date": "Dec 27, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Burgundy Velvet Midi Dress With Gold Heels",
+        "text": "Burgundy Velvet Midi Dress With Gold Heels is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/burgundy-dress-01.jpg",
+        "caption": "Burgundy Velvet Midi Dress With Gold Heels outfit for women this year."
+      },
+      {
+        "h": "2. Burgundy Satin Slip Dress With Long Coat",
+        "text": "Burgundy Satin Slip Dress With Long Coat is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/burgundy-dress-02.jpg",
+        "caption": "Burgundy Satin Slip Dress With Long Coat outfit for women this year."
+      },
+      {
+        "h": "3. Burgundy Wrap Dress With Knee Boots",
+        "text": "Burgundy Wrap Dress With Knee Boots is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/burgundy-dress-03.jpg",
+        "caption": "Burgundy Wrap Dress With Knee Boots outfit for women this year."
+      },
+      {
+        "h": "4. Burgundy Sweater Dress With Belt and Boots",
+        "text": "Burgundy Sweater Dress With Belt and Boots is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/burgundy-dress-04.jpg",
+        "caption": "Burgundy Sweater Dress With Belt and Boots outfit for women this year."
+      },
+      {
+        "h": "5. Burgundy Evening Dress With Gold Jewelry",
+        "text": "Burgundy Evening Dress With Gold Jewelry is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/burgundy-dress-05.jpg",
+        "caption": "Burgundy Evening Dress With Gold Jewelry outfit for women this year."
+      },
+      {
+        "h": "6. Burgundy Office Dress With Blazer",
+        "text": "Burgundy Office Dress With Blazer is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/burgundy-dress-06.jpg",
+        "caption": "Burgundy Office Dress With Blazer outfit for women this year."
+      },
+      {
+        "h": "7. Burgundy Dress With Cream Cardigan for Brunch",
+        "text": "Burgundy Dress With Cream Cardigan for Brunch is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/burgundy-dress-07.jpg",
+        "caption": "Burgundy Dress With Cream Cardigan for Brunch outfit for women this year."
+      },
+      {
+        "h": "8. Burgundy Dress Outfit for Women Over 40",
+        "text": "Burgundy Dress Outfit for Women Over 40 is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/burgundy-dress-08.jpg",
+        "caption": "Burgundy Dress Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "category": "Fashion",
+    "title": "Wedge Sneakers Outfits for Women This Year: 15 Sporty Looks to Copy",
+    "excerpt": "Wedge sneakers outfits for women: 15 sporty looks to copy with jeans, leggings, dresses, skirts and gym-to-street styling.",
+    "intro": "Wedge sneakers are surging again in the USA because they give height with sneaker comfort. Styled with jeans, leggings, dresses, skirts and gym sets, they turn casual outfits into styled looks. Below are the wedge sneakers outfits to copy for weekends, travel, gym-to-street days and casual office looks, with color tips that keep them chic.",
+    "image": "images/wedge-sneakers-01.jpg",
+    "date": "Dec 27, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Wedge Sneakers With Straight Jeans and White Tee",
+        "text": "Wedge Sneakers With Straight Jeans and White Tee is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/wedge-sneakers-01.jpg",
+        "caption": "Wedge Sneakers With Straight Jeans and White Tee outfit for women this year."
+      },
+      {
+        "h": "2. Wedge Sneakers With Leggings and Gym Top",
+        "text": "Wedge Sneakers With Leggings and Gym Top is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/wedge-sneakers-02.jpg",
+        "caption": "Wedge Sneakers With Leggings and Gym Top outfit for women this year."
+      },
+      {
+        "h": "3. Wedge Sneakers With Midi Dress and Denim Jacket",
+        "text": "Wedge Sneakers With Midi Dress and Denim Jacket is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/wedge-sneakers-03.jpg",
+        "caption": "Wedge Sneakers With Midi Dress and Denim Jacket outfit for women this year."
+      },
+      {
+        "h": "4. Wedge Sneakers With Satin Skirt and Sweater",
+        "text": "Wedge Sneakers With Satin Skirt and Sweater is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/wedge-sneakers-04.jpg",
+        "caption": "Wedge Sneakers With Satin Skirt and Sweater outfit for women this year."
+      },
+      {
+        "h": "5. Wedge Sneakers With Shorts and Oversized Shirt",
+        "text": "Wedge Sneakers With Shorts and Oversized Shirt is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/wedge-sneakers-05.jpg",
+        "caption": "Wedge Sneakers With Shorts and Oversized Shirt outfit for women this year."
+      },
+      {
+        "h": "6. Wedge Sneakers With Office Casual Trousers",
+        "text": "Wedge Sneakers With Office Casual Trousers is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/wedge-sneakers-06.jpg",
+        "caption": "Wedge Sneakers With Office Casual Trousers outfit for women this year."
+      },
+      {
+        "h": "7. Wedge Sneakers Street Style With Long Coat",
+        "text": "Wedge Sneakers Street Style With Long Coat is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/wedge-sneakers-07.jpg",
+        "caption": "Wedge Sneakers Street Style With Long Coat outfit for women this year."
+      },
+      {
+        "h": "8. Wedge Sneakers Outfit for Women Over 40",
+        "text": "Wedge Sneakers Outfit for Women Over 40 is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/wedge-sneakers-08.jpg",
+        "caption": "Wedge Sneakers Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "category": "Fashion",
+    "title": "Track Pants Outfits for Women This Year: 15 Polished Gym to Street Looks",
+    "excerpt": "Track pants outfits for women: 15 polished gym to street looks to copy with blazers, sweaters, coats and sneakers this year.",
+    "intro": "Track pants are January's polished comfort piece in the USA and Europe, styled with blazers, sweaters and long coats far beyond the gym. Below are the track pants outfits to copy for gym-to-street days, casual office, travel and weekends, with the tailored-layer formula that makes sporty pants look expensive.",
+    "image": "images/track-pants-01.jpg",
+    "date": "Dec 27, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Track Pants With Blazer and White Tee",
+        "text": "Track Pants With Blazer and White Tee is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/track-pants-01.jpg",
+        "caption": "Track Pants With Blazer and White Tee outfit for women this year."
+      },
+      {
+        "h": "2. Track Pants With Gym Top and Zip Jacket",
+        "text": "Track Pants With Gym Top and Zip Jacket is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/track-pants-02.jpg",
+        "caption": "Track Pants With Gym Top and Zip Jacket outfit for women this year."
+      },
+      {
+        "h": "3. Track Pants With Chunky Sweater and Sneakers",
+        "text": "Track Pants With Chunky Sweater and Sneakers is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/track-pants-03.jpg",
+        "caption": "Track Pants With Chunky Sweater and Sneakers outfit for women this year."
+      },
+      {
+        "h": "4. Track Pants Street Style With Long Coat",
+        "text": "Track Pants Street Style With Long Coat is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/track-pants-04.jpg",
+        "caption": "Track Pants Street Style With Long Coat outfit for women this year."
+      },
+      {
+        "h": "5. Track Pants With Office Casual Shirt",
+        "text": "Track Pants With Office Casual Shirt is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/track-pants-05.jpg",
+        "caption": "Track Pants With Office Casual Shirt outfit for women this year."
+      },
+      {
+        "h": "6. Track Pants With Cardigan for Casual Date",
+        "text": "Track Pants With Cardigan for Casual Date is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/track-pants-06.jpg",
+        "caption": "Track Pants With Cardigan for Casual Date outfit for women this year."
+      },
+      {
+        "h": "7. Track Pants With Winter Coat and Boots",
+        "text": "Track Pants With Winter Coat and Boots is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/track-pants-07.jpg",
+        "caption": "Track Pants With Winter Coat and Boots outfit for women this year."
+      },
+      {
+        "h": "8. Track Pants Outfit for Women Over 40",
+        "text": "Track Pants Outfit for Women Over 40 is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/track-pants-08.jpg",
+        "caption": "Track Pants Outfit for Women Over 40 outfit for women this year."
       }
     ]
   }
