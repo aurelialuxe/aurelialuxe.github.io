@@ -4568,7 +4568,7 @@ window.ARTICLES = [
   {
     "id": 50,
     "category": "Fashion",
-    "title": "10 New Year's Eve Outfits for Women That Turn Every Head",
+    "title": "10 New Year's Eve Outfits for Women That Look Expensive",
     "excerpt": "Gold sequins, black velvet, silver satin and burgundy wrap dresses: ten stunning New Year's Eve outfits for women in 2026, with the shoes, bags and layers that finish every look.",
     "intro": "If you are searching for New Year's Eve outfits for women that actually turn heads, start with texture. Sequins, velvet, satin and metallics catch candlelight and camera flash in a way plain fabric never will, which is why the best New Year party outfits for women in 2026 are built around one shining piece and calm, expensive-looking styling everywhere else. These ten looks cover every invitation, from a rooftop countdown and a black-tie gala to a house party where you still want to look like the best-dressed woman in the room. Each outfit includes who it suits, which shoes and bag to pair, and how to stay warm on a real December 31 night, so you can choose by dress code first and let the sparkle do the rest.",
     "image": "images/nye-outfits-01.jpg",
@@ -4690,7 +4690,7 @@ window.ARTICLES = [
   {
     "id": 51,
     "category": "Fashion",
-    "title": "Sequin Tops and Trousers: 7 Chic New Year Party Outfit Ideas",
+    "title": "7 Sequin New Year's Eve Outfits for Women That Steal the Night",
     "excerpt": "Silver sequin tops with black wide-leg trousers, gold camisoles with cream tailoring and emerald sparkle with white pants: seven chic New Year party outfit ideas built on sequin tops and trousers.",
     "intro": "The smartest New Year party outfit ideas for women in 2026 are not dresses at all. A sequin top with tailored trousers gives you all the sparkle of a party dress with the comfort, warmth and rewear value of separates, and it looks effortlessly chic in photos. Stylists love the formula because you can tune it to any dress code: silver sequins with black wide-leg trousers for a cocktail bar, a gold camisole with cream tailoring for an elegant dinner, or emerald sparkle with white pants for a fresh, fashion-forward countdown look. These seven combinations show exactly which trousers, shoes and bags make a sequin top look expensive, so you can build a New Year's Eve outfit you will wear again long after January.",
     "image": "images/sequin-trousers-01.jpg",
@@ -4779,7 +4779,7 @@ window.ARTICLES = [
   {
     "id": 52,
     "category": "Fashion",
-    "title": "6 Velvet New Year's Eve Dresses for Women That Steal the Night",
+    "title": "6 Velvet New Year's Eve Dresses That Look Expensive All Night",
     "excerpt": "Burgundy velvet midis, gold satin slip gowns and deep purple wrap dresses: the most elegant velvet and satin New Year's Eve dresses for 2026 in rich jewel tones.",
     "intro": "The most elegant New Year's Eve dresses for 2026 are not covered in sequins. Velvet and satin in deep jewel tones, burgundy, gold and purple, look richer, feel warmer and photograph more luxuriously than all-over sparkle, which is why stylists reach for them when the invitation says elegant. Velvet absorbs candlelight for a soft, regal glow, while satin reflects it in a liquid shine that moves with you. These six dresses show how to wear both fabrics in the three colors that flatter almost every woman in evening light, with the shoes, bags and jewelry that complete each look for galas, dinners and midnight countdowns.",
     "image": "images/velvet-satin-01.jpg",
@@ -4857,7 +4857,7 @@ window.ARTICLES = [
   {
     "id": 53,
     "category": "Fashion",
-    "title": "What to Wear on New Year's Eve: 10 Elegant Outfits for Every Party",
+    "title": "What to Wear on New Year's Eve: 10 Outfits That Look Expensive",
     "excerpt": "Rooftop countdowns, house parties, galas and candlelit dinners: exactly what to wear on New Year's Eve for every kind of party, with ten elegant outfits matched to the invitation.",
     "intro": "Deciding what to wear on New Year's Eve is really one question: what kind of party is it? A rooftop countdown, a cosy house party, a black-tie gala and a candlelit dinner each need a different outfit, and the women who look best dressed on December 31 are the ones who matched their look to the invitation instead of just choosing the sparkliest dress. This guide walks through ten elegant New Year's Eve outfits by party type, from a black sequin dress for city lights to a cream knit dress for a family gathering, with the shoes, layers and bags that make each one work in real winter weather. Find your invitation below and you will know exactly what to wear.",
     "image": "images/what-to-wear-nye-10.jpg",
