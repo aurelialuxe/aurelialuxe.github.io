@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (103 articles, 5 per category).
+/* Aurelia Luxe — article data (107 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -9973,6 +9973,406 @@ window.ARTICLES = [
         ],
         "image": "images/downtown-girl-08.jpg",
         "caption": "Downtown girl long grey coat jeans outfit women over 40."
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "category": "Fashion",
+    "title": "Wide-Leg Jeans Outfits for Women This Year: 15 Chic Looks to Copy",
+    "excerpt": "Wide-leg jeans outfits for women: 15 chic looks to copy with long coats, blazers, cardigans, trench coats and loafers this year.",
+    "intro": "Wide-leg jeans are the denim women across the USA, UK and Europe cannot stop searching for, because the relaxed leg looks polished like tailored trousers and feels comfortable all day. Light-wash wide-leg jeans with a camel coat, dark wide-leg jeans with a grey coat and black turtleneck, white wide-leg jeans with a burgundy sweater, wide-leg jeans with a navy blazer for the office, black wide-leg jeans with a red cardigan for date night, and navy wide-leg jeans for women over 40 are the outfits to copy this year. Below are the wide-leg jeans outfits for work, dates, weekends and cold city days, with the fitted-top formula that keeps the volume balanced.",
+    "image": "images/wide-leg-jeans-01.jpg",
+    "date": "Dec 27, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Light-Wash Wide-Leg Jeans With Camel Coat and Cream Knit",
+        "text": "Light-wash wide-leg jeans with a cream fitted knit and a long camel coat is the easiest wide-leg jeans outfit to copy every day. The fitted top balances the wide leg, the camel coat adds warmth and polish, and brown loafers keep it classic. Add a tan shoulder bag and gold hoops for a clean New York to London look.",
+        "bullets": [
+          "Best for: everyday, coffee runs, casual office.",
+          "Pieces: light wide-leg jeans, camel coat, cream knit.",
+          "Tip: fitted tops balance wide legs best."
+        ],
+        "image": "images/wide-leg-jeans-01.jpg",
+        "caption": "Light-wash wide-leg jeans camel coat cream knit outfit women."
+      },
+      {
+        "h": "2. Dark Wide-Leg Jeans With Grey Coat and Black Turtleneck",
+        "text": "Dark wide-leg jeans with a black turtleneck and a long grey coat is polished winter dressing with zero effort. Dark denim reads almost like tailoring, the grey coat lightens the black, and black ankle boots finish the long line. Perfect for London and Paris winter days.",
+        "bullets": [
+          "Best for: office, dinner, city days.",
+          "Pieces: dark wide-leg jeans, grey coat, turtleneck.",
+          "Tip: dark denim dresses up like trousers."
+        ],
+        "image": "images/wide-leg-jeans-02.jpg",
+        "caption": "Dark wide-leg jeans grey coat black turtleneck outfit."
+      },
+      {
+        "h": "3. White Wide-Leg Jeans With Burgundy Sweater and Scarf",
+        "text": "White wide-leg jeans with a burgundy sweater and a camel scarf is the winter-white look women are copying. White denim brightens grey days, burgundy adds rich color near the face, and white sneakers keep it walkable. Add a woven tote for daytime plans.",
+        "bullets": [
+          "Best for: weekends, brunch, travel days.",
+          "Pieces: white wide-leg jeans, burgundy sweater, scarf.",
+          "Tip: winter white looks expensive with burgundy."
+        ],
+        "image": "images/wide-leg-jeans-03.jpg",
+        "caption": "White wide-leg jeans burgundy sweater scarf outfit women."
+      },
+      {
+        "h": "4. Wide-Leg Jeans With Navy Blazer and White Shirt for Office",
+        "text": "Wide-leg jeans with a navy blazer, white shirt and black loafers is the office-casual outfit that looks expensive. The blazer structure keeps denim professional, the white shirt brightens the face, and loafers ground the wide leg. Ideal for creative offices and lunch meetings.",
+        "bullets": [
+          "Best for: office, meetings, lunch dates.",
+          "Pieces: wide-leg jeans, navy blazer, white shirt.",
+          "Tip: half-tuck the shirt to define your waist."
+        ],
+        "image": "images/wide-leg-jeans-04.jpg",
+        "caption": "Wide-leg jeans navy blazer white shirt office outfit."
+      },
+      {
+        "h": "5. Black Wide-Leg Jeans With Red Cardigan for Date Night",
+        "text": "Black wide-leg jeans with a red cardigan over a black top and black heels is the date-night wide-leg look. The red cardigan brings the color, black denim keeps it sleek, and gold jewelry warms the outfit. Perfect for dinner dates in cold weather.",
+        "bullets": [
+          "Best for: date night, dinners, evenings.",
+          "Pieces: black wide-leg jeans, red cardigan, heels.",
+          "Tip: one red piece makes black denim romantic."
+        ],
+        "image": "images/wide-leg-jeans-05.jpg",
+        "caption": "Black wide-leg jeans red cardigan date night outfit."
+      },
+      {
+        "h": "6. Light Wide-Leg Jeans With Striped Sweater and Trench Coat",
+        "text": "Light wide-leg jeans with a striped sweater, beige trench coat and Mary Jane flats is timeless city dressing for rainy days. The trench adds structure, stripes add Parisian polish, and Mary Janes replace sneakers for a styled finish. Add a black crossbody bag.",
+        "bullets": [
+          "Best for: rainy days, everyday, travel.",
+          "Pieces: wide-leg jeans, striped sweater, trench coat.",
+          "Tip: Mary Janes make jeans look styled instantly."
+        ],
+        "image": "images/wide-leg-jeans-06.jpg",
+        "caption": "Wide-leg jeans striped sweater trench coat Mary Jane outfit."
+      },
+      {
+        "h": "7. Dark Wide-Leg Jeans With Chocolate Quarter-Zip and Coat",
+        "text": "Dark wide-leg jeans with a chocolate brown quarter-zip and a long brown coat is the cozy color combination of the season. Chocolate looks rich against dark denim, the long coat lengthens the body, and sneakers keep it walkable all day. Add a cream shoulder bag.",
+        "bullets": [
+          "Best for: weekends, travel, casual days.",
+          "Pieces: dark wide-leg jeans, quarter-zip, brown coat.",
+          "Tip: chocolate and dark denim look rich together."
+        ],
+        "image": "images/wide-leg-jeans-07.jpg",
+        "caption": "Dark wide-leg jeans chocolate quarter-zip coat outfit."
+      },
+      {
+        "h": "8. Navy Wide-Leg Jeans Outfit for Women Over 40",
+        "text": "For women over 40, navy wide-leg jeans with a cream knit and a long navy coat look elegant, modern and comfortable. The high waist and wide leg flatter without squeezing, monochrome navy lengthens the body, and pointed boots finish it. Perfect for work and smart lunches.",
+        "bullets": [
+          "Best for: women over 40, work, lunches.",
+          "Pieces: navy wide-leg jeans, cream knit, long coat.",
+          "Tip: monochrome navy looks taller and polished."
+        ],
+        "image": "images/wide-leg-jeans-08.jpg",
+        "caption": "Navy wide-leg jeans outfit women over 40 elegant."
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "category": "Fashion",
+    "title": "Lace Skirt Outfits for Women This Year: 15 Romantic Looks to Copy",
+    "excerpt": "Lace skirt outfits for women: 15 romantic looks to copy with chunky sweaters, long coats, blazers, cardigans and knee boots.",
+    "intro": "Lace skirts are the romantic piece women across the USA and Europe are searching for again, because lace worn quietly with knits and coats looks expensive, not costume. A black lace midi skirt with a cream sweater and knee boots, a white lace skirt with a burgundy turtleneck and camel coat, a champagne lace-trim satin skirt for date night, a navy lace skirt with a blazer for the office, a burgundy lace skirt with a cream cardigan, and a deep green lace skirt for women over 40 are the outfits to copy this year. Below are the lace skirt outfits for work, dates, weekends and cold city days, with tights and boot styling so lace works all winter.",
+    "image": "images/lace-skirt-01.jpg",
+    "date": "Dec 27, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Lace Midi Skirt With Cream Sweater and Knee Boots",
+        "text": "A black lace midi skirt with a cream chunky sweater, long black coat and knee-high boots is the easiest lace skirt outfit to copy. The cozy knit balances the delicate lace, boots solve the cold, and the long coat keeps it polished. Perfect for city days and dinners.",
+        "bullets": [
+          "Best for: everyday, dinners, city days.",
+          "Pieces: black lace skirt, cream sweater, knee boots.",
+          "Tip: chunky knits make lace look expensive."
+        ],
+        "image": "images/lace-skirt-01.jpg",
+        "caption": "Black lace midi skirt cream sweater knee boots outfit."
+      },
+      {
+        "h": "2. White Lace Skirt With Burgundy Turtleneck and Camel Coat",
+        "text": "A white lace midi skirt with a burgundy turtleneck, camel coat and brown knee boots is romantic winter dressing with warmth. Burgundy against white lace looks rich, the camel coat softens everything, and brown boots ground the outfit for walking.",
+        "bullets": [
+          "Best for: brunch, dates, weekends.",
+          "Pieces: white lace skirt, burgundy turtleneck, camel coat.",
+          "Tip: burgundy makes white lace winter-ready."
+        ],
+        "image": "images/lace-skirt-02.jpg",
+        "caption": "White lace skirt burgundy turtleneck camel coat outfit."
+      },
+      {
+        "h": "3. Champagne Lace-Trim Satin Skirt for Date Night",
+        "text": "A champagne lace-trim satin midi skirt with a black fitted knit and black heels is the date-night lace look women are copying. Satin catches candlelight, the lace hem adds romance, and the simple black top keeps it elegant. Add a small clutch to finish.",
+        "bullets": [
+          "Best for: date night, dinners, evenings.",
+          "Pieces: lace-trim satin skirt, black knit, heels.",
+          "Tip: lace hems photograph beautifully at night."
+        ],
+        "image": "images/lace-skirt-03.jpg",
+        "caption": "Champagne lace-trim satin skirt black knit date outfit."
+      },
+      {
+        "h": "4. Navy Lace Skirt With Blazer and White Shirt for Office",
+        "text": "A navy lace midi skirt with a white shirt, navy blazer and black loafers is the office lace outfit that looks professional. Navy lace reads subtle like texture, the blazer adds structure, and loafers keep it walkable for meetings and lunch.",
+        "bullets": [
+          "Best for: office, meetings, lunch dates.",
+          "Pieces: navy lace skirt, blazer, white shirt.",
+          "Tip: navy lace works like a textured trouser."
+        ],
+        "image": "images/lace-skirt-04.jpg",
+        "caption": "Navy lace skirt blazer white shirt office outfit women."
+      },
+      {
+        "h": "5. Burgundy Lace Skirt With Cream Cardigan and Mary Janes",
+        "text": "A burgundy lace midi skirt with a cream cardigan, sheer tights and Mary Jane flats is sweet daytime lace dressing. The cardigan softens the deep red, tights solve the cold, and Mary Janes add polish. Perfect for brunch and daytime dates.",
+        "bullets": [
+          "Best for: brunch dates, daytime plans.",
+          "Pieces: burgundy lace skirt, cream cardigan, tights.",
+          "Tip: sheer tights keep lace skirts winter-ready."
+        ],
+        "image": "images/lace-skirt-05.jpg",
+        "caption": "Burgundy lace skirt cream cardigan Mary Jane outfit."
+      },
+      {
+        "h": "6. Black Lace Camisole Layered Under Grey Blazer and Trousers",
+        "text": "A black lace-trim camisole under a grey blazer with grey wide-leg trousers and loafers is lace done quietly for the office. Only the lace edge shows, the tailoring keeps it professional, and monochrome grey looks expensive. Ideal for creative offices.",
+        "bullets": [
+          "Best for: office casual, meetings, lunch.",
+          "Pieces: lace camisole, grey blazer, wide trousers.",
+          "Tip: a lace edge is enough, keep the rest tailored."
+        ],
+        "image": "images/lace-skirt-06.jpg",
+        "caption": "Black lace camisole grey blazer wide trousers outfit."
+      },
+      {
+        "h": "7. Ivory Lace Skirt With Chocolate Sweater and Brown Coat",
+        "text": "An ivory lace midi skirt with a chocolate brown sweater, long brown coat and ankle boots is the cozy color combination of the season. Chocolate looks rich against ivory lace, the long coat lengthens the body, and boots keep it grounded all day.",
+        "bullets": [
+          "Best for: weekends, travel, casual days.",
+          "Pieces: ivory lace skirt, chocolate sweater, coat.",
+          "Tip: chocolate and ivory is the new black and white."
+        ],
+        "image": "images/lace-skirt-07.jpg",
+        "caption": "Ivory lace skirt chocolate sweater brown coat outfit."
+      },
+      {
+        "h": "8. Deep Green Lace Skirt Outfit for Women Over 40",
+        "text": "For women over 40, a deep green lace midi skirt with a cream knit and a long camel coat looks elegant and modern. Jewel-tone lace flatters every skin tone, the cream knit brightens the face, and pointed boots finish the long line for lunch and events.",
+        "bullets": [
+          "Best for: women over 40, lunch, events.",
+          "Pieces: green lace skirt, cream knit, camel coat.",
+          "Tip: jewel-tone lace needs almost no jewelry."
+        ],
+        "image": "images/lace-skirt-08.jpg",
+        "caption": "Deep green lace skirt outfit women over 40 elegant."
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "category": "Fashion",
+    "title": "Poetcore Outfits for Women This Year: 15 Cozy Literary Looks to Copy",
+    "excerpt": "Poetcore outfits for women: 15 cozy literary looks to copy with oversized turtlenecks, pleated skirts, vintage blazers and satchels.",
+    "intro": "Poetcore is the cozy literary style women across the USA and Europe are searching for, because oversized turtlenecks, pleated midi skirts and vintage blazers look romantic, warm and expensive at once. A cream turtleneck with a grey pleated skirt and satchel, a tweed blazer with a brown pleated skirt, a charcoal sweater with a black pleated skirt and long coat, a burgundy turtleneck with a plaid pleated skirt, a cable knit with cream trousers and trench coat, and a camel poetcore outfit for women over 40 are the looks to copy this year. Below are the poetcore outfits for bookshops, offices, dates and cold city days, with tights and boot styling for real winter.",
+    "image": "images/poetcore-01.jpg",
+    "date": "Dec 27, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cream Oversized Turtleneck With Grey Pleated Midi Skirt",
+        "text": "A cream oversized turtleneck with a grey pleated midi skirt, camel knee boots and a brown satchel is the poetcore signature. The borrowed-feeling knit contrasts the neat pleats, boots solve the cold, and the satchel finishes the literary look. Perfect for bookshop days.",
+        "bullets": [
+          "Best for: everyday, bookshops, weekends.",
+          "Pieces: cream turtleneck, pleated skirt, satchel.",
+          "Tip: one oversized knit plus neat pleats is the formula."
+        ],
+        "image": "images/poetcore-01.jpg",
+        "caption": "Poetcore cream turtleneck grey pleated skirt satchel outfit."
+      },
+      {
+        "h": "2. Vintage Tweed Blazer With Brown Pleated Skirt and Loafers",
+        "text": "A brown vintage tweed blazer over a cream turtleneck with a brown pleated midi skirt, sheer tights and loafers is poetcore grown up. Tweed texture looks expensive, pleats move beautifully, and loafers keep it walkable for office and lunch.",
+        "bullets": [
+          "Best for: office, lunch, city days.",
+          "Pieces: tweed blazer, pleated skirt, loafers.",
+          "Tip: tweed blazers make simple outfits look styled."
+        ],
+        "image": "images/poetcore-02.jpg",
+        "caption": "Poetcore tweed blazer brown pleated skirt loafers outfit."
+      },
+      {
+        "h": "3. Charcoal Sweater With Black Pleated Skirt and Long Coat",
+        "text": "A charcoal oversized sweater with a black pleated midi skirt, long grey coat and ankle boots is moody poetcore for cold days. Monochrome grey and black lengthen the body, pleats add movement, and boots handle wet pavements in London and Berlin.",
+        "bullets": [
+          "Best for: cold days, city walks, dinners.",
+          "Pieces: charcoal sweater, black pleated skirt, coat.",
+          "Tip: monochrome layers look taller and polished."
+        ],
+        "image": "images/poetcore-03.jpg",
+        "caption": "Poetcore charcoal sweater black pleated skirt coat outfit."
+      },
+      {
+        "h": "4. Burgundy Turtleneck With Plaid Pleated Skirt and Long Coat",
+        "text": "A burgundy turtleneck with a plaid pleated midi skirt, long black coat, sheer tights and Mary Jane flats is romantic poetcore with color. Plaid adds pattern, burgundy warms the face, and the long coat keeps it winter-proof for dates and dinners.",
+        "bullets": [
+          "Best for: dates, dinners, evenings.",
+          "Pieces: burgundy turtleneck, plaid skirt, long coat.",
+          "Tip: plaid pleats are the poetcore pattern to try."
+        ],
+        "image": "images/poetcore-04.jpg",
+        "caption": "Poetcore burgundy turtleneck plaid pleated skirt outfit."
+      },
+      {
+        "h": "5. Cable Knit With Cream Wide-Leg Trousers and Trench Coat",
+        "text": "A beige cable-knit sweater with cream wide-leg trousers, a trench coat and brown loafers is soft poetcore for travel days. Chunky texture contrasts fluid trousers, the trench adds structure, and loafers keep it comfortable for long city walks.",
+        "bullets": [
+          "Best for: travel, weekends, casual days.",
+          "Pieces: cable knit, cream trousers, trench coat.",
+          "Tip: half-tuck chunky knits to define your waist."
+        ],
+        "image": "images/poetcore-05.jpg",
+        "caption": "Poetcore cable knit cream trousers trench coat outfit."
+      },
+      {
+        "h": "6. Olive Cardigan With White Shirt and Brown Pleated Skirt",
+        "text": "An olive oversized cardigan over a white shirt with a brown pleated midi skirt, sheer tights, loafers and a satchel is cozy poetcore color. Olive and brown look rich together, the white shirt brightens the face, and the satchel carries books and everything else.",
+        "bullets": [
+          "Best for: everyday, classes, coffee runs.",
+          "Pieces: olive cardigan, white shirt, pleated skirt.",
+          "Tip: olive and chocolate brown always look rich."
+        ],
+        "image": "images/poetcore-06.jpg",
+        "caption": "Poetcore olive cardigan brown pleated skirt satchel outfit."
+      },
+      {
+        "h": "7. Navy Turtleneck With Vintage Blazer and Grey Trousers for Office",
+        "text": "A navy turtleneck with a vintage navy blazer, grey wide-leg trousers and black loafers is the office poetcore outfit. The blazer adds structure, grey trousers move elegantly, and the turtleneck replaces a shirt for warmth. Add a black tote for meetings.",
+        "bullets": [
+          "Best for: office, meetings, smart days.",
+          "Pieces: navy turtleneck, blazer, grey trousers.",
+          "Tip: turtlenecks under blazers look expensive."
+        ],
+        "image": "images/poetcore-07.jpg",
+        "caption": "Poetcore navy turtleneck blazer grey trousers office outfit."
+      },
+      {
+        "h": "8. Camel Poetcore Outfit for Women Over 40",
+        "text": "For women over 40, a camel turtleneck with a chocolate pleated midi skirt, long camel coat, sheer tights and pointed boots looks elegant and modern. Tonal camel and chocolate lengthen the body, pleats flatter movement, and gold earrings warm the look for lunch and events.",
+        "bullets": [
+          "Best for: women over 40, lunch, events.",
+          "Pieces: camel turtleneck, pleated skirt, long coat.",
+          "Tip: tonal camel layers never date."
+        ],
+        "image": "images/poetcore-08.jpg",
+        "caption": "Poetcore camel turtleneck pleated skirt outfit over 40."
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "category": "Fashion",
+    "title": "Glamoratti Outfits for Women This Year: 15 Bold Luxury Looks to Steal Her Look",
+    "excerpt": "Glamoratti outfits for women: 15 bold luxury looks to steal her look, from sculpted suits and funnel necks to chunky gold jewelry.",
+    "intro": "Glamoratti is the bold luxury style women across the USA and Europe are searching for, because sculpted shoulders, baggy tailored suits and chunky gold jewelry make an outfit look like it has somewhere important to be. A black sculpted-shoulder suit with gold earrings, a cream oversized suit, a burgundy funnel-neck suit, a navy baggy suit for the office, a red strong-shoulder blazer for date night, an emerald tailored suit for evenings, and a charcoal glamoratti suit for women over 40 are the looks to steal this year. Below are the glamoratti outfits for work, dinners, events and cold city days, with the one-statement-piece formula that keeps bold tailoring wearable.",
+    "image": "images/glamoratti-01.jpg",
+    "date": "Dec 27, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Sculpted-Shoulder Baggy Suit With Chunky Gold Earrings",
+        "text": "A black sculpted-shoulder baggy suit over a white top with chunky gold earrings and black heels is the glamoratti signature. Strong shoulders create presence, wide trousers move like evening wear, and gold jewelry finishes the luxury look for dinners and events.",
+        "bullets": [
+          "Best for: dinners, events, evenings.",
+          "Pieces: black baggy suit, white top, gold earrings.",
+          "Tip: strong shoulders plus gold is the formula."
+        ],
+        "image": "images/glamoratti-01.jpg",
+        "caption": "Glamoratti black sculpted suit chunky gold earrings outfit."
+      },
+      {
+        "h": "2. Cream Oversized Tailored Suit With Gold Necklace",
+        "text": "A cream oversized tailored suit with a cream top, chunky gold necklace and tan heels is soft glamoratti for daytime luxury. Tonal cream looks expensive, the relaxed suit moves beautifully, and gold warms the pale palette for lunch and city days.",
+        "bullets": [
+          "Best for: lunch, city days, events.",
+          "Pieces: cream oversized suit, gold necklace, heels.",
+          "Tip: tonal cream suits read quiet luxury, louder."
+        ],
+        "image": "images/glamoratti-02.jpg",
+        "caption": "Glamoratti cream oversized tailored suit gold necklace outfit."
+      },
+      {
+        "h": "3. Burgundy Funnel-Neck Jacket Suit With Gold Jewelry",
+        "text": "A burgundy funnel-neck jacket with matching wide trousers, gold jewelry and a quilted bag is glamoratti color at its richest. The high collar frames the face, burgundy flatters every skin tone, and matching trousers lengthen the body for evenings.",
+        "bullets": [
+          "Best for: evenings, dinners, parties.",
+          "Pieces: burgundy funnel-neck suit, gold jewelry.",
+          "Tip: funnel necks replace necklaces, add earrings."
+        ],
+        "image": "images/glamoratti-03.jpg",
+        "caption": "Glamoratti burgundy funnel-neck suit gold jewelry outfit."
+      },
+      {
+        "h": "4. Navy Baggy Suit With Striped Shirt and Loafers for Office",
+        "text": "A navy baggy suit over a blue striped shirt with black loafers is the office glamoratti outfit. Sculpted shoulders keep it powerful, the striped shirt adds polish, and loafers make wide trousers walkable for meetings and lunch.",
+        "bullets": [
+          "Best for: office, meetings, lunch dates.",
+          "Pieces: navy baggy suit, striped shirt, loafers.",
+          "Tip: loafers ground baggy suits for work."
+        ],
+        "image": "images/glamoratti-04.jpg",
+        "caption": "Glamoratti navy baggy suit striped shirt loafers outfit."
+      },
+      {
+        "h": "5. Red Strong-Shoulder Blazer With Black Wide Trousers",
+        "text": "A red tailored blazer with strong shoulders over a black top and black wide-leg trousers with gold hoops is the date-night glamoratti look. Red brings the drama, black keeps it sleek, and gold hoops warm the outfit for dinner.",
+        "bullets": [
+          "Best for: date night, dinners, evenings.",
+          "Pieces: red blazer, black wide trousers, gold hoops.",
+          "Tip: one bold blazer is a whole outfit."
+        ],
+        "image": "images/glamoratti-05.jpg",
+        "caption": "Glamoratti red strong-shoulder blazer black trousers outfit."
+      },
+      {
+        "h": "6. Chocolate Brown Suit With Cream Turtleneck and Ankle Boots",
+        "text": "A chocolate brown tailored suit over a cream turtleneck with gold bracelet and brown ankle boots is cozy glamoratti for cold days. Chocolate looks rich against cream, the turtleneck adds warmth, and boots handle winter streets in Paris and New York.",
+        "bullets": [
+          "Best for: cold days, city walks, dinners.",
+          "Pieces: chocolate suit, cream turtleneck, boots.",
+          "Tip: turtlenecks make suits winter-ready."
+        ],
+        "image": "images/glamoratti-06.jpg",
+        "caption": "Glamoratti chocolate brown suit cream turtleneck outfit."
+      },
+      {
+        "h": "7. Emerald Green Tailored Suit for Evening Glam",
+        "text": "An emerald green tailored suit over a black top with gold earrings, gold necklace and a black clutch is pure evening glamoratti. Jewel-tone tailoring photographs beautifully, sculpted shoulders add presence, and minimal extras keep the suit the statement.",
+        "bullets": [
+          "Best for: galas, formal evenings, celebrations.",
+          "Pieces: emerald suit, black top, gold jewelry.",
+          "Tip: jewel-tone suits need almost no extras."
+        ],
+        "image": "images/glamoratti-07.jpg",
+        "caption": "Glamoratti emerald green tailored suit evening outfit."
+      },
+      {
+        "h": "8. Charcoal Glamoratti Suit Outfit for Women Over 40",
+        "text": "For women over 40, a charcoal sculpted suit over a cream blouse with a chunky gold necklace and pointed heels looks powerful and elegant. The defined shoulder and wide trouser flatter without squeezing, cream brightens the face, and gold jewelry finishes it for events and lunch.",
+        "bullets": [
+          "Best for: women over 40, events, lunch.",
+          "Pieces: charcoal suit, cream blouse, gold necklace.",
+          "Tip: chunky gold lifts charcoal tailoring instantly."
+        ],
+        "image": "images/glamoratti-08.jpg",
+        "caption": "Glamoratti charcoal suit outfit women over 40 elegant."
       }
     ]
   }
