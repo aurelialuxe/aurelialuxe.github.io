@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (111 articles, 5 per category).
+/* Aurelia Luxe — article data (115 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -10773,6 +10773,406 @@ window.ARTICLES = [
         ],
         "image": "images/track-pants-08.jpg",
         "caption": "Track Pants Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "category": "Fashion",
+    "title": "Taylor Swift Showgirl Aesthetic Outfits for Women This Year: 15 Glam Looks to Copy",
+    "excerpt": "Showgirl aesthetic outfits for women: 15 glam Taylor Swift inspired looks to copy with sequins, feathers and corsets this year.",
+    "intro": "The showgirl aesthetic is the fastest rising fashion search in the USA, up 945% on Pinterest, and Taylor Swift inspired glam is how women are wearing it without looking like a costume. One sequin, feather or corset piece with simple trousers, jeans or a long coat is the formula. Below are the showgirl outfits to copy for parties, date nights and events, elegant at every age.",
+    "image": "images/showgirl-01.jpg",
+    "date": "Dec 28, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Gold Sequin Dress Showgirl Look",
+        "text": "Gold Sequin Dress Showgirl Look is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/showgirl-01.jpg",
+        "caption": "Gold Sequin Dress Showgirl Look outfit for women this year."
+      },
+      {
+        "h": "2. Feather Trim Top With Black Trousers",
+        "text": "Feather Trim Top With Black Trousers is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/showgirl-02.jpg",
+        "caption": "Feather Trim Top With Black Trousers outfit for women this year."
+      },
+      {
+        "h": "3. Silver Corset Top With Satin Skirt",
+        "text": "Silver Corset Top With Satin Skirt is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/showgirl-03.jpg",
+        "caption": "Silver Corset Top With Satin Skirt outfit for women this year."
+      },
+      {
+        "h": "4. Burgundy Sequin Mini Dress With Long Coat",
+        "text": "Burgundy Sequin Mini Dress With Long Coat is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/showgirl-04.jpg",
+        "caption": "Burgundy Sequin Mini Dress With Long Coat outfit for women this year."
+      },
+      {
+        "h": "5. Rhinestone Top With Wide-Leg Jeans",
+        "text": "Rhinestone Top With Wide-Leg Jeans is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/showgirl-05.jpg",
+        "caption": "Rhinestone Top With Wide-Leg Jeans outfit for women this year."
+      },
+      {
+        "h": "6. Blush Feather Dress for Date Night",
+        "text": "Blush Feather Dress for Date Night is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/showgirl-06.jpg",
+        "caption": "Blush Feather Dress for Date Night outfit for women this year."
+      },
+      {
+        "h": "7. Black Sequin Jumpsuit Evening Look",
+        "text": "Black Sequin Jumpsuit Evening Look is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/showgirl-07.jpg",
+        "caption": "Black Sequin Jumpsuit Evening Look outfit for women this year."
+      },
+      {
+        "h": "8. Showgirl Outfit for Women Over 40",
+        "text": "Showgirl Outfit for Women Over 40 is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/showgirl-08.jpg",
+        "caption": "Showgirl Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "category": "Fashion",
+    "title": "Moto Boho Outfits for Women This Year: 15 Edgy Looks to Steal Her Look",
+    "excerpt": "Moto boho outfits for women: 15 edgy looks to steal her look with fringe leather jackets, printed skirts and studded boots.",
+    "intro": "Moto boho is bohemian style with motorcycle attitude, and boho outfit searches are up 755% as women in the USA and Europe mix fringe leather jackets, printed midi skirts, lace dresses and studded boots. Below are the moto boho outfits to copy for weekends, festivals, casual dates and everyday street style, soft and edgy in one look.",
+    "image": "images/moto-boho-01.jpg",
+    "date": "Dec 28, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Fringe Leather Jacket With Floral Midi Skirt",
+        "text": "Fringe Leather Jacket With Floral Midi Skirt is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/moto-boho-01.jpg",
+        "caption": "Fringe Leather Jacket With Floral Midi Skirt outfit for women this year."
+      },
+      {
+        "h": "2. Suede Jacket With Lace Dress and Boots",
+        "text": "Suede Jacket With Lace Dress and Boots is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/moto-boho-02.jpg",
+        "caption": "Suede Jacket With Lace Dress and Boots outfit for women this year."
+      },
+      {
+        "h": "3. Printed Maxi Skirt With Studded Boots",
+        "text": "Printed Maxi Skirt With Studded Boots is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/moto-boho-03.jpg",
+        "caption": "Printed Maxi Skirt With Studded Boots outfit for women this year."
+      },
+      {
+        "h": "4. Brown Leather Jacket With White Boho Dress",
+        "text": "Brown Leather Jacket With White Boho Dress is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/moto-boho-04.jpg",
+        "caption": "Brown Leather Jacket With White Boho Dress outfit for women this year."
+      },
+      {
+        "h": "5. Fringe Vest With Jeans and Moto Boots",
+        "text": "Fringe Vest With Jeans and Moto Boots is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/moto-boho-05.jpg",
+        "caption": "Fringe Vest With Jeans and Moto Boots outfit for women this year."
+      },
+      {
+        "h": "6. Crochet Top With Denim Skirt",
+        "text": "Crochet Top With Denim Skirt is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/moto-boho-06.jpg",
+        "caption": "Crochet Top With Denim Skirt outfit for women this year."
+      },
+      {
+        "h": "7. Long Printed Dress With Leather Belt",
+        "text": "Long Printed Dress With Leather Belt is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/moto-boho-07.jpg",
+        "caption": "Long Printed Dress With Leather Belt outfit for women this year."
+      },
+      {
+        "h": "8. Moto Boho Outfit for Women Over 40",
+        "text": "Moto Boho Outfit for Women Over 40 is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/moto-boho-08.jpg",
+        "caption": "Moto Boho Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "category": "Fashion",
+    "title": "Retro Sneakers Outfits for Women This Year: 15 Chic Looks to Copy",
+    "excerpt": "Retro sneakers outfits for women: 15 chic looks to copy with jeans, dresses, office trousers, skirts and coats this year.",
+    "intro": "Slim low-profile retro sneakers are the shoe surge of the year, with searches up 2,806% in the USA, because they make jeans, dresses and office trousers look styled without heels. Below are the retro sneakers outfits to copy for everyday, office casual, travel and weekends, with the color formulas that look expensive.",
+    "image": "images/retro-sneakers-01.jpg",
+    "date": "Dec 28, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. White Retro Sneakers With Straight Jeans",
+        "text": "White Retro Sneakers With Straight Jeans is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/retro-sneakers-01.jpg",
+        "caption": "White Retro Sneakers With Straight Jeans outfit for women this year."
+      },
+      {
+        "h": "2. Red Retro Sneakers With Midi Dress",
+        "text": "Red Retro Sneakers With Midi Dress is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/retro-sneakers-02.jpg",
+        "caption": "Red Retro Sneakers With Midi Dress outfit for women this year."
+      },
+      {
+        "h": "3. Retro Sneakers With Office Trousers and Blazer",
+        "text": "Retro Sneakers With Office Trousers and Blazer is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/retro-sneakers-03.jpg",
+        "caption": "Retro Sneakers With Office Trousers and Blazer outfit for women this year."
+      },
+      {
+        "h": "4. Retro Sneakers With Satin Skirt and Sweater",
+        "text": "Retro Sneakers With Satin Skirt and Sweater is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/retro-sneakers-04.jpg",
+        "caption": "Retro Sneakers With Satin Skirt and Sweater outfit for women this year."
+      },
+      {
+        "h": "5. Retro Sneakers With Wide-Leg Jeans and Coat",
+        "text": "Retro Sneakers With Wide-Leg Jeans and Coat is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/retro-sneakers-05.jpg",
+        "caption": "Retro Sneakers With Wide-Leg Jeans and Coat outfit for women this year."
+      },
+      {
+        "h": "6. Retro Sneakers With Shorts and Oversized Shirt",
+        "text": "Retro Sneakers With Shorts and Oversized Shirt is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/retro-sneakers-06.jpg",
+        "caption": "Retro Sneakers With Shorts and Oversized Shirt outfit for women this year."
+      },
+      {
+        "h": "7. Retro Sneakers Gym to Street Look",
+        "text": "Retro Sneakers Gym to Street Look is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/retro-sneakers-07.jpg",
+        "caption": "Retro Sneakers Gym to Street Look outfit for women this year."
+      },
+      {
+        "h": "8. Retro Sneakers Outfit for Women Over 40",
+        "text": "Retro Sneakers Outfit for Women Over 40 is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/retro-sneakers-08.jpg",
+        "caption": "Retro Sneakers Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "category": "Fashion",
+    "title": "Mesh Flats Outfits for Women This Year: 15 Elegant Looks to Copy",
+    "excerpt": "Mesh flats outfits for women: 15 elegant looks to copy with jeans, dresses, office trousers and skirts this year.",
+    "intro": "Sheer mesh flats are rising fast, searches up 312%, as the elegant flat women in the USA and Europe wear with jeans, dresses and office trousers instead of heels. Below are the mesh flats outfits to copy for office, brunch, date night and everyday polish, with comfort tips so the sheer shoe never rubs.",
+    "image": "images/mesh-flats-01.jpg",
+    "date": "Dec 28, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Mesh Flats With Straight Jeans",
+        "text": "Black Mesh Flats With Straight Jeans is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/mesh-flats-01.jpg",
+        "caption": "Black Mesh Flats With Straight Jeans outfit for women this year."
+      },
+      {
+        "h": "2. Nude Mesh Flats With Floral Midi Dress",
+        "text": "Nude Mesh Flats With Floral Midi Dress is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/mesh-flats-02.jpg",
+        "caption": "Nude Mesh Flats With Floral Midi Dress outfit for women this year."
+      },
+      {
+        "h": "3. Mesh Flats With Office Trousers and White Shirt",
+        "text": "Mesh Flats With Office Trousers and White Shirt is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/mesh-flats-03.jpg",
+        "caption": "Mesh Flats With Office Trousers and White Shirt outfit for women this year."
+      },
+      {
+        "h": "4. Red Mesh Flats With Satin Skirt",
+        "text": "Red Mesh Flats With Satin Skirt is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/mesh-flats-04.jpg",
+        "caption": "Red Mesh Flats With Satin Skirt outfit for women this year."
+      },
+      {
+        "h": "5. Mesh Flats With White Summer Dress",
+        "text": "Mesh Flats With White Summer Dress is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/mesh-flats-05.jpg",
+        "caption": "Mesh Flats With White Summer Dress outfit for women this year."
+      },
+      {
+        "h": "6. Mesh Flats With Wide-Leg Trousers and Blazer",
+        "text": "Mesh Flats With Wide-Leg Trousers and Blazer is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/mesh-flats-06.jpg",
+        "caption": "Mesh Flats With Wide-Leg Trousers and Blazer outfit for women this year."
+      },
+      {
+        "h": "7. Mesh Flats With Slip Dress for Date Night",
+        "text": "Mesh Flats With Slip Dress for Date Night is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/mesh-flats-07.jpg",
+        "caption": "Mesh Flats With Slip Dress for Date Night outfit for women this year."
+      },
+      {
+        "h": "8. Mesh Flats Outfit for Women Over 40",
+        "text": "Mesh Flats Outfit for Women Over 40 is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/mesh-flats-08.jpg",
+        "caption": "Mesh Flats Outfit for Women Over 40 outfit for women this year."
       }
     ]
   }
