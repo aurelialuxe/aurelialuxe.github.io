@@ -6379,7 +6379,7 @@ window.ARTICLES = [
   {
     "id": 68,
     "category": "Fashion",
-    "title": "Winter Work Outfits for Women This Year: 12 Warm Polished Office Looks With Boots",
+    "title": "12 Winter Work Outfits for Women That Look Expensive and Polished",
     "excerpt": "Winter work outfits for women this year: warm polished office looks with wool coats, sweater dresses, tailored trousers and boots for cold commutes and heated offices.",
     "intro": "Winter work outfits have to solve two climates in one day: a freezing commute and a heated office. The women who look polished all winter use one formula, a warm coat that does the outdoor work, a fine knit or blazer that looks finished at the desk, and boots that handle slush without ruining the outfit. Bulky sweaters under coats are the classic mistake; thin merino, cashmere-blend knits and removable layers keep you comfortable from the train to the meeting room. Below are the winter office outfits to copy this year, from business professional suits to business casual sweater dresses, in the colors that mix all season: charcoal, camel, cream, burgundy, chocolate and emerald.",
     "image": "images/winter-work-outfits-01.jpg",
@@ -7579,7 +7579,7 @@ window.ARTICLES = [
   {
     "id": 80,
     "category": "Fashion",
-    "title": "Leather Pants Outfits for Women This Year: 12 Warm Chic Looks for Day and Night",
+    "title": "12 Leather Pants Outfits for Women That Look Expensive Day and Night",
     "excerpt": "Leather pants outfits for women this year: 12 warm chic looks with sweaters, blazers and boots for day and night. Copy these expensive-looking outfits!",
     "intro": "Leather pants are the winter piece that makes every outfit look intentional. Fashion editors in London and New York are wearing straight-leg leather trousers with everything from chunky knits to ballet flats, and women across the USA and Europe love them because they block wind, wipe clean in rain and snow, and instantly elevate a plain sweater. The secret is balance: soft knit or satin on top, a coat with some length, and boots or flats that match the mood. Below are the 12 leather pants outfits to copy this year, from office polish to evening glamour, including flattering options for women over 40 and curvier bodies.",
     "image": "images/leather-pants-01.jpg",
@@ -8079,7 +8079,7 @@ window.ARTICLES = [
   {
     "id": 85,
     "category": "Fashion",
-    "title": "Purple Sweater Outfits for Women This Year: 12 Royal Chic Looks That Look Expensive",
+    "title": "12 Purple Sweater Outfits for Women That Look Chic and Expensive",
     "excerpt": "Purple sweater outfits for women this year: 12 royal chic looks with black trousers, satin skirts and jeans. Copy this trending winter color!",
     "intro": "Royal purple is the surprise color of this winter, with purple sweater searches climbing fast in the USA and the shade showing up from Paris runways to London high streets. The good news: purple is far easier to wear than it looks. Treat deep royal purple and plum like a rich neutral with black, cream, chocolate and burgundy, or soften it with lilac and lavender for daytime. Below are the 12 purple sweater outfits to copy this year, from office polish to evening glamour, including elegant options for women over 40.",
     "image": "images/purple-sweater-01.jpg",
