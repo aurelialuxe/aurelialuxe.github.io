@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (115 articles, 5 per category).
+/* Aurelia Luxe — article data (119 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -11173,6 +11173,406 @@ window.ARTICLES = [
         ],
         "image": "images/mesh-flats-08.jpg",
         "caption": "Mesh Flats Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "category": "Fashion",
+    "title": "Old Money Outfits for Women This Year: 15 Elegant Looks to Copy",
+    "excerpt": "Old money outfits for women: 15 elegant looks to copy with cream knits, navy blazers, camel coats, loafers and pearls this year.",
+    "intro": "Old money style is quiet luxury with heritage polish, and old money outfits are one of the most searched fashion styles in the USA because they look expensive without logos. Cream knits, navy blazers, camel coats, tailored trousers, loafers and pearls are the formula. Below are the old money outfits to copy for office, brunch, travel and everyday elegance, timeless at every age.",
+    "image": "images/old-money-01.jpg",
+    "date": "Dec 28, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cream Knit With Tailored Trousers and Loafers",
+        "text": "Cream Knit With Tailored Trousers and Loafers is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/old-money-01.jpg",
+        "caption": "Cream Knit With Tailored Trousers and Loafers outfit for women this year."
+      },
+      {
+        "h": "2. Navy Blazer With White Shirt and Pleated Skirt",
+        "text": "Navy Blazer With White Shirt and Pleated Skirt is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/old-money-02.jpg",
+        "caption": "Navy Blazer With White Shirt and Pleated Skirt outfit for women this year."
+      },
+      {
+        "h": "3. Camel Coat With Cashmere Sweater",
+        "text": "Camel Coat With Cashmere Sweater is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/old-money-03.jpg",
+        "caption": "Camel Coat With Cashmere Sweater outfit for women this year."
+      },
+      {
+        "h": "4. Tweed Jacket With Pearl Necklace",
+        "text": "Tweed Jacket With Pearl Necklace is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/old-money-04.jpg",
+        "caption": "Tweed Jacket With Pearl Necklace outfit for women this year."
+      },
+      {
+        "h": "5. Beige Trench Coat With Silk Scarf",
+        "text": "Beige Trench Coat With Silk Scarf is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/old-money-05.jpg",
+        "caption": "Beige Trench Coat With Silk Scarf outfit for women this year."
+      },
+      {
+        "h": "6. Burgundy Sweater With White Trousers",
+        "text": "Burgundy Sweater With White Trousers is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/old-money-06.jpg",
+        "caption": "Burgundy Sweater With White Trousers outfit for women this year."
+      },
+      {
+        "h": "7. Plaid Blazer With Loafers and Jeans",
+        "text": "Plaid Blazer With Loafers and Jeans is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/old-money-07.jpg",
+        "caption": "Plaid Blazer With Loafers and Jeans outfit for women this year."
+      },
+      {
+        "h": "8. Old Money Outfit for Women Over 40",
+        "text": "Old Money Outfit for Women Over 40 is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/old-money-08.jpg",
+        "caption": "Old Money Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "category": "Fashion",
+    "title": "Capsule Wardrobe Outfits for Women This Year: 15 Easy Looks From 10 Pieces",
+    "excerpt": "Capsule wardrobe outfits for women: 15 easy looks to copy from 10 neutral pieces, jeans, blazer, trench, dress and loafers.",
+    "intro": "A capsule wardrobe is the smartest way to dress well every day, and capsule wardrobe searches keep rising in the USA and Europe as women build more outfits from fewer pieces. Ten neutral pieces, jeans, trousers, a blazer, a trench, knitwear and a black dress, can make weeks of looks. Below are the capsule wardrobe outfits to copy for office, weekends, travel and dates.",
+    "image": "images/capsule-wardrobe-01.jpg",
+    "date": "Dec 28, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. White Shirt With Blue Jeans and Loafers",
+        "text": "White Shirt With Blue Jeans and Loafers is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/capsule-wardrobe-01.jpg",
+        "caption": "White Shirt With Blue Jeans and Loafers outfit for women this year."
+      },
+      {
+        "h": "2. Black Blazer With White Tee and Trousers",
+        "text": "Black Blazer With White Tee and Trousers is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/capsule-wardrobe-02.jpg",
+        "caption": "Black Blazer With White Tee and Trousers outfit for women this year."
+      },
+      {
+        "h": "3. Beige Trench With Striped Top and Jeans",
+        "text": "Beige Trench With Striped Top and Jeans is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/capsule-wardrobe-03.jpg",
+        "caption": "Beige Trench With Striped Top and Jeans outfit for women this year."
+      },
+      {
+        "h": "4. Navy Sweater With White Trousers",
+        "text": "Navy Sweater With White Trousers is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/capsule-wardrobe-04.jpg",
+        "caption": "Navy Sweater With White Trousers outfit for women this year."
+      },
+      {
+        "h": "5. Little Black Dress With Gold Jewelry",
+        "text": "Little Black Dress With Gold Jewelry is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/capsule-wardrobe-05.jpg",
+        "caption": "Little Black Dress With Gold Jewelry outfit for women this year."
+      },
+      {
+        "h": "6. Denim Jacket With White Midi Dress",
+        "text": "Denim Jacket With White Midi Dress is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/capsule-wardrobe-06.jpg",
+        "caption": "Denim Jacket With White Midi Dress outfit for women this year."
+      },
+      {
+        "h": "7. Camel Cardigan With Satin Skirt",
+        "text": "Camel Cardigan With Satin Skirt is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/capsule-wardrobe-07.jpg",
+        "caption": "Camel Cardigan With Satin Skirt outfit for women this year."
+      },
+      {
+        "h": "8. Capsule Wardrobe Outfit for Women Over 40",
+        "text": "Capsule Wardrobe Outfit for Women Over 40 is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/capsule-wardrobe-08.jpg",
+        "caption": "Capsule Wardrobe Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "category": "Fashion",
+    "title": "Barrel Jeans Outfits for Women This Year: 15 Chic Looks to Copy",
+    "excerpt": "Barrel jeans outfits for women: 15 chic looks to copy with blazers, fitted tops, sweaters, coats, heels and sneakers this year.",
+    "intro": "Barrel jeans are the curved denim shape women in the USA keep searching for, because the wide barrel leg makes simple tops look styled. A fitted top, cropped sweater or tucked shirt balances the volume every time. Below are the barrel jeans outfits to copy for everyday, office casual, date night and winter, with the shoe formulas that work.",
+    "image": "images/barrel-jeans-01.jpg",
+    "date": "Dec 28, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Barrel Jeans With White Shirt and Loafers",
+        "text": "Barrel Jeans With White Shirt and Loafers is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/barrel-jeans-01.jpg",
+        "caption": "Barrel Jeans With White Shirt and Loafers outfit for women this year."
+      },
+      {
+        "h": "2. Barrel Jeans With Fitted Black Top and Heels",
+        "text": "Barrel Jeans With Fitted Black Top and Heels is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/barrel-jeans-02.jpg",
+        "caption": "Barrel Jeans With Fitted Black Top and Heels outfit for women this year."
+      },
+      {
+        "h": "3. Barrel Jeans With Oversized Blazer and Sneakers",
+        "text": "Barrel Jeans With Oversized Blazer and Sneakers is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/barrel-jeans-03.jpg",
+        "caption": "Barrel Jeans With Oversized Blazer and Sneakers outfit for women this year."
+      },
+      {
+        "h": "4. Barrel Jeans With Striped Sweater and Ballet Flats",
+        "text": "Barrel Jeans With Striped Sweater and Ballet Flats is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/barrel-jeans-04.jpg",
+        "caption": "Barrel Jeans With Striped Sweater and Ballet Flats outfit for women this year."
+      },
+      {
+        "h": "5. Barrel Jeans With Denim Jacket and White Tee",
+        "text": "Barrel Jeans With Denim Jacket and White Tee is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/barrel-jeans-05.jpg",
+        "caption": "Barrel Jeans With Denim Jacket and White Tee outfit for women this year."
+      },
+      {
+        "h": "6. Barrel Jeans With Satin Camisole for Date Night",
+        "text": "Barrel Jeans With Satin Camisole for Date Night is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/barrel-jeans-06.jpg",
+        "caption": "Barrel Jeans With Satin Camisole for Date Night outfit for women this year."
+      },
+      {
+        "h": "7. Barrel Jeans With Long Coat in Winter",
+        "text": "Barrel Jeans With Long Coat in Winter is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/barrel-jeans-07.jpg",
+        "caption": "Barrel Jeans With Long Coat in Winter outfit for women this year."
+      },
+      {
+        "h": "8. Barrel Jeans Outfit for Women Over 40",
+        "text": "Barrel Jeans Outfit for Women Over 40 is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/barrel-jeans-08.jpg",
+        "caption": "Barrel Jeans Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "category": "Fashion",
+    "title": "Kitten Heels Outfits for Women This Year: 15 Elegant Looks to Copy",
+    "excerpt": "Kitten heels outfits for women: 15 elegant looks to copy with jeans, midi dresses, office trousers, satin skirts and slip dresses.",
+    "intro": "Kitten heels are the elegant low heel women in the USA and Europe wear instead of stilettos, polished with jeans, dresses and office trousers and comfortable all day. Below are the kitten heels outfits to copy for office, brunch, date night and events, with the colors that go with everything in your wardrobe.",
+    "image": "images/kitten-heels-01.jpg",
+    "date": "Dec 28, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Kitten Heels With Straight Jeans and Blazer",
+        "text": "Black Kitten Heels With Straight Jeans and Blazer is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/kitten-heels-01.jpg",
+        "caption": "Black Kitten Heels With Straight Jeans and Blazer outfit for women this year."
+      },
+      {
+        "h": "2. Nude Kitten Heels With Floral Midi Dress",
+        "text": "Nude Kitten Heels With Floral Midi Dress is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/kitten-heels-02.jpg",
+        "caption": "Nude Kitten Heels With Floral Midi Dress outfit for women this year."
+      },
+      {
+        "h": "3. Red Kitten Heels With Satin Skirt",
+        "text": "Red Kitten Heels With Satin Skirt is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/kitten-heels-03.jpg",
+        "caption": "Red Kitten Heels With Satin Skirt outfit for women this year."
+      },
+      {
+        "h": "4. White Kitten Heels With Office Trousers",
+        "text": "White Kitten Heels With Office Trousers is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/kitten-heels-04.jpg",
+        "caption": "White Kitten Heels With Office Trousers outfit for women this year."
+      },
+      {
+        "h": "5. Burgundy Kitten Heels With Slip Dress",
+        "text": "Burgundy Kitten Heels With Slip Dress is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/kitten-heels-05.jpg",
+        "caption": "Burgundy Kitten Heels With Slip Dress outfit for women this year."
+      },
+      {
+        "h": "6. Silver Kitten Heels With Evening Dress",
+        "text": "Silver Kitten Heels With Evening Dress is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/kitten-heels-06.jpg",
+        "caption": "Silver Kitten Heels With Evening Dress outfit for women this year."
+      },
+      {
+        "h": "7. Leopard Kitten Heels With Black Outfit",
+        "text": "Leopard Kitten Heels With Black Outfit is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/kitten-heels-07.jpg",
+        "caption": "Leopard Kitten Heels With Black Outfit outfit for women this year."
+      },
+      {
+        "h": "8. Kitten Heels Outfit for Women Over 40",
+        "text": "Kitten Heels Outfit for Women Over 40 is one of the easiest looks to copy this year. It balances comfort with polish, works for real USA, UK and Europe days, and photographs beautifully without trying too hard. Keep the palette simple, let the hero piece lead, and finish with a structured bag and delicate gold jewelry for an expensive-looking result.",
+        "bullets": [
+          "Best for: everyday, work, dates and weekends.",
+          "Pieces: the hero piece, a fitted layer, a structured bag.",
+          "Tip: keep colors simple and let one piece lead."
+        ],
+        "image": "images/kitten-heels-08.jpg",
+        "caption": "Kitten Heels Outfit for Women Over 40 outfit for women this year."
       }
     ]
   }
