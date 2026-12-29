@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (119 articles, 5 per category).
+/* Aurelia Luxe — article data (123 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -11573,6 +11573,406 @@ window.ARTICLES = [
         ],
         "image": "images/kitten-heels-08.jpg",
         "caption": "Kitten Heels Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "category": "Fashion",
+    "title": "Rugby Shirt Outfits for Women This Year: 15 Preppy Looks to Copy",
+    "excerpt": "Rugby shirt outfits for women: 15 preppy looks to copy with pleated skirts, wide-leg trousers, Fair Isle vests, jeans and loafers.",
+    "intro": "Rugby shirt outfits are the preppy trend women in the USA and UK cannot stop searching for, with striped rugby shirt outfit searches rising fast as the preppy trekker look mixes hiking layers with classic prep. A striped rugby shirt with a pleated skirt, wide-leg trousers, a Fair Isle vest or jeans looks fresh, sporty and polished at once. Below are the rugby shirt outfits to copy for everyday, office casual, weekends and dates, warm enough for real winter in New York, London and Paris.",
+    "image": "images/rugby-shirt-01.jpg",
+    "date": "Dec 29, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Navy Rugby Shirt With White Trousers and Loafers",
+        "text": "A navy and white striped rugby shirt tucked into white tailored trousers is the cleanest preppy uniform, and loafers make it office-ready in seconds. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office casual, brunch, everyday",
+          "Pieces: navy rugby shirt, white trousers, loafers, structured bag",
+          "Tip: half-tuck the shirt so the waist stays defined."
+        ],
+        "image": "images/rugby-shirt-01.jpg",
+        "caption": "Navy Rugby Shirt With White Trousers and Loafers outfit for women this year."
+      },
+      {
+        "h": "2. Red Rugby Shirt With Pleated Mini Skirt",
+        "text": "A red striped rugby shirt with a pleated mini skirt and sneakers is the sporty-cute look all over street style, balanced by opaque tights in winter. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, campus, casual dates",
+          "Pieces: red rugby shirt, pleated skirt, tights, sneakers",
+          "Tip: keep the skirt pleated and the shoes simple so the stripes lead."
+        ],
+        "image": "images/rugby-shirt-02.jpg",
+        "caption": "Red Rugby Shirt With Pleated Mini Skirt outfit for women this year."
+      },
+      {
+        "h": "3. Green Rugby Shirt With Fair Isle Vest and Jeans",
+        "text": "Layering a Fair Isle vest over a green rugby shirt is the heart of preppy trekker style, cozy, patterned and perfect with straight jeans and boots. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: cold days, travel, countryside weekends",
+          "Pieces: green rugby shirt, Fair Isle vest, straight jeans, boots",
+          "Tip: let the collar and cuffs show under the vest."
+        ],
+        "image": "images/rugby-shirt-03.jpg",
+        "caption": "Green Rugby Shirt With Fair Isle Vest and Jeans outfit for women this year."
+      },
+      {
+        "h": "4. Burgundy Rugby Shirt With Wide-Leg Trousers",
+        "text": "A burgundy rugby shirt with wide-leg trousers turns a sporty top into a polished office outfit, especially with a belt and pointed flats. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, meetings, dinner after work",
+          "Pieces: burgundy rugby shirt, wide-leg trousers, belt, flats",
+          "Tip: tuck it fully in and add gold hoops for polish."
+        ],
+        "image": "images/rugby-shirt-04.jpg",
+        "caption": "Burgundy Rugby Shirt With Wide-Leg Trousers outfit for women this year."
+      },
+      {
+        "h": "5. Cream Rugby Shirt With Denim Skirt and Knee Boots",
+        "text": "A cream rugby shirt with a denim midi skirt and knee-high boots is soft, feminine and warm, the easiest way to wear prep with a skirt. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, shopping, daytime dates",
+          "Pieces: cream rugby shirt, denim skirt, knee boots",
+          "Tip: choose a midi length so the boots show below the hem."
+        ],
+        "image": "images/rugby-shirt-05.jpg",
+        "caption": "Cream Rugby Shirt With Denim Skirt and Knee Boots outfit for women this year."
+      },
+      {
+        "h": "6. Blue Rugby Shirt Layered Under a Trench Coat",
+        "text": "A blue rugby shirt under a beige trench coat with jeans is the London layering formula, preppy inside and classic outside. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: rainy days, travel, city walks",
+          "Pieces: blue rugby shirt, trench coat, jeans, loafers",
+          "Tip: pop the collar over the trench neckline."
+        ],
+        "image": "images/rugby-shirt-06.jpg",
+        "caption": "Blue Rugby Shirt Layered Under a Trench Coat outfit for women this year."
+      },
+      {
+        "h": "7. Pink Rugby Shirt With White Jeans for Date Night",
+        "text": "A soft pink rugby shirt with white jeans and kitten heels makes prep romantic enough for a casual first date or dinner. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: first dates, dinner, evenings",
+          "Pieces: pink rugby shirt, white jeans, kitten heels",
+          "Tip: add a red lip and delicate necklace to dress it up."
+        ],
+        "image": "images/rugby-shirt-07.jpg",
+        "caption": "Pink Rugby Shirt With White Jeans for Date Night outfit for women this year."
+      },
+      {
+        "h": "8. Rugby Shirt Outfit for Women Over 40",
+        "text": "For women over 40, a navy rugby shirt with tailored trousers, loafers and a structured bag is ageless, comfortable and quietly expensive. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, office, travel",
+          "Pieces: navy rugby shirt, tailored trousers, loafers, pearls",
+          "Tip: choose a fitted cut and rich navy for the most elegant result."
+        ],
+        "image": "images/rugby-shirt-08.jpg",
+        "caption": "Rugby Shirt Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "category": "Fashion",
+    "title": "2010s Fashion Outfits for Women This Year: 15 Extra Looks to Copy",
+    "excerpt": "2010s fashion outfits for women: 15 extra looks to copy with sequin skirts, maxi slip skirts, chunky necklaces and kitten heels.",
+    "intro": "2010s fashion is back and women in the USA are searching for it more every month, because the extradressed era of fashion bloggers, going-out tops, sequin skirts and chunky layered necklaces feels fun again after years of minimal dressing. Below are the 2010s fashion outfits to copy for date night, parties and everyday glam, styled the classy way with modern fits so the look reads expensive, not costume.",
+    "image": "images/fashion-2010s-01.jpg",
+    "date": "Dec 29, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Going-Out Top With Sequin Skirt and Chunky Necklace",
+        "text": "A fitted going-out top with a sequin skirt and a chunky layered necklace is the signature extradressed party look, made for photos and dance floors. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: parties, date night, birthdays",
+          "Pieces: going-out top, sequin skirt, chunky necklace, heels",
+          "Tip: keep the top plain so the skirt and jewelry shine."
+        ],
+        "image": "images/fashion-2010s-01.jpg",
+        "caption": "Going-Out Top With Sequin Skirt and Chunky Necklace outfit for women this year."
+      },
+      {
+        "h": "2. Maxi Slip Skirt With Fitted Top and Beaded Clutch",
+        "text": "A maxi slip skirt with a fitted top and a beaded clutch brings 2010s blogger glamour into an elegant evening outfit. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, events, evenings",
+          "Pieces: maxi slip skirt, fitted top, beaded clutch, kitten heels",
+          "Tip: choose satin with a soft sheen for the richest look."
+        ],
+        "image": "images/fashion-2010s-02.jpg",
+        "caption": "Maxi Slip Skirt With Fitted Top and Beaded Clutch outfit for women this year."
+      },
+      {
+        "h": "3. Mixed Print Outfit With Statement Earrings",
+        "text": "Mixed prints worn together with statement earrings were the blogger street-style uniform, and the trick is keeping one color family through both prints. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: street style, brunch, creative office",
+          "Pieces: printed top, printed skirt, statement earrings",
+          "Tip: repeat one color in both prints to tie it together."
+        ],
+        "image": "images/fashion-2010s-03.jpg",
+        "caption": "Mixed Print Outfit With Statement Earrings outfit for women this year."
+      },
+      {
+        "h": "4. Kitten Heels With Tights and a Mini Dress",
+        "text": "Kitten heels with sheer tights and a mini dress is the polished going-out formula women are searching for again this year. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: date night, parties, evenings",
+          "Pieces: mini dress, sheer tights, kitten heels",
+          "Tip: sheer black tights make any mini dress look classy."
+        ],
+        "image": "images/fashion-2010s-04.jpg",
+        "caption": "Kitten Heels With Tights and a Mini Dress outfit for women this year."
+      },
+      {
+        "h": "5. Beaded Fringe Skirt With Silk Camisole",
+        "text": "A beaded fringe skirt with a silk camisole moves beautifully and photographs like a magazine cover, pure 2010s evening glamour. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: parties, celebrations, photos",
+          "Pieces: beaded fringe skirt, silk camisole, heels",
+          "Tip: keep hair sleek so the fringe stays the focus."
+        ],
+        "image": "images/fashion-2010s-05.jpg",
+        "caption": "Beaded Fringe Skirt With Silk Camisole outfit for women this year."
+      },
+      {
+        "h": "6. Skinny Jeans With Peplum Top and Statement Necklace",
+        "text": "Skinny jeans with a peplum top and a statement necklace defined a whole era, and with modern dark denim it looks fresh again. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: casual dates, dinner, weekends",
+          "Pieces: dark skinny jeans, peplum top, statement necklace",
+          "Tip: dark denim keeps the silhouette sleek and classy."
+        ],
+        "image": "images/fashion-2010s-06.jpg",
+        "caption": "Skinny Jeans With Peplum Top and Statement Necklace outfit for women this year."
+      },
+      {
+        "h": "7. Bold Color Dress With Chunky Rings",
+        "text": "A bold color dress piled with chunky rings and layered bracelets is extradressed confidence, joyful and impossible to ignore. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: date night, parties, events",
+          "Pieces: bold dress, chunky rings, layered bracelets",
+          "Tip: pile jewelry on one hand for the blogger look."
+        ],
+        "image": "images/fashion-2010s-07.jpg",
+        "caption": "Bold Color Dress With Chunky Rings outfit for women this year."
+      },
+      {
+        "h": "8. 2010s Fashion Outfit for Women Over 40",
+        "text": "For women over 40, a jewel-tone dress with layered gold jewelry and kitten heels captures the era with total elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, events, evenings",
+          "Pieces: jewel-tone dress, layered gold jewelry, kitten heels",
+          "Tip: rich color plus gold is the most flattering version."
+        ],
+        "image": "images/fashion-2010s-08.jpg",
+        "caption": "2010s Fashion Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "category": "Fashion",
+    "title": "Purple and Red Outfits for Women This Year: 15 Royalberry Looks",
+    "excerpt": "Purple and red outfits for women: 15 royalberry looks to copy with purple tops, red skirts, velvet dresses, blazers and heels.",
+    "intro": "Purple and red together is the royalberry color pairing women in the USA and Europe are clicking on more than ever, a rich purple with a ripe red that makes beige look boring. A purple top with a red skirt, a red dress under a purple coat or a purple velvet dress with red heels looks bold, romantic and expensive in every photo. Below are the purple and red outfits to copy for date night, office, parties and everyday, with the shades that flatter every skin tone.",
+    "image": "images/royalberry-01.jpg",
+    "date": "Dec 29, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Purple Top With Red Satin Skirt",
+        "text": "A fitted purple top with a red satin midi skirt is the royalberry pairing at its most romantic, finished with gold jewelry and heels. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: date night, dinner, parties",
+          "Pieces: purple top, red satin skirt, gold jewelry, heels",
+          "Tip: deep purple with true red is the richest combination."
+        ],
+        "image": "images/royalberry-01.jpg",
+        "caption": "Purple Top With Red Satin Skirt outfit for women this year."
+      },
+      {
+        "h": "2. Red Dress With Purple Coat",
+        "text": "A red dress under a long purple coat is a street-style showstopper that keeps you warm and unforgettable in winter cities. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: winter evenings, events, photos",
+          "Pieces: red dress, purple coat, boots",
+          "Tip: let the red hem show below the coat for contrast."
+        ],
+        "image": "images/royalberry-02.jpg",
+        "caption": "Red Dress With Purple Coat outfit for women this year."
+      },
+      {
+        "h": "3. Purple Sweater With Red Trousers for Office",
+        "text": "A purple knit sweater with tailored red trousers turns office dressing bold and polished, especially with loafers and a structured bag. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, meetings, creative work",
+          "Pieces: purple sweater, red trousers, loafers",
+          "Tip: keep accessories neutral so the colors lead."
+        ],
+        "image": "images/royalberry-03.jpg",
+        "caption": "Purple Sweater With Red Trousers for Office outfit for women this year."
+      },
+      {
+        "h": "4. Red Slip Dress With Purple Shawl",
+        "text": "A burgundy-red slip dress with an amethyst purple shawl is soft, glamorous date-night dressing with a royal twist. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: date night, dinner, evenings",
+          "Pieces: red slip dress, purple shawl, kitten heels",
+          "Tip: drape the shawl over one shoulder for elegance."
+        ],
+        "image": "images/royalberry-04.jpg",
+        "caption": "Red Slip Dress With Purple Shawl outfit for women this year."
+      },
+      {
+        "h": "5. Purple Blazer With Red Top and Jeans",
+        "text": "A purple blazer over a red top with dark jeans makes everyday denim look styled and confident in seconds. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, brunch, casual office",
+          "Pieces: purple blazer, red top, dark jeans",
+          "Tip: dark denim grounds the two bold colors."
+        ],
+        "image": "images/royalberry-05.jpg",
+        "caption": "Purple Blazer With Red Top and Jeans outfit for women this year."
+      },
+      {
+        "h": "6. Red Knit With Purple Pleated Skirt",
+        "text": "A red knit sweater with a purple pleated midi skirt is feminine, warm and perfect with knee boots in winter. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, shopping, daytime dates",
+          "Pieces: red knit, purple pleated skirt, knee boots",
+          "Tip: tuck the knit in to define the waist."
+        ],
+        "image": "images/royalberry-06.jpg",
+        "caption": "Red Knit With Purple Pleated Skirt outfit for women this year."
+      },
+      {
+        "h": "7. Purple Velvet Dress With Red Heels",
+        "text": "A purple velvet dress with red heels is evening luxury, the two jewel tones glowing against each other under warm light. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: parties, celebrations, evenings",
+          "Pieces: purple velvet dress, red heels, gold earrings",
+          "Tip: velvet texture makes purple look royal."
+        ],
+        "image": "images/royalberry-07.jpg",
+        "caption": "Purple Velvet Dress With Red Heels outfit for women this year."
+      },
+      {
+        "h": "8. Purple and Red Outfit for Women Over 40",
+        "text": "For women over 40, a deep purple dress with a red scarf and gold jewelry is elegant, flattering and full of life. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, events, everyday elegance",
+          "Pieces: deep purple dress, red scarf, gold jewelry",
+          "Tip: deep shades flatter mature skin beautifully."
+        ],
+        "image": "images/royalberry-08.jpg",
+        "caption": "Purple and Red Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "category": "Fashion",
+    "title": "Trench Coat Outfits for Women This Year: 15 Chic Looks to Copy",
+    "excerpt": "Trench coat outfits for women: 15 chic looks to copy with jeans, office trousers, dresses, satin skirts, loafers and kitten heels.",
+    "intro": "Trench coat outfits are the Paris and London uniform women in the USA and Europe search for every season, and the midi trench is the coat editors say to wear now. A beige trench over jeans, a black trench over office trousers or a burgundy leather trench for evening makes any outfit underneath look intentional. Below are the trench coat outfits to copy for office, travel, dates and rainy city days, with the lengths and colors that work hardest.",
+    "image": "images/trench-coat-01.jpg",
+    "date": "Dec 29, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Beige Midi Trench With Jeans and Loafers",
+        "text": "A classic beige midi trench over straight jeans and loafers is the most copied outfit in Paris and London, timeless at every age. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, travel, city walks",
+          "Pieces: beige trench, straight jeans, loafers, white tee",
+          "Tip: belt the trench or leave it open over a tucked tee."
+        ],
+        "image": "images/trench-coat-01.jpg",
+        "caption": "Beige Midi Trench With Jeans and Loafers outfit for women this year."
+      },
+      {
+        "h": "2. Black Trench Over Office Trousers",
+        "text": "A black trench over tailored office trousers and a white shirt is sharp, professional and rain-proof for the commute. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, meetings, commute",
+          "Pieces: black trench, office trousers, white shirt, flats",
+          "Tip: pointed flats keep the long line polished."
+        ],
+        "image": "images/trench-coat-02.jpg",
+        "caption": "Black Trench Over Office Trousers outfit for women this year."
+      },
+      {
+        "h": "3. Camel Trench With White Dress",
+        "text": "A camel trench over a white midi dress is soft and romantic, perfect for brunch, travel photos and spring days. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, travel, daytime events",
+          "Pieces: camel trench, white dress, sneakers or flats",
+          "Tip: white sneakers keep it fresh and modern."
+        ],
+        "image": "images/trench-coat-03.jpg",
+        "caption": "Camel Trench With White Dress outfit for women this year."
+      },
+      {
+        "h": "4. Olive Trench With Striped Top and Sneakers",
+        "text": "An olive trench with a striped top, jeans and sneakers is the casual weekend version with a European twist. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, shopping, casual days",
+          "Pieces: olive trench, striped top, jeans, sneakers",
+          "Tip: stripes under a trench always read Parisian."
+        ],
+        "image": "images/trench-coat-04.jpg",
+        "caption": "Olive Trench With Striped Top and Sneakers outfit for women this year."
+      },
+      {
+        "h": "5. Burgundy Leather Trench for Evening",
+        "text": "A burgundy leather trench over a black dress is evening drama, glossy, rich and unforgettable in photos. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: date night, dinner, events",
+          "Pieces: burgundy leather trench, black dress, heels",
+          "Tip: keep everything under it black so the coat glows."
+        ],
+        "image": "images/trench-coat-05.jpg",
+        "caption": "Burgundy Leather Trench for Evening outfit for women this year."
+      },
+      {
+        "h": "6. Plaid Trench With Turtleneck in Winter",
+        "text": "A plaid trench over a black turtleneck with wide-leg trousers brings pattern to grey winter days in London and Berlin. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: winter, office, city days",
+          "Pieces: plaid trench, turtleneck, wide-leg trousers, boots",
+          "Tip: a black base lets the plaid pattern lead."
+        ],
+        "image": "images/trench-coat-06.jpg",
+        "caption": "Plaid Trench With Turtleneck in Winter outfit for women this year."
+      },
+      {
+        "h": "7. Cropped Trench With Satin Skirt",
+        "text": "A cropped trench with a satin midi skirt and kitten heels is the modern date-night update on the classic coat. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: date night, dinner, evenings",
+          "Pieces: cropped trench, satin skirt, kitten heels",
+          "Tip: the cropped length shows the skirt waistline."
+        ],
+        "image": "images/trench-coat-07.jpg",
+        "caption": "Cropped Trench With Satin Skirt outfit for women this year."
+      },
+      {
+        "h": "8. Trench Coat Outfit for Women Over 40",
+        "text": "For women over 40, a long camel trench with a silk scarf, tailored trousers and kitten heels is pure ageless elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, travel, office",
+          "Pieces: long camel trench, silk scarf, trousers, kitten heels",
+          "Tip: a silk scarf at the neck finishes it like a magazine."
+        ],
+        "image": "images/trench-coat-08.jpg",
+        "caption": "Trench Coat Outfit for Women Over 40 outfit for women this year."
       }
     ]
   }
