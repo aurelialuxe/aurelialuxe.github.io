@@ -389,3 +389,15 @@ footer,.site-footer{background:linear-gradient(180deg,#07503B,#032E22);color:#EA
 .footer-bottom{color:#B9D2C2;border-top:1px solid rgba(232,207,158,.35)}
 @media (max-width:640px){.logo-text{font-size:34px}.banner-title{font-size:33px}.topbar{font-size:10px}}
 
+/* HEADER-FOOTER-PRO-2026-12-29 full menu + professional footer on every page */
+.menu-toggle{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px;padding:9px 18px}
+.site-footer p{color:#DCEEE4;line-height:1.7}
+.site-footer .footer-brand p{max-width:420px;margin-top:12px}
+.site-footer li{margin-bottom:8px}
+@media (max-width:720px){
+  .menu-toggle{display:block;margin:4px 0 10px}
+  .main-nav{display:none}
+  .main-nav.open{display:flex;flex-direction:column;align-items:center;padding:6px 0 14px}
+  .main-nav.open a{padding:9px 14px;font-size:13px}
+  .footer-inner{grid-template-columns:1fr;padding:40px 22px 28px;gap:26px}
+}

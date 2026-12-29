@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css?v=emerald4">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is 2010s fashion for women?", "acceptedAnswer": {"@type": "Answer", "text": "Fashion blogger street style: going-out tops, sequin skirts, chunky layered necklaces, beaded clutches and mixed prints."}}, {"@type": "Question", "name": "What does extradressed mean?", "acceptedAnswer": {"@type": "Answer", "text": "Doing more on purpose: statement jewelry, sequins and bold color worn with confidence, inspired by 2010s blogger style."}}, {"@type": "Question", "name": "How do you wear 2010s fashion without looking dated?", "acceptedAnswer": {"@type": "Answer", "text": "Keep modern fits, one statement piece per outfit, and classy shoes like kitten heels."}}, {"@type": "Question", "name": "Can women over 40 wear 2010s fashion?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, jewel-tone dresses with layered gold jewelry capture the era elegantly."}}]}</script>
 </head>
 <body>
@@ -35,10 +35,22 @@
       <span class="logo-mark">A</span>
       <span class="logo-text">Aurelia <em>Luxe</em></span>
     </a>
-    <nav class="main-nav" aria-label="Main">
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" onclick="var n=document.getElementById('mainNav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'Close menu':'Open menu')">&#9776; Menu</button>
+    <nav class="main-nav" id="mainNav" aria-label="Magazine sections">
       <a href="/">Home</a>
-      <a href="/articles.html">All Articles</a>
       <a href="/?category=Fashion">Fashion</a>
+      <a href="/?category=Viral%20Nails%20Ideas">Nails</a>
+      <a href="/?category=Hair%20Tips">Hair</a>
+      <a href="/?category=Skin%20Glow">Skin Glow</a>
+      <a href="/?category=Active%20Wear">Active Wear</a>
+      <a href="/?category=Gym%20Wear">Gym Wear</a>
+      <a href="/?category=Plus%2040">Plus 40</a>
+      <a href="/?category=Swim">Swim</a>
+      <a href="/?category=Wedding%20Dress">Wedding Dress</a>
+      <a href="/?category=Home%20Decor">Home Decor</a>
+      <a href="/?category=Lose%20Weight">Lose Weight</a>
+      <a href="/?category=Reddit%20Story">Reddit Story</a>
+      <a href="/?category=Games">Games</a>
     </nav>
   </div>
 </header>
@@ -140,16 +152,52 @@
   <section class="related">
     <h2>More to Read</h2>
     <ul>
-        <li><a href="/trench-coat-outfits-for-women-this-year-15-chic-looks/">Trench Coat Outfits for Women This Year: 15 Chic Looks to Copy</a></li>
-        <li><a href="/purple-and-red-outfits-for-women-this-year-15-royalberry/">Purple and Red Outfits for Women This Year: 15 Royalberry Looks</a></li>
-        <li><a href="/rugby-shirt-outfits-for-women-this-year-15-preppy-looks/">Rugby Shirt Outfits for Women This Year: 15 Preppy Looks to Copy</a></li>
-        <li><a href="/kitten-heels-outfits-for-women-this-year-15-elegant-looks/">Kitten Heels Outfits for Women This Year: 15 Elegant Looks to Copy</a></li>
+        <li><a href="/henley-top-outfits-for-women-this-year-15-easy-looks-to-copy/">Henley Top Outfits for Women This Year: 15 Easy Looks to Copy</a></li>
+        <li><a href="/capri-pants-outfits-for-women-this-year-15-classy-looks/">Capri Pants Outfits for Women This Year: 15 Classy Looks to Copy</a></li>
+        <li><a href="/plaid-skirt-outfits-for-women-this-year-15-chic-looks/">Plaid Skirt Outfits for Women This Year: 15 Chic Looks to Copy</a></li>
+        <li><a href="/satin-pants-outfits-for-women-this-year-15-chic-looks/">Satin Pants Outfits for Women This Year: 15 Chic Looks to Copy</a></li>
     </ul>
     <p><a href="/articles.html">Browse all Aurelia Luxe articles</a></p>
   </section>
 </main>
-<footer class="art-footer" style="max-width:820px;margin:0 auto;padding:18px 20px 40px">
-  <p>© Aurelia Luxe · <a href="/">Home</a> · <a href="/articles.html">All Articles</a> · <a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a></p>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-text">Aurelia <em>Luxe</em></span>
+      <p>A royal editorial magazine for women's fashion, beauty, hair, nails and stories — curated with care for readers across the United States, the United Kingdom and Europe.</p>
+    </div>
+    <div class="footer-col">
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="/?category=Fashion">Fashion</a></li>
+        <li><a href="/?category=Viral%20Nails%20Ideas">Nails</a></li>
+        <li><a href="/?category=Hair%20Tips">Hair</a></li>
+        <li><a href="/?category=Skin%20Glow">Skin Glow</a></li>
+        <li><a href="/?category=Active%20Wear">Active Wear</a></li>
+        <li><a href="/?category=Gym%20Wear">Gym Wear</a></li>
+        <li><a href="/?category=Plus%2040">Plus 40</a></li>
+        <li><a href="/?category=Swim">Swim</a></li>
+        <li><a href="/?category=Wedding%20Dress">Wedding Dress</a></li>
+        <li><a href="/?category=Home%20Decor">Home Decor</a></li>
+        <li><a href="/?category=Lose%20Weight">Lose Weight</a></li>
+        <li><a href="/?category=Reddit%20Story">Reddit Story</a></li>
+        <li><a href="/?category=Games">Games</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>Editorial</h3>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/articles.html">All Articles</a></li>
+        <li><a href="/about.html">About Us</a></li>
+        <li><a href="/contact.html">Contact Us</a></li>
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+        <li><a href="/disclaimer.html">Disclaimer</a></li>
+        <li><a href="mailto:hello@aurelialuxe.com">hello@aurelialuxe.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">&copy; 2026 Aurelia Luxe. All rights reserved. &middot; Crafted by the Aurelia Luxe Editorial Team</div>
 </footer>
 <!-- ADSTERRA: Social Bar — sitewide, runs on Home, every category and every article -->
 <script src="https://advancementpubertydied.com/f9/29/af/f929af118bbc22c976440fd68caf34ce.js"></script>
