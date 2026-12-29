@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (123 articles, 5 per category).
+/* Aurelia Luxe — article data (127 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -11973,6 +11973,406 @@ window.ARTICLES = [
         ],
         "image": "images/trench-coat-08.jpg",
         "caption": "Trench Coat Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "category": "Fashion",
+    "title": "Satin Pants Outfits for Women This Year: 15 Chic Looks to Copy",
+    "excerpt": "Satin pants outfits for women: 15 chic looks to copy with knit sweaters, silk blouses, blazers, turtlenecks, loafers and heels.",
+    "intro": "Satin pants outfits are the quiet luxury trend women in the USA cannot stop searching for, because a fluid satin wide-leg pant dresses up like a skirt and feels as easy as pajamas. Champagne satin with a cream knit, black satin with a silk blouse for office, or burgundy satin for date night all look expensive in photos and work for a real day. Below are the satin pants outfits to copy for office, dinner, weekends and winter layering in New York, London and Paris.",
+    "image": "images/satin-pants-01.jpg",
+    "date": "Dec 29, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Champagne Satin Pants With Cream Knit Sweater",
+        "text": "Champagne satin wide-leg pants with a cream knit sweater and loafers is the softest expensive-looking outfit, tonal, cozy and perfect for daytime. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, everyday, travel",
+          "Pieces: champagne satin pants, cream knit, loafers, structured bag",
+          "Tip: keep tones close together for the quiet luxury effect."
+        ],
+        "image": "images/satin-pants-01.jpg",
+        "caption": "Champagne Satin Pants With Cream Knit Sweater outfit for women this year."
+      },
+      {
+        "h": "2. Black Satin Pants With White Silk Blouse for Office",
+        "text": "Black satin pants with a white silk blouse and kitten heels turn office dressing sleek and polished, with movement in every step. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, meetings, dinner after work",
+          "Pieces: black satin pants, white silk blouse, kitten heels",
+          "Tip: tuck the blouse in fully to show the waistband."
+        ],
+        "image": "images/satin-pants-02.jpg",
+        "caption": "Black Satin Pants With White Silk Blouse for Office outfit for women this year."
+      },
+      {
+        "h": "3. Burgundy Satin Pants With Black Fitted Top",
+        "text": "Burgundy satin pants with a black fitted top and gold jewelry is rich date-night dressing that glows under warm light. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: date night, dinner, parties",
+          "Pieces: burgundy satin pants, black top, gold jewelry, heels",
+          "Tip: gold jewelry makes burgundy look royal."
+        ],
+        "image": "images/satin-pants-03.jpg",
+        "caption": "Burgundy Satin Pants With Black Fitted Top outfit for women this year."
+      },
+      {
+        "h": "4. Emerald Satin Pants With Ivory Blazer",
+        "text": "Emerald satin pants under an ivory blazer is a jewel-tone power outfit, elegant for events and creative office days. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: events, creative office, evenings",
+          "Pieces: emerald satin pants, ivory blazer, white top, flats",
+          "Tip: keep the top simple so the color pairing leads."
+        ],
+        "image": "images/satin-pants-04.jpg",
+        "caption": "Emerald Satin Pants With Ivory Blazer outfit for women this year."
+      },
+      {
+        "h": "5. Chocolate Satin Pants With Beige Turtleneck in Winter",
+        "text": "Chocolate brown satin pants with a beige turtleneck, camel coat and knee boots make satin work in deep winter. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: winter, city days, shopping",
+          "Pieces: chocolate satin pants, beige turtleneck, camel coat, boots",
+          "Tip: a long coat over satin looks instantly expensive."
+        ],
+        "image": "images/satin-pants-05.jpg",
+        "caption": "Chocolate Satin Pants With Beige Turtleneck in Winter outfit for women this year."
+      },
+      {
+        "h": "6. Navy Satin Pants With Striped Top and Sneakers",
+        "text": "Navy satin pants with a striped top and white sneakers dress satin down for weekends without losing polish. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, casual days, travel",
+          "Pieces: navy satin pants, striped top, white sneakers",
+          "Tip: sneakers keep the shine looking modern, not formal."
+        ],
+        "image": "images/satin-pants-06.jpg",
+        "caption": "Navy Satin Pants With Striped Top and Sneakers outfit for women this year."
+      },
+      {
+        "h": "7. Blush Pink Satin Pants With White Camisole",
+        "text": "Blush pink satin pants with a white camisole and heels is soft evening glamour for dinners and celebrations. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, celebrations, evenings",
+          "Pieces: blush satin pants, white camisole, heels, clutch",
+          "Tip: a small clutch finishes the evening look."
+        ],
+        "image": "images/satin-pants-07.jpg",
+        "caption": "Blush Pink Satin Pants With White Camisole outfit for women this year."
+      },
+      {
+        "h": "8. Satin Pants Outfit for Women Over 40",
+        "text": "For women over 40, taupe satin pants with a silk scarf, cream cardigan and structured bag is ageless elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, office, travel",
+          "Pieces: taupe satin pants, silk scarf, cream cardigan, structured bag",
+          "Tip: a silk scarf at the neck is the finishing touch."
+        ],
+        "image": "images/satin-pants-08.jpg",
+        "caption": "Satin Pants Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "category": "Fashion",
+    "title": "Plaid Skirt Outfits for Women This Year: 15 Chic Looks to Copy",
+    "excerpt": "Plaid skirt outfits for women: 15 chic looks to copy with turtlenecks, cream sweaters, blazers, trench coats, loafers and boots.",
+    "intro": "Plaid skirt outfits are having a plaidstruck moment, with women in the USA and Europe searching for tartan midi skirts, pleated plaid minis and long checked skirts styled the polished way. A red tartan skirt with a black turtleneck, a beige plaid mini with a cream sweater, or a grey plaid long skirt under a camel coat looks classic, preppy and expensive at once. Below are the plaid skirt outfits to copy for office, weekends, dates and winter in London, Paris and New York.",
+    "image": "images/plaid-skirt-01.jpg",
+    "date": "Dec 29, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Red Tartan Plaid Midi Skirt With Black Turtleneck",
+        "text": "A red tartan plaid midi skirt with a black turtleneck and knee boots is the classic winter outfit, warm and unforgettable. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: winter days, brunch, city walks",
+          "Pieces: red tartan midi skirt, black turtleneck, knee boots",
+          "Tip: black on top lets the tartan lead."
+        ],
+        "image": "images/plaid-skirt-01.jpg",
+        "caption": "Red Tartan Plaid Midi Skirt With Black Turtleneck outfit for women this year."
+      },
+      {
+        "h": "2. Beige Plaid Mini Skirt With Cream Sweater",
+        "text": "A beige plaid mini skirt with a cream sweater and loafers is preppy and cute, balanced by opaque tights in winter. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, campus, casual dates",
+          "Pieces: beige plaid mini skirt, cream sweater, tights, loafers",
+          "Tip: loafers keep the mini skirt classy."
+        ],
+        "image": "images/plaid-skirt-02.jpg",
+        "caption": "Beige Plaid Mini Skirt With Cream Sweater outfit for women this year."
+      },
+      {
+        "h": "3. Green Plaid Pleated Skirt With Blazer for Office",
+        "text": "A green plaid pleated skirt with a white shirt and blazer turns office dressing sharp with a heritage twist. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, meetings, creative work",
+          "Pieces: green plaid skirt, white shirt, blazer, flats",
+          "Tip: a fitted blazer defines the waist over pleats."
+        ],
+        "image": "images/plaid-skirt-03.jpg",
+        "caption": "Green Plaid Pleated Skirt With Blazer for Office outfit for women this year."
+      },
+      {
+        "h": "4. Burgundy Plaid Skirt With Black Fitted Top",
+        "text": "A burgundy plaid skirt with a black fitted top and heels is date-night plaid, rich, feminine and photogenic. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: date night, dinner, evenings",
+          "Pieces: burgundy plaid skirt, black top, heels, gold jewelry",
+          "Tip: gold hoops warm up burgundy tones."
+        ],
+        "image": "images/plaid-skirt-04.jpg",
+        "caption": "Burgundy Plaid Skirt With Black Fitted Top outfit for women this year."
+      },
+      {
+        "h": "5. Grey Plaid Long Skirt With Camel Coat",
+        "text": "A grey plaid long skirt under a camel coat is the London winter uniform, elegant at every age. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: winter, travel, everyday elegance",
+          "Pieces: grey plaid long skirt, camel coat, turtleneck, boots",
+          "Tip: let the skirt hem show below the coat."
+        ],
+        "image": "images/plaid-skirt-05.jpg",
+        "caption": "Grey Plaid Long Skirt With Camel Coat outfit for women this year."
+      },
+      {
+        "h": "6. Navy Plaid Skirt With Rugby Striped Top",
+        "text": "A navy plaid skirt with a striped rugby top and sneakers mixes two preppy trends into one fresh casual outfit. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, shopping, casual days",
+          "Pieces: navy plaid skirt, striped top, sneakers",
+          "Tip: repeat navy in both pieces to tie it together."
+        ],
+        "image": "images/plaid-skirt-06.jpg",
+        "caption": "Navy Plaid Skirt With Rugby Striped Top outfit for women this year."
+      },
+      {
+        "h": "7. Pink Plaid Skirt With White Blouse",
+        "text": "A pink plaid skirt with a white blouse and kitten heels is soft, romantic plaid for brunch and daytime dates. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, daytime dates, events",
+          "Pieces: pink plaid skirt, white blouse, kitten heels",
+          "Tip: soft pink plaid flatters every skin tone."
+        ],
+        "image": "images/plaid-skirt-07.jpg",
+        "caption": "Pink Plaid Skirt With White Blouse outfit for women this year."
+      },
+      {
+        "h": "8. Plaid Skirt Outfit for Women Over 40",
+        "text": "For women over 40, a brown plaid midi skirt with a silk blouse and structured bag is timeless, polished elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, dinner, everyday elegance",
+          "Pieces: brown plaid midi skirt, silk blouse, structured bag, loafers",
+          "Tip: midi length plus silk is the most elegant version."
+        ],
+        "image": "images/plaid-skirt-08.jpg",
+        "caption": "Plaid Skirt Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "category": "Fashion",
+    "title": "Capri Pants Outfits for Women This Year: 15 Classy Looks to Copy",
+    "excerpt": "Capri pants outfits for women: 15 classy looks to copy with fitted shirts, striped tops, trench coats, ballet flats and heels.",
+    "intro": "Capri pants are back in a big way, with women in the USA searching for the cropped, Audrey Hepburn silhouette styled classy and modern. Black capris with a white fitted shirt and ballet flats, white capris with a navy striped top, or beige capris with a cream knit for office casual all look neat, feminine and expensive. Below are the capri pants outfits to copy for everyday, office, dates and travel, with the shoes that make the cropped length look intentional.",
+    "image": "images/capri-pants-01.jpg",
+    "date": "Dec 29, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Capri Pants With White Shirt and Ballet Flats",
+        "text": "Black capri pants with a white fitted shirt and ballet flats is the Audrey Hepburn formula, timeless and classy at every age. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, brunch, travel",
+          "Pieces: black capris, white fitted shirt, ballet flats",
+          "Tip: a neat ankle gap above the flat is the key detail."
+        ],
+        "image": "images/capri-pants-01.jpg",
+        "caption": "Black Capri Pants With White Shirt and Ballet Flats outfit for women this year."
+      },
+      {
+        "h": "2. White Capris With Navy Striped Top and Loafers",
+        "text": "White capris with a navy striped top and loafers is French Riviera dressing, fresh, preppy and polished. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, travel, casual office",
+          "Pieces: white capris, navy striped top, loafers",
+          "Tip: navy and white is the most classic capri pairing."
+        ],
+        "image": "images/capri-pants-02.jpg",
+        "caption": "White Capris With Navy Striped Top and Loafers outfit for women this year."
+      },
+      {
+        "h": "3. Beige Capris With Cream Knit for Office Casual",
+        "text": "Beige capris with a cream knit sweater and kitten heels make office casual soft, tonal and expensive-looking. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office casual, meetings, everyday",
+          "Pieces: beige capris, cream knit, kitten heels",
+          "Tip: tonal neutrals make capris look tailored."
+        ],
+        "image": "images/capri-pants-03.jpg",
+        "caption": "Beige Capris With Cream Knit for Office Casual outfit for women this year."
+      },
+      {
+        "h": "4. Red Capri Pants With Black Top for Date Night",
+        "text": "Red capris with a black fitted top and heels turn the cropped silhouette bold and romantic for date night. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: date night, dinner, evenings",
+          "Pieces: red capris, black top, heels, gold jewelry",
+          "Tip: keep the top black so the red leads."
+        ],
+        "image": "images/capri-pants-04.jpg",
+        "caption": "Red Capri Pants With Black Top for Date Night outfit for women this year."
+      },
+      {
+        "h": "5. Denim Capris With White Blouse and Sneakers",
+        "text": "Denim capris with a white blouse and white sneakers is the easy weekend version, casual but still put together. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, shopping, casual days",
+          "Pieces: denim capris, white blouse, sneakers",
+          "Tip: a tucked blouse keeps denim capris neat."
+        ],
+        "image": "images/capri-pants-05.jpg",
+        "caption": "Denim Capris With White Blouse and Sneakers outfit for women this year."
+      },
+      {
+        "h": "6. Olive Capris With Trench Coat and Flats",
+        "text": "Olive capris under a beige trench coat with flats is the city layering look women in London and Paris copy. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: city days, travel, rainy days",
+          "Pieces: olive capris, trench coat, flats, structured bag",
+          "Tip: the trench length should end near the capri hem."
+        ],
+        "image": "images/capri-pants-06.jpg",
+        "caption": "Olive Capris With Trench Coat and Flats outfit for women this year."
+      },
+      {
+        "h": "7. Pink Capris With White Camisole and Heels",
+        "text": "Pink capris with a white camisole and heels is soft evening dressing with a playful cropped twist. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, celebrations, evenings",
+          "Pieces: pink capris, white camisole, heels, clutch",
+          "Tip: heels lengthen the leg below the cropped hem."
+        ],
+        "image": "images/capri-pants-07.jpg",
+        "caption": "Pink Capris With White Camisole and Heels outfit for women this year."
+      },
+      {
+        "h": "8. Capri Pants Outfit for Women Over 40",
+        "text": "For women over 40, navy capris with a silk scarf, cream blouse and structured bag is ageless, comfortable elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, travel, office",
+          "Pieces: navy capris, silk scarf, cream blouse, structured bag",
+          "Tip: navy capris with loafers flatter mature style beautifully."
+        ],
+        "image": "images/capri-pants-08.jpg",
+        "caption": "Capri Pants Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "category": "Fashion",
+    "title": "Henley Top Outfits for Women This Year: 15 Easy Looks to Copy",
+    "excerpt": "Henley top outfits for women: 15 easy looks to copy with jeans, satin skirts, trench coats, plaid skirts, leather pants and flats.",
+    "intro": "Henley top outfits are the easy basic women in the USA are searching for again, because a fitted henley with its button neckline looks more styled than a plain tee and layers under everything. A white henley with straight jeans, a burgundy henley with a satin skirt for date night, or a navy henley under a trench coat for office all work in minutes. Below are the henley top outfits to copy for everyday, office casual, dates and winter layering.",
+    "image": "images/henley-top-01.jpg",
+    "date": "Dec 29, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. White Henley Top With Straight Jeans and Loafers",
+        "text": "A white fitted henley with straight jeans and loafers is the clean everyday uniform, simple and expensive-looking. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, brunch, travel",
+          "Pieces: white henley, straight jeans, loafers",
+          "Tip: leave two buttons open and add a gold necklace."
+        ],
+        "image": "images/henley-top-01.jpg",
+        "caption": "White Henley Top With Straight Jeans and Loafers outfit for women this year."
+      },
+      {
+        "h": "2. Burgundy Henley With Satin Midi Skirt",
+        "text": "A burgundy henley tucked into a satin midi skirt with kitten heels mixes casual and glam for date night. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: date night, dinner, evenings",
+          "Pieces: burgundy henley, satin midi skirt, kitten heels",
+          "Tip: tuck it in fully to show the skirt waistline."
+        ],
+        "image": "images/henley-top-02.jpg",
+        "caption": "Burgundy Henley With Satin Midi Skirt outfit for women this year."
+      },
+      {
+        "h": "3. Navy Henley Under Trench Coat for Office",
+        "text": "A navy henley layered under a beige trench coat with tailored trousers is smart office casual with European polish. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, commute, city days",
+          "Pieces: navy henley, trench coat, tailored trousers, flats",
+          "Tip: the button neckline peeks out elegantly under the coat."
+        ],
+        "image": "images/henley-top-03.jpg",
+        "caption": "Navy Henley Under Trench Coat for Office outfit for women this year."
+      },
+      {
+        "h": "4. Olive Henley With Wide-Leg Jeans and Sneakers",
+        "text": "An olive henley with wide-leg jeans and white sneakers is the relaxed weekend formula that still looks styled. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, shopping, casual days",
+          "Pieces: olive henley, wide-leg jeans, sneakers",
+          "Tip: half-tuck the henley to define the waist."
+        ],
+        "image": "images/henley-top-04.jpg",
+        "caption": "Olive Henley With Wide-Leg Jeans and Sneakers outfit for women this year."
+      },
+      {
+        "h": "5. Cream Henley With Plaid Skirt and Knee Boots",
+        "text": "A cream henley with a plaid midi skirt and knee boots is cozy winter dressing with a preppy twist. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: winter, brunch, daytime dates",
+          "Pieces: cream henley, plaid skirt, knee boots",
+          "Tip: cream softens bold plaid patterns."
+        ],
+        "image": "images/henley-top-05.jpg",
+        "caption": "Cream Henley With Plaid Skirt and Knee Boots outfit for women this year."
+      },
+      {
+        "h": "6. Black Henley With Leather Pants and Heels",
+        "text": "A black fitted henley with leather pants and heels is sleek evening dressing, simple on top and bold below. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: evenings, dinner, parties",
+          "Pieces: black henley, leather pants, heels, gold jewelry",
+          "Tip: gold jewelry lifts the all-black base."
+        ],
+        "image": "images/henley-top-06.jpg",
+        "caption": "Black Henley With Leather Pants and Heels outfit for women this year."
+      },
+      {
+        "h": "7. Soft Pink Henley With White Jeans",
+        "text": "A soft pink henley with white jeans and ballet flats is fresh, feminine and perfect for spring days and brunch. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, daytime dates, everyday",
+          "Pieces: pink henley, white jeans, ballet flats",
+          "Tip: soft pink with white is the freshest pairing."
+        ],
+        "image": "images/henley-top-07.jpg",
+        "caption": "Soft Pink Henley With White Jeans outfit for women this year."
+      },
+      {
+        "h": "8. Henley Top Outfit for Women Over 40",
+        "text": "For women over 40, a camel henley with tailored trousers and gold jewelry is comfortable, ageless elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, office, travel",
+          "Pieces: camel henley, tailored trousers, gold jewelry, loafers",
+          "Tip: rich camel tones flatter mature skin beautifully."
+        ],
+        "image": "images/henley-top-08.jpg",
+        "caption": "Henley Top Outfit for Women Over 40 outfit for women this year."
       }
     ]
   }
