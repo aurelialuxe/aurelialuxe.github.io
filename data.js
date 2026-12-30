@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (127 articles, 5 per category).
+/* Aurelia Luxe — article data (131 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -12373,6 +12373,406 @@ window.ARTICLES = [
         ],
         "image": "images/henley-top-08.jpg",
         "caption": "Henley Top Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "category": "Fashion",
+    "title": "Brooch Outfits for Women This Year: 15 Elegant Looks to Copy",
+    "excerpt": "Brooch outfits for women: 15 elegant looks to copy with blazers, knit sweaters, coats, cardigans, dresses and trench coats.",
+    "intro": "Brooch outfits are the vintage detail women in the USA and Europe are searching for again, because one heirloom-style brooch makes a blazer, knit sweater or coat look expensive in seconds. A gold brooch on a black blazer, a pearl brooch on a cream knit, or a crystal brooch on a burgundy coat adds personality without a new wardrobe. Below are the brooch outfits to copy for office, dinner, weekends and winter layering in New York, London and Paris.",
+    "image": "images/brooch-01.jpg",
+    "date": "Dec 30, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Blazer With Gold Brooch and Jeans",
+        "text": "A black blazer with a large gold brooch over a white top and jeans is the easiest polished outfit, sharp for office and dinner. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, dinner, city days",
+          "Pieces: black blazer, gold brooch, white top, jeans",
+          "Tip: pin the brooch high on the lapel so it catches light."
+        ],
+        "image": "images/brooch-01.jpg",
+        "caption": "Black Blazer With Gold Brooch and Jeans outfit for women this year."
+      },
+      {
+        "h": "2. Cream Knit Sweater With Pearl Brooch and Satin Skirt",
+        "text": "A cream knit sweater with a pearl brooch and champagne satin skirt is soft, feminine and expensive-looking. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, daytime dates, everyday",
+          "Pieces: cream knit, pearl brooch, satin skirt, loafers",
+          "Tip: pearls on cream knit give a quiet luxury finish."
+        ],
+        "image": "images/brooch-02.jpg",
+        "caption": "Cream Knit Sweater With Pearl Brooch and Satin Skirt outfit for women this year."
+      },
+      {
+        "h": "3. Burgundy Coat With Crystal Brooch in Winter",
+        "text": "A burgundy belted coat with a crystal brooch on the lapel turns winter outerwear into the whole outfit. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: winter, city days, evenings",
+          "Pieces: burgundy coat, crystal brooch, black top, boots",
+          "Tip: one sparkling brooch is enough on a rich coat color."
+        ],
+        "image": "images/brooch-03.jpg",
+        "caption": "Burgundy Coat With Crystal Brooch in Winter outfit for women this year."
+      },
+      {
+        "h": "4. Navy Cardigan With Gold Brooch for Office",
+        "text": "A navy cardigan with a gold brooch over a white shirt and cream trousers is smart office dressing with heritage polish. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, meetings, everyday",
+          "Pieces: navy cardigan, gold brooch, white shirt, cream trousers",
+          "Tip: gold buttons plus a gold brooch tie the look together."
+        ],
+        "image": "images/brooch-04.jpg",
+        "caption": "Navy Cardigan With Gold Brooch for Office outfit for women this year."
+      },
+      {
+        "h": "5. Emerald Dress With Vintage Brooch at the Waist",
+        "text": "An emerald dress gathered with a vintage brooch at the waist is elegant evening dressing that photographs beautifully. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, events, celebrations",
+          "Pieces: emerald dress, vintage brooch, gold earrings, clutch",
+          "Tip: a waist brooch defines the silhouette like a belt."
+        ],
+        "image": "images/brooch-05.jpg",
+        "caption": "Emerald Dress With Vintage Brooch at the Waist outfit for women this year."
+      },
+      {
+        "h": "6. Camel Trench Coat With Brooch and Silk Scarf",
+        "text": "A camel trench coat with a brooch pinned beside a silk scarf is Parisian layering at its most polished. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: travel, rainy days, city walks",
+          "Pieces: camel trench, brooch, silk scarf, jeans",
+          "Tip: pin through the coat lapel, not the scarf, to protect silk."
+        ],
+        "image": "images/brooch-06.jpg",
+        "caption": "Camel Trench Coat With Brooch and Silk Scarf outfit for women this year."
+      },
+      {
+        "h": "7. Pink Blouse With Floral Brooch and Jeans",
+        "text": "A blush pink blouse with a colorful floral brooch and light jeans is romantic everyday dressing with personality. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, weekends, casual dates",
+          "Pieces: pink blouse, floral brooch, light jeans, woven bag",
+          "Tip: repeat one brooch color in your bag or shoes."
+        ],
+        "image": "images/brooch-07.jpg",
+        "caption": "Pink Blouse With Floral Brooch and Jeans outfit for women this year."
+      },
+      {
+        "h": "8. Brooch Outfit for Women Over 40",
+        "text": "For women over 40, an ivory blazer with an heirloom brooch and structured bag is ageless, confident elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, office, travel",
+          "Pieces: ivory blazer, heirloom brooch, structured bag, trousers",
+          "Tip: an heirloom brooch tells a story no logo can."
+        ],
+        "image": "images/brooch-08.jpg",
+        "caption": "Brooch Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "category": "Fashion",
+    "title": "Mixed Print Outfits for Women This Year: 15 Bold Looks to Copy",
+    "excerpt": "Mixed print outfits for women: 15 bold looks to copy mixing stripes, florals, plaid, polka dots, leopard, gingham and paisley.",
+    "intro": "Mixed print outfits are the maximalist trend women in the USA and Europe are copying now, because stripes with florals, plaid with polka dots, and leopard with stripes look styled and confident when the colors match. The secret is one shared color, one big print and one small print. Below are the mixed print outfits to copy for office, weekends, dates and city days in New York, London and Paris, without looking too much.",
+    "image": "images/mixed-print-01.jpg",
+    "date": "Dec 30, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Striped Top With Floral Midi Skirt",
+        "text": "A navy striped top with a floral midi skirt and loafers is the classic print mix, fresh and feminine for daytime. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, weekends, city walks",
+          "Pieces: striped top, floral midi skirt, loafers",
+          "Tip: navy in both prints keeps the mix calm."
+        ],
+        "image": "images/mixed-print-01.jpg",
+        "caption": "Striped Top With Floral Midi Skirt outfit for women this year."
+      },
+      {
+        "h": "2. Plaid Blazer With Polka Dot Blouse and Jeans",
+        "text": "A plaid blazer over a polka dot blouse with straight jeans mixes two heritage prints in a polished office-casual way. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office casual, meetings, everyday",
+          "Pieces: plaid blazer, polka dot blouse, jeans, sneakers",
+          "Tip: keep jeans plain so both prints can lead."
+        ],
+        "image": "images/mixed-print-02.jpg",
+        "caption": "Plaid Blazer With Polka Dot Blouse and Jeans outfit for women this year."
+      },
+      {
+        "h": "3. Striped Sweater With Leopard Midi Skirt",
+        "text": "A striped sweater with a leopard midi skirt and black loafers is bold but balanced, because stripes act like a neutral. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: city days, dinner, weekends",
+          "Pieces: striped sweater, leopard skirt, black loafers",
+          "Tip: black accessories ground leopard print."
+        ],
+        "image": "images/mixed-print-03.jpg",
+        "caption": "Striped Sweater With Leopard Midi Skirt outfit for women this year."
+      },
+      {
+        "h": "4. Floral Dress With Plaid Coat",
+        "text": "A floral midi dress under a long plaid coat is romantic maximalism, perfect for cool days in London and Paris. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: cool days, brunch, events",
+          "Pieces: floral dress, plaid coat, heels, structured bag",
+          "Tip: match the coat color to one flower color."
+        ],
+        "image": "images/mixed-print-04.jpg",
+        "caption": "Floral Dress With Plaid Coat outfit for women this year."
+      },
+      {
+        "h": "5. Gingham Top With Floral Wide-Leg Pants",
+        "text": "A blue gingham top with floral wide-leg pants is joyful summer print mixing that still looks put together. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: summer, travel, weekends",
+          "Pieces: gingham top, floral pants, sandals, woven bag",
+          "Tip: small gingham plus big florals is the right scale mix."
+        ],
+        "image": "images/mixed-print-05.jpg",
+        "caption": "Gingham Top With Floral Wide-Leg Pants outfit for women this year."
+      },
+      {
+        "h": "6. Houndstooth Jacket With Striped Top and Skirt",
+        "text": "A houndstooth jacket and skirt with a striped top is tailored print mixing with a London polish. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, city days, lunch",
+          "Pieces: houndstooth set, striped top, loafers",
+          "Tip: black and white prints mix without clashing."
+        ],
+        "image": "images/mixed-print-06.jpg",
+        "caption": "Houndstooth Jacket With Striped Top and Skirt outfit for women this year."
+      },
+      {
+        "h": "7. Paisley Blouse With Plaid Midi Skirt",
+        "text": "A paisley blouse with a plaid midi skirt and ankle boots is rich, artistic dressing for cooler months. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: autumn, dinner, creative office",
+          "Pieces: paisley blouse, plaid skirt, ankle boots",
+          "Tip: deep shared tones make paisley and plaid harmonious."
+        ],
+        "image": "images/mixed-print-07.jpg",
+        "caption": "Paisley Blouse With Plaid Midi Skirt outfit for women this year."
+      },
+      {
+        "h": "8. Mixed Print Outfit for Women Over 40",
+        "text": "For women over 40, a navy floral dress with a striped cardigan is elegant print mixing that flatters every age. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, brunch, travel",
+          "Pieces: navy floral dress, striped cardigan, heels",
+          "Tip: navy base keeps mixed prints sophisticated."
+        ],
+        "image": "images/mixed-print-08.jpg",
+        "caption": "Mixed Print Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "category": "Fashion",
+    "title": "Maxi Slip Skirt Outfits for Women This Year: 15 Chic Looks to Copy",
+    "excerpt": "Maxi slip skirt outfits for women: 15 chic looks to copy with knit sweaters, silk blouses, blazers, turtlenecks, coats and heels.",
+    "intro": "Maxi slip skirt outfits are the long, fluid silhouette women in the USA and Europe are clicking on now, because a satin maxi slip skirt moves like a dress and pairs with everything from a cream knit to a blazer. Black with loafers for day, champagne with a silk blouse for evening, or chocolate under a camel coat in winter all look expensive. Below are the maxi slip skirt outfits to copy for office, dinner, weekends and travel.",
+    "image": "images/maxi-slip-skirt-01.jpg",
+    "date": "Dec 30, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Maxi Slip Skirt With Cream Knit Sweater",
+        "text": "A black satin maxi slip skirt with a cream knit sweater and loafers is the softest expensive-looking daytime outfit. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, everyday, travel",
+          "Pieces: black maxi slip skirt, cream knit, loafers",
+          "Tip: half-tuck the knit to show the waistline."
+        ],
+        "image": "images/maxi-slip-skirt-01.jpg",
+        "caption": "Black Maxi Slip Skirt With Cream Knit Sweater outfit for women this year."
+      },
+      {
+        "h": "2. Champagne Maxi Slip Skirt With White Silk Blouse",
+        "text": "A champagne maxi slip skirt with a white silk blouse and heels is glowing evening elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, events, celebrations",
+          "Pieces: champagne maxi slip skirt, white silk blouse, heels",
+          "Tip: champagne satin flatters warm and cool skin tones."
+        ],
+        "image": "images/maxi-slip-skirt-02.jpg",
+        "caption": "Champagne Maxi Slip Skirt With White Silk Blouse outfit for women this year."
+      },
+      {
+        "h": "3. Burgundy Maxi Slip Skirt With Black Fitted Top",
+        "text": "A burgundy maxi slip skirt with a black fitted top and heels is rich date-night dressing. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: date night, dinner, evenings",
+          "Pieces: burgundy maxi slip skirt, black top, heels",
+          "Tip: gold hoops warm up burgundy satin."
+        ],
+        "image": "images/maxi-slip-skirt-03.jpg",
+        "caption": "Burgundy Maxi Slip Skirt With Black Fitted Top outfit for women this year."
+      },
+      {
+        "h": "4. Emerald Maxi Slip Skirt With Ivory Blazer",
+        "text": "An emerald maxi slip skirt under an ivory blazer is a jewel-tone power outfit for events and creative office days. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: events, creative office, evenings",
+          "Pieces: emerald maxi slip skirt, ivory blazer, sandals",
+          "Tip: keep the top simple so the color pairing leads."
+        ],
+        "image": "images/maxi-slip-skirt-04.jpg",
+        "caption": "Emerald Maxi Slip Skirt With Ivory Blazer outfit for women this year."
+      },
+      {
+        "h": "5. Chocolate Maxi Slip Skirt With Camel Coat in Winter",
+        "text": "A chocolate maxi slip skirt with a beige turtleneck, camel coat and knee boots makes satin work in deep winter. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: winter, city days, shopping",
+          "Pieces: chocolate maxi slip skirt, turtleneck, camel coat, boots",
+          "Tip: a long coat over a maxi skirt looks instantly expensive."
+        ],
+        "image": "images/maxi-slip-skirt-05.jpg",
+        "caption": "Chocolate Maxi Slip Skirt With Camel Coat in Winter outfit for women this year."
+      },
+      {
+        "h": "6. Navy Maxi Slip Skirt With Striped Top and Sneakers",
+        "text": "A navy maxi slip skirt with a striped top and white sneakers dresses satin down for weekends without losing polish. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, casual days, travel",
+          "Pieces: navy maxi slip skirt, striped top, sneakers",
+          "Tip: sneakers keep the shine looking modern, not formal."
+        ],
+        "image": "images/maxi-slip-skirt-06.jpg",
+        "caption": "Navy Maxi Slip Skirt With Striped Top and Sneakers outfit for women this year."
+      },
+      {
+        "h": "7. Blush Pink Maxi Slip Skirt With White Camisole",
+        "text": "A blush pink maxi slip skirt with a white camisole and clutch is soft evening glamour for dinners and celebrations. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, celebrations, evenings",
+          "Pieces: blush maxi slip skirt, white camisole, clutch",
+          "Tip: a small clutch finishes the evening look."
+        ],
+        "image": "images/maxi-slip-skirt-07.jpg",
+        "caption": "Blush Pink Maxi Slip Skirt With White Camisole outfit for women this year."
+      },
+      {
+        "h": "8. Maxi Slip Skirt Outfit for Women Over 40",
+        "text": "For women over 40, a taupe maxi slip skirt with a silk scarf, cream cardigan and structured bag is ageless elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, office, travel",
+          "Pieces: taupe maxi slip skirt, silk scarf, cream cardigan, structured bag",
+          "Tip: a silk scarf at the neck is the finishing touch."
+        ],
+        "image": "images/maxi-slip-skirt-08.jpg",
+        "caption": "Maxi Slip Skirt Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "category": "Fashion",
+    "title": "Bootcut Jeans Outfits for Women This Year: 15 Chic Looks to Copy",
+    "excerpt": "Bootcut jeans outfits for women: 15 chic looks to copy with white shirts, blazers, trench coats, striped tops, loafers and heels.",
+    "intro": "Bootcut jeans outfits are back on the streets of New York, London and Paris, because the slim leg with a gentle flare over boots and heels makes legs look longer and every top look polished. Dark bootcut jeans with a white shirt, black bootcut jeans with a burgundy sweater, or light bootcut jeans under a cream blazer all work for office casual, dates and weekends. Below are the bootcut jeans outfits to copy with the right shoes for the flare.",
+    "image": "images/bootcut-jeans-01.jpg",
+    "date": "Dec 30, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Dark Bootcut Jeans With White Shirt and Heeled Boots",
+        "text": "Dark bootcut jeans with a white fitted shirt and heeled boots is the leg-lengthening classic that suits every age. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office casual, dinner, city days",
+          "Pieces: dark bootcut jeans, white shirt, heeled boots",
+          "Tip: let the flare cover most of the boot for a long line."
+        ],
+        "image": "images/bootcut-jeans-01.jpg",
+        "caption": "Dark Bootcut Jeans With White Shirt and Heeled Boots outfit for women this year."
+      },
+      {
+        "h": "2. Black Bootcut Jeans With Burgundy Sweater",
+        "text": "Black bootcut jeans with a burgundy sweater and loafers is rich, polished everyday dressing. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, brunch, casual office",
+          "Pieces: black bootcut jeans, burgundy sweater, loafers",
+          "Tip: burgundy against black looks expensive in photos."
+        ],
+        "image": "images/bootcut-jeans-02.jpg",
+        "caption": "Black Bootcut Jeans With Burgundy Sweater outfit for women this year."
+      },
+      {
+        "h": "3. Light Bootcut Jeans With Cream Blazer",
+        "text": "Light wash bootcut jeans under a cream blazer with a white top is fresh tailored casual for spring and summer. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, travel, casual office",
+          "Pieces: light bootcut jeans, cream blazer, white top",
+          "Tip: a long blazer balances the flare beautifully."
+        ],
+        "image": "images/bootcut-jeans-03.jpg",
+        "caption": "Light Bootcut Jeans With Cream Blazer outfit for women this year."
+      },
+      {
+        "h": "4. Navy Bootcut Jeans With Striped Top and Sneakers",
+        "text": "Navy bootcut jeans with a striped top and white sneakers is French casual dressing, neat and modern. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, shopping, travel",
+          "Pieces: navy bootcut jeans, striped top, sneakers",
+          "Tip: a crossbody bag keeps the look hands-free and chic."
+        ],
+        "image": "images/bootcut-jeans-04.jpg",
+        "caption": "Navy Bootcut Jeans With Striped Top and Sneakers outfit for women this year."
+      },
+      {
+        "h": "5. Bootcut Jeans With Trench Coat and Turtleneck",
+        "text": "Bootcut jeans with a black turtleneck under a camel trench coat is the London and Paris winter uniform. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: winter, city days, commute",
+          "Pieces: bootcut jeans, black turtleneck, trench coat, boots",
+          "Tip: the trench length should end above the flare."
+        ],
+        "image": "images/bootcut-jeans-05.jpg",
+        "caption": "Bootcut Jeans With Trench Coat and Turtleneck outfit for women this year."
+      },
+      {
+        "h": "6. Black Bootcut Jeans With Emerald Blouse for Date Night",
+        "text": "Black bootcut jeans with an emerald silk blouse and heels is sleek date-night dressing with jewel-tone glow. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: date night, dinner, evenings",
+          "Pieces: black bootcut jeans, emerald blouse, heels, clutch",
+          "Tip: heels under the flare make legs look endless."
+        ],
+        "image": "images/bootcut-jeans-06.jpg",
+        "caption": "Black Bootcut Jeans With Emerald Blouse for Date Night outfit for women this year."
+      },
+      {
+        "h": "7. White Bootcut Jeans With Pink Blouse",
+        "text": "White bootcut jeans with a blush pink blouse and ballet flats is soft, feminine and fresh for daytime. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, daytime dates, events",
+          "Pieces: white bootcut jeans, pink blouse, ballet flats",
+          "Tip: soft pink with white is the freshest pairing."
+        ],
+        "image": "images/bootcut-jeans-07.jpg",
+        "caption": "White Bootcut Jeans With Pink Blouse outfit for women this year."
+      },
+      {
+        "h": "8. Bootcut Jeans Outfit for Women Over 40",
+        "text": "For women over 40, dark bootcut jeans with a silk scarf, ivory cardigan and structured bag is comfortable ageless elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, travel, office casual",
+          "Pieces: dark bootcut jeans, silk scarf, ivory cardigan, structured bag",
+          "Tip: dark denim plus a silk scarf flatters mature style."
+        ],
+        "image": "images/bootcut-jeans-08.jpg",
+        "caption": "Bootcut Jeans Outfit for Women Over 40 outfit for women this year."
       }
     ]
   }
