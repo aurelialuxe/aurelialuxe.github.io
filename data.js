@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (131 articles, 5 per category).
+/* Aurelia Luxe — article data (135 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -12773,6 +12773,406 @@ window.ARTICLES = [
         ],
         "image": "images/bootcut-jeans-08.jpg",
         "caption": "Bootcut Jeans Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "category": "Fashion",
+    "title": "Sweat Set Outfits for Women This Year: 15 Cozy Matching Sets to Copy",
+    "excerpt": "Sweat set outfits for women: 15 cozy matching sets to copy in cream, grey, burgundy, black, sage and navy with sneakers and coats.",
+    "intro": "Sweat set outfits are the cozy matching sets women in the USA and Europe are searching for as January gym routines and cold daily dressing begin, because a matching sweatshirt and sweatpants set looks styled with zero effort. Cream with white sneakers, grey under a trench coat, or burgundy with gold jewelry all work for gym, travel, school runs and weekends. Below are the sweat set outfits to copy for warm, polished everyday dressing in New York, London and Paris.",
+    "image": "images/sweat-set-01.jpg",
+    "date": "Dec 31, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cream Matching Sweat Set With White Sneakers",
+        "text": "A cream matching sweat set with white sneakers and a structured tote is the cleanest cozy outfit, bright and expensive-looking. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: gym, travel, everyday",
+          "Pieces: cream sweat set, white sneakers, tote bag",
+          "Tip: keep the set one soft shade so it looks like a suit."
+        ],
+        "image": "images/sweat-set-01.jpg",
+        "caption": "Cream Matching Sweat Set With White Sneakers outfit for women this year."
+      },
+      {
+        "h": "2. Grey Hoodie Sweat Set Under a Trench Coat",
+        "text": "A grey hoodie sweat set under a camel trench coat with loafers mixes sporty and tailored for cold city days. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: winter, commute, city walks",
+          "Pieces: grey sweat set, camel trench, loafers",
+          "Tip: a long trench over sweats instantly looks polished."
+        ],
+        "image": "images/sweat-set-02.jpg",
+        "caption": "Grey Hoodie Sweat Set Under a Trench Coat outfit for women this year."
+      },
+      {
+        "h": "3. Burgundy Sweat Set With Gold Jewelry",
+        "text": "A burgundy sweat set with gold hoops and white sneakers is rich color dressing that still feels like pajamas. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, brunch, casual dates",
+          "Pieces: burgundy sweat set, gold hoops, sneakers",
+          "Tip: gold jewelry warms burgundy fleece beautifully."
+        ],
+        "image": "images/sweat-set-03.jpg",
+        "caption": "Burgundy Sweat Set With Gold Jewelry outfit for women this year."
+      },
+      {
+        "h": "4. Black Sweat Set With a Blazer",
+        "text": "A black sweat set under a black blazer with loafers is the polished airport and office-casual formula. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: travel, office casual, city days",
+          "Pieces: black sweat set, black blazer, loafers",
+          "Tip: all black with one tailored layer reads intentional."
+        ],
+        "image": "images/sweat-set-04.jpg",
+        "caption": "Black Sweat Set With a Blazer outfit for women this year."
+      },
+      {
+        "h": "5. Sage Green Sweat Set for January Gym Days",
+        "text": "A sage green sweat set with a gym bag and sneakers is the fresh January workout layer women copy most. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: gym, January reset, walks",
+          "Pieces: sage sweat set, gym bag, sneakers",
+          "Tip: sage flatters every skin tone in winter light."
+        ],
+        "image": "images/sweat-set-05.jpg",
+        "caption": "Sage Green Sweat Set for January Gym Days outfit for women this year."
+      },
+      {
+        "h": "6. Navy Sweat Set With Cap and Crossbody",
+        "text": "A navy sweat set with a baseball cap and crossbody bag is sporty everyday dressing with a clean finish. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: errands, weekends, travel",
+          "Pieces: navy sweat set, cap, crossbody bag",
+          "Tip: navy sweats hide wear better than light grey."
+        ],
+        "image": "images/sweat-set-06.jpg",
+        "caption": "Navy Sweat Set With Cap and Crossbody outfit for women this year."
+      },
+      {
+        "h": "7. Blush Pink Sweat Set for Cozy Brunch",
+        "text": "A blush pink sweat set with ballet flats and a woven bag is soft feminine comfort for daytime plans. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, daytime dates, weekends",
+          "Pieces: blush sweat set, ballet flats, woven bag",
+          "Tip: ballet flats dress up a sweat set without heels."
+        ],
+        "image": "images/sweat-set-07.jpg",
+        "caption": "Blush Pink Sweat Set for Cozy Brunch outfit for women this year."
+      },
+      {
+        "h": "8. Sweat Set Outfit for Women Over 40",
+        "text": "For women over 40, a taupe sweat set with a silk scarf and structured bag is comfortable ageless elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, travel, walks",
+          "Pieces: taupe sweat set, silk scarf, structured bag",
+          "Tip: a silk scarf lifts fleece to quiet luxury."
+        ],
+        "image": "images/sweat-set-08.jpg",
+        "caption": "Sweat Set Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "category": "Fashion",
+    "title": "Loafers Outfits for Women This Year: 15 Chic Looks to Copy",
+    "excerpt": "Loafers outfits for women: 15 chic looks to copy with patent loafers, tassel loafers, jeans, trousers, skirts, dresses and trench coats.",
+    "intro": "Loafers outfits are the Paris and Milan shoe formula women in the USA and Europe are copying now, from shiny patent loafers to classic tassel loafers, because they polish jeans, trousers, skirts and dresses without heels. Black patent loafers with jeans, brown tassel loafers with cream trousers, or burgundy loafers with a satin skirt all look expensive. Below are the loafers outfits to copy for office, weekends, travel and dinner.",
+    "image": "images/loafers-01.jpg",
+    "date": "Dec 31, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Patent Loafers With Jeans and White Shirt",
+        "text": "Black patent loafers with straight jeans and a white shirt is the shiny, sharp outfit that suits every age. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office casual, city days, dinner",
+          "Pieces: black patent loafers, jeans, white shirt",
+          "Tip: patent shine makes a simple outfit look styled."
+        ],
+        "image": "images/loafers-01.jpg",
+        "caption": "Black Patent Loafers With Jeans and White Shirt outfit for women this year."
+      },
+      {
+        "h": "2. Brown Tassel Loafers With Cream Trousers",
+        "text": "Brown tassel loafers with cream trousers and a navy knit is heritage dressing with a soft modern finish. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, lunch, everyday",
+          "Pieces: brown tassel loafers, cream trousers, navy knit",
+          "Tip: tassels add detail without extra jewelry."
+        ],
+        "image": "images/loafers-02.jpg",
+        "caption": "Brown Tassel Loafers With Cream Trousers outfit for women this year."
+      },
+      {
+        "h": "3. Burgundy Loafers With Satin Midi Skirt",
+        "text": "Burgundy loafers with a champagne satin midi skirt and cream knit is feminine polish for daytime and dinner. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, dinner, events",
+          "Pieces: burgundy loafers, satin skirt, cream knit",
+          "Tip: burgundy shoes anchor pale satin beautifully."
+        ],
+        "image": "images/loafers-03.jpg",
+        "caption": "Burgundy Loafers With Satin Midi Skirt outfit for women this year."
+      },
+      {
+        "h": "4. Chunky Loafers With White Socks and Pleated Skirt",
+        "text": "Chunky loafers with white socks and a pleated skirt is the preppy street-style look from Paris and Milan. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, city walks, casual dates",
+          "Pieces: chunky loafers, white socks, pleated skirt",
+          "Tip: white socks make chunky loafers look intentional."
+        ],
+        "image": "images/loafers-04.jpg",
+        "caption": "Chunky Loafers With White Socks and Pleated Skirt outfit for women this year."
+      },
+      {
+        "h": "5. White Loafers With a Summer Dress",
+        "text": "White loafers with a floral summer dress and woven bag is fresh, comfortable elegance for warm days. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: summer, travel, brunch",
+          "Pieces: white loafers, floral dress, woven bag",
+          "Tip: white loafers brighten every summer dress."
+        ],
+        "image": "images/loafers-05.jpg",
+        "caption": "White Loafers With a Summer Dress outfit for women this year."
+      },
+      {
+        "h": "6. Leopard Loafers With an All-Black Outfit",
+        "text": "Leopard loafers with black trousers and a black top let one shoe carry the whole outfit. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, office casual, evenings",
+          "Pieces: leopard loafers, black trousers, black top",
+          "Tip: keep everything else black so loafers lead."
+        ],
+        "image": "images/loafers-06.jpg",
+        "caption": "Leopard Loafers With an All-Black Outfit outfit for women this year."
+      },
+      {
+        "h": "7. Loafers With Trench Coat and Jeans in Paris Style",
+        "text": "Loafers with a camel trench coat, striped top and jeans is the Parisian uniform for rainy city days. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: travel, rainy days, city walks",
+          "Pieces: loafers, camel trench, striped top, jeans",
+          "Tip: a trench plus loafers never looks unfinished."
+        ],
+        "image": "images/loafers-07.jpg",
+        "caption": "Loafers With Trench Coat and Jeans in Paris Style outfit for women this year."
+      },
+      {
+        "h": "8. Loafers Outfit for Women Over 40",
+        "text": "For women over 40, navy loafers with an ivory blazer and structured bag is ageless, confident elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, office, travel",
+          "Pieces: navy loafers, ivory blazer, structured bag",
+          "Tip: supportive loafers give polish without heel pain."
+        ],
+        "image": "images/loafers-08.jpg",
+        "caption": "Loafers Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "category": "Fashion",
+    "title": "Blazer Outfits for Women This Year: 15 Office Looks to Copy and Look Expensive",
+    "excerpt": "Blazer outfits for women: 15 office looks to copy and look expensive with oversized, cream, navy, burgundy, plaid and emerald blazers.",
+    "intro": "Blazer outfits are the statement tailoring women in the USA and Europe are copying for office casual and city dressing, because an oversized blazer over jeans, a cream blazer with wide-leg trousers, or a blazer under a long coat in Milan style looks expensive in seconds. Below are the blazer outfits to copy for office, meetings, dinner and winter layering in New York, London and Paris, with the fit rules that keep tailoring modern.",
+    "image": "images/blazer-01.jpg",
+    "date": "Dec 31, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Black Oversized Blazer With White Top and Jeans",
+        "text": "A black oversized blazer over a white top and straight jeans with loafers is the modern office-casual uniform. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office casual, meetings, city days",
+          "Pieces: black oversized blazer, white top, jeans, loafers",
+          "Tip: push sleeves to the forearm for a styled finish."
+        ],
+        "image": "images/blazer-01.jpg",
+        "caption": "Black Oversized Blazer With White Top and Jeans outfit for women this year."
+      },
+      {
+        "h": "2. Cream Blazer With Wide-Leg Trousers for Office",
+        "text": "A cream blazer with matching wide-leg trousers is soft power dressing that photographs beautifully. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, presentations, lunch",
+          "Pieces: cream blazer, wide-leg trousers, heels",
+          "Tip: one pale tone head to toe looks expensive."
+        ],
+        "image": "images/blazer-02.jpg",
+        "caption": "Cream Blazer With Wide-Leg Trousers for Office outfit for women this year."
+      },
+      {
+        "h": "3. Navy Blazer With Gold Buttons and Pleated Skirt",
+        "text": "A navy blazer with gold buttons over a pleated skirt is heritage polish for office and events. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, events, everyday",
+          "Pieces: navy blazer, gold buttons, pleated skirt",
+          "Tip: gold buttons replace jewelry on busy mornings."
+        ],
+        "image": "images/blazer-03.jpg",
+        "caption": "Navy Blazer With Gold Buttons and Pleated Skirt outfit for women this year."
+      },
+      {
+        "h": "4. Burgundy Blazer With Satin Midi Skirt",
+        "text": "A burgundy blazer with a champagne satin skirt is rich evening tailoring for dinner and celebrations. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, events, evenings",
+          "Pieces: burgundy blazer, satin skirt, heels",
+          "Tip: burgundy against champagne glows in photos."
+        ],
+        "image": "images/blazer-04.jpg",
+        "caption": "Burgundy Blazer With Satin Midi Skirt outfit for women this year."
+      },
+      {
+        "h": "5. Plaid Blazer With Jeans and Loafers",
+        "text": "A plaid blazer with jeans and loafers mixes heritage print with casual denim in a London way. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, casual office, travel",
+          "Pieces: plaid blazer, jeans, loafers",
+          "Tip: plain jeans let the plaid lead."
+        ],
+        "image": "images/blazer-05.jpg",
+        "caption": "Plaid Blazer With Jeans and Loafers outfit for women this year."
+      },
+      {
+        "h": "6. Emerald Blazer With Black Trousers",
+        "text": "An emerald blazer with black trousers and gold earrings is jewel-tone confidence for creative office days. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: creative office, dinner, events",
+          "Pieces: emerald blazer, black trousers, gold earrings",
+          "Tip: emerald needs only black and gold beside it."
+        ],
+        "image": "images/blazer-06.jpg",
+        "caption": "Emerald Blazer With Black Trousers outfit for women this year."
+      },
+      {
+        "h": "7. Blazer Under a Camel Coat in Winter",
+        "text": "A blazer under a long camel coat with a turtleneck is the Milan winter layering formula that looks tailored, not bulky. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: winter, commute, city days",
+          "Pieces: blazer, camel coat, turtleneck, boots",
+          "Tip: the coat should be longer than the blazer."
+        ],
+        "image": "images/blazer-07.jpg",
+        "caption": "Blazer Under a Camel Coat in Winter outfit for women this year."
+      },
+      {
+        "h": "8. Blazer Outfit for Women Over 40",
+        "text": "For women over 40, an ivory blazer with a silk scarf and structured bag is ageless, confident elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, office, travel",
+          "Pieces: ivory blazer, silk scarf, structured bag",
+          "Tip: a silk scarf softens strong tailoring."
+        ],
+        "image": "images/blazer-08.jpg",
+        "caption": "Blazer Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "category": "Fashion",
+    "title": "Tiger Print Outfits for Women This Year: 15 Bold Looks to Steal Her Look",
+    "excerpt": "Tiger print outfits for women: 15 bold looks to steal her look with tiger dresses, tops, coats, skirts, blouses, blazers and scarves.",
+    "intro": "Tiger print outfits are the new animal print women in the USA and Europe are watching as leopard takes a back seat, because orange-brown tiger stripes on a dress, coat or blouse look bold and expensive with black, cream and gold. A tiger print dress with black heels, a tiger top with black trousers, or just a tiger scarf on neutrals all steal the look. Below are the tiger print outfits to copy for dinner, parties, office casual and city days.",
+    "image": "images/tiger-print-01.jpg",
+    "date": "Dec 31, 2026",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Tiger Print Dress With Black Heels",
+        "text": "A tiger print midi dress with black heels and gold hoops is bold evening dressing that needs nothing else. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, parties, evenings",
+          "Pieces: tiger print dress, black heels, gold hoops",
+          "Tip: black shoes keep tiger stripes looking luxe."
+        ],
+        "image": "images/tiger-print-01.jpg",
+        "caption": "Tiger Print Dress With Black Heels outfit for women this year."
+      },
+      {
+        "h": "2. Tiger Print Top With Black Trousers",
+        "text": "A tiger print top with black wide-leg trousers is the easiest office-casual way to wear the print. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office casual, dinner, city days",
+          "Pieces: tiger print top, black trousers, loafers",
+          "Tip: plain black trousers calm the bold print."
+        ],
+        "image": "images/tiger-print-02.jpg",
+        "caption": "Tiger Print Top With Black Trousers outfit for women this year."
+      },
+      {
+        "h": "3. Tiger Print Coat With Jeans",
+        "text": "A long tiger print coat over jeans and a black turtleneck turns winter outerwear into the whole outfit. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: winter, city days, evenings",
+          "Pieces: tiger print coat, jeans, black turtleneck",
+          "Tip: one statement coat over basics is enough."
+        ],
+        "image": "images/tiger-print-03.jpg",
+        "caption": "Tiger Print Coat With Jeans outfit for women this year."
+      },
+      {
+        "h": "4. Tiger Print Midi Skirt With Cream Knit",
+        "text": "A tiger print midi skirt with a cream knit sweater and loafers balances wild print with soft neutrals. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, weekends, daytime dates",
+          "Pieces: tiger print skirt, cream knit, loafers",
+          "Tip: cream knit softens orange-brown stripes."
+        ],
+        "image": "images/tiger-print-04.jpg",
+        "caption": "Tiger Print Midi Skirt With Cream Knit outfit for women this year."
+      },
+      {
+        "h": "5. Tiger Print Blouse With Satin Pants",
+        "text": "A tiger print silk blouse with champagne satin pants is glowing party dressing with a fluid finish. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: parties, dinner, celebrations",
+          "Pieces: tiger print blouse, satin pants, heels",
+          "Tip: champagne satin picks up the warm stripe tones."
+        ],
+        "image": "images/tiger-print-05.jpg",
+        "caption": "Tiger Print Blouse With Satin Pants outfit for women this year."
+      },
+      {
+        "h": "6. Tiger Print Blazer With Black Dress",
+        "text": "A tiger print blazer over a black dress is statement tailoring for creative office and evening plans. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: creative office, dinner, events",
+          "Pieces: tiger print blazer, black dress, heels",
+          "Tip: a black base lets the blazer roar alone."
+        ],
+        "image": "images/tiger-print-06.jpg",
+        "caption": "Tiger Print Blazer With Black Dress outfit for women this year."
+      },
+      {
+        "h": "7. Tiger Print Scarf and Bag With Neutrals",
+        "text": "A tiger print scarf and bag with a cream coat and jeans is the beginner way to copy the trend. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, travel, city walks",
+          "Pieces: tiger print scarf, tiger bag, cream coat, jeans",
+          "Tip: two small tiger accents, everything else neutral."
+        ],
+        "image": "images/tiger-print-07.jpg",
+        "caption": "Tiger Print Scarf and Bag With Neutrals outfit for women this year."
+      },
+      {
+        "h": "8. Tiger Print Outfit for Women Over 40",
+        "text": "For women over 40, a tiger print blouse with ivory trousers and a structured bag is confident ageless elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, dinner, travel",
+          "Pieces: tiger print blouse, ivory trousers, structured bag",
+          "Tip: ivory trousers keep tiger print sophisticated."
+        ],
+        "image": "images/tiger-print-08.jpg",
+        "caption": "Tiger Print Outfit for Women Over 40 outfit for women this year."
       }
     ]
   }
