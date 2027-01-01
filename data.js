@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (135 articles, 5 per category).
+/* Aurelia Luxe — article data (139 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -13173,6 +13173,406 @@ window.ARTICLES = [
         ],
         "image": "images/tiger-print-08.jpg",
         "caption": "Tiger Print Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "category": "Fashion",
+    "title": "Muffin Top in Every Outfit? It's Not Your Body — It's This Fix",
+    "excerpt": "Muffin top in every outfit? It is the waistband, not your body. 15 flattering fixes with high-rise jeans, wrap dresses and blazers to copy.",
+    "intro": "If a muffin top shows in every outfit, it is usually not your body — it is a waistband sitting in the wrong place and gripping too hard, which is why women in the USA search how to hide a muffin top every January. A rise that lands at your true waist, fabric with enough weight to skim, and a top that tucks cleanly or ends well below the band fix the bulge without shapewear. Below are the flattering outfits to copy for jeans, dresses, office and dinner in New York, London and Paris.",
+    "image": "images/muffin-top-fix-01.jpg",
+    "date": "Jan 1, 2027",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. High-Waist Jeans With a Front-Tucked Cream Blouse",
+        "text": "High-waist straight jeans that land at your true waist with a front-tucked cream blouse smooth the midsection instead of cutting into it. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, office casual, brunch",
+          "Pieces: high-waist jeans, cream blouse, loafers",
+          "Tip: slide two fingers flat inside the waistband; if you cannot, size up."
+        ],
+        "image": "images/muffin-top-fix-01.jpg",
+        "caption": "High-Waist Jeans With a Front-Tucked Cream Blouse outfit for women this year."
+      },
+      {
+        "h": "2. Burgundy Wrap Midi Dress That Defines the Waist",
+        "text": "A burgundy wrap midi dress crosses at the smallest part of your waist and skims the tummy, so nothing digs or bulges. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, events, date night",
+          "Pieces: burgundy wrap dress, heels, gold earrings",
+          "Tip: tie the wrap at your natural waist, not lower."
+        ],
+        "image": "images/muffin-top-fix-02.jpg",
+        "caption": "Burgundy Wrap Midi Dress That Defines the Waist outfit for women this year."
+      },
+      {
+        "h": "3. Peplum Top With Black Trousers",
+        "text": "A peplum top flares exactly over the waistband line, creating an hourglass shape while hiding the bulge underneath. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, lunch, evenings",
+          "Pieces: peplum top, black trousers, pointed flats",
+          "Tip: choose a peplum that ends below the waistband."
+        ],
+        "image": "images/muffin-top-fix-03.jpg",
+        "caption": "Peplum Top With Black Trousers outfit for women this year."
+      },
+      {
+        "h": "4. Long Open Cardigan Over a Tank and Jeans",
+        "text": "A long open cardigan creates two vertical lines down the body, which makes the midsection look slimmer instantly. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, travel, weekends",
+          "Pieces: long cardigan, tank, jeans, sneakers",
+          "Tip: keep the cardigan open; closed layers add width."
+        ],
+        "image": "images/muffin-top-fix-04.jpg",
+        "caption": "Long Open Cardigan Over a Tank and Jeans outfit for women this year."
+      },
+      {
+        "h": "5. All-Black Monochrome Wide-Leg Pants Outfit",
+        "text": "An all-black outfit with wide-leg pants makes one long vertical line, and the wide leg balances the waist. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, dinner, city days",
+          "Pieces: black top, black wide-leg pants, loafers",
+          "Tip: match top and pants shade exactly for the longest line."
+        ],
+        "image": "images/muffin-top-fix-05.jpg",
+        "caption": "All-Black Monochrome Wide-Leg Pants Outfit outfit for women this year."
+      },
+      {
+        "h": "6. Empire Waist Maxi Dress That Flows Past the Tummy",
+        "text": "An empire waist maxi dress cinches just below the bust and flows outward, so the midsection is never outlined. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, travel, summer days",
+          "Pieces: empire waist maxi dress, sandals, woven bag",
+          "Tip: the seam should sit under the bust, not on the waist."
+        ],
+        "image": "images/muffin-top-fix-06.jpg",
+        "caption": "Empire Waist Maxi Dress That Flows Past the Tummy outfit for women this year."
+      },
+      {
+        "h": "7. Structured Blazer Over a Camisole and Slim Trousers",
+        "text": "A structured blazer worn open over a camisole disguises the waistband and adds sharp shoulders that balance hips. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, meetings, dinner",
+          "Pieces: blazer, camisole, slim trousers, heels",
+          "Tip: blazer hem should end below the hip bone."
+        ],
+        "image": "images/muffin-top-fix-07.jpg",
+        "caption": "Structured Blazer Over a Camisole and Slim Trousers outfit for women this year."
+      },
+      {
+        "h": "8. A-Line Midi Dress With a Belt for Women Over 40",
+        "text": "For women over 40, an A-line midi dress with a soft belt skims the tummy and looks elegant at every size. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, events, lunch",
+          "Pieces: A-line midi dress, belt, structured bag",
+          "Tip: belt loosely at the natural waist; never cinch tight."
+        ],
+        "image": "images/muffin-top-fix-08.jpg",
+        "caption": "A-Line Midi Dress With a Belt for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "category": "Fashion",
+    "title": "Outfits Looking Shapeless? This Statement Belt Fix Changes Everything",
+    "excerpt": "Outfits looking shapeless? A statement belt is the fix women are searching for now. 15 belted looks with coats, blazers and dresses to copy.",
+    "intro": "If your outfits look shapeless no matter what you buy, the missing piece is usually a defined waist — and statement belt searches are surging as sculpted, belted coats and blazers lead January dressing in the USA and Europe. One wide belt over a coat, blazer, knit dress or even a sweater turns a shapeless outfit into a silhouette in seconds. Below are the statement belt outfits to copy for office, dinner and winter city days.",
+    "image": "images/statement-belt-01.jpg",
+    "date": "Jan 1, 2027",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Wide Gold Belt Over a Black Blazer and Trousers",
+        "text": "A wide gold belt over a black blazer instantly gives tailoring a waist and makes the whole outfit look expensive. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, dinner, events",
+          "Pieces: black blazer, wide gold belt, trousers",
+          "Tip: belt at the natural waist over the blazer button."
+        ],
+        "image": "images/statement-belt-01.jpg",
+        "caption": "Wide Gold Belt Over a Black Blazer and Trousers outfit for women this year."
+      },
+      {
+        "h": "2. Belted Long Camel Wool Coat",
+        "text": "A long camel wool coat belted at the waist is the sculpted January coat women in Paris and New York are copying. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: winter, commute, city days",
+          "Pieces: camel wool coat, belt, boots",
+          "Tip: belt closed coats; leave open coats unbelted."
+        ],
+        "image": "images/statement-belt-02.jpg",
+        "caption": "Belted Long Camel Wool Coat outfit for women this year."
+      },
+      {
+        "h": "3. Sculptural Buckle Belt Over a Cream Knit Dress",
+        "text": "A sculptural buckle belt over a cream knit dress turns soft knitwear into a shaped, polished outfit. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, lunch, dinner",
+          "Pieces: cream knit dress, buckle belt, knee boots",
+          "Tip: one statement buckle is the whole jewelry story."
+        ],
+        "image": "images/statement-belt-03.jpg",
+        "caption": "Sculptural Buckle Belt Over a Cream Knit Dress outfit for women this year."
+      },
+      {
+        "h": "4. Cummerbund Belt Over a White Shirt and Jeans",
+        "text": "A wide cummerbund-style belt over a white shirt and jeans is the new way to make basics look styled. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, casual office, brunch",
+          "Pieces: white shirt, cummerbund belt, jeans",
+          "Tip: tuck the shirt fully so the belt sits clean."
+        ],
+        "image": "images/statement-belt-04.jpg",
+        "caption": "Cummerbund Belt Over a White Shirt and Jeans outfit for women this year."
+      },
+      {
+        "h": "5. Belted Burgundy Satin Midi Skirt Outfit",
+        "text": "A belt at the waist of a burgundy satin midi skirt outfit stops satin from looking shapeless and adds polish. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, events, evenings",
+          "Pieces: burgundy satin skirt, belt, cream knit",
+          "Tip: match belt to your shoes for a finished look."
+        ],
+        "image": "images/statement-belt-05.jpg",
+        "caption": "Belted Burgundy Satin Midi Skirt Outfit outfit for women this year."
+      },
+      {
+        "h": "6. Wide Black Belt Over an Oversized Sweater and Leggings",
+        "text": "A wide black belt over an oversized sweater gives cozy layers a waist, so leggings outfits look intentional. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, travel, weekends",
+          "Pieces: oversized sweater, wide belt, leggings",
+          "Tip: let the sweater blouse slightly over the belt."
+        ],
+        "image": "images/statement-belt-06.jpg",
+        "caption": "Wide Black Belt Over an Oversized Sweater and Leggings outfit for women this year."
+      },
+      {
+        "h": "7. Chain Waist Belt Over an Emerald Slip Dress",
+        "text": "A dangling chain waist belt over an emerald slip dress defines the waist without squeezing it. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: parties, dinner, date night",
+          "Pieces: emerald slip dress, chain belt, heels",
+          "Tip: chain belts should sit loose on the hips."
+        ],
+        "image": "images/statement-belt-07.jpg",
+        "caption": "Chain Waist Belt Over an Emerald Slip Dress outfit for women this year."
+      },
+      {
+        "h": "8. Belted Ivory Blazer Outfit for Women Over 40",
+        "text": "For women over 40, a belted ivory blazer with a structured bag is confident, ageless elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, office, travel",
+          "Pieces: ivory blazer, belt, structured bag",
+          "Tip: a medium-width belt flatters more than a very wide one."
+        ],
+        "image": "images/statement-belt-08.jpg",
+        "caption": "Belted Ivory Blazer Outfit for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "category": "Fashion",
+    "title": "Track Jacket Outfits for Women This Year: 15 Gym to Street Looks to Copy",
+    "excerpt": "Track jacket outfits for women: 15 gym to street looks to copy with jeans, leggings, satin skirts, trousers and sneakers this year.",
+    "intro": "Track jacket outfits are the activewear piece women in the USA are searching for most right now, because a slim zip track jacket works from the gym to lunch without a change. Navy with dark jeans, burgundy with leggings, or even a black track jacket over a satin skirt all look polished in photos and real life. Below are the track jacket outfits to copy for gym, travel, school runs and weekends in New York, London and Berlin.",
+    "image": "images/track-jacket-01.jpg",
+    "date": "Jan 1, 2027",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Navy Track Jacket With Dark Straight Jeans",
+        "text": "A navy track jacket with dark straight-leg jeans and white sneakers is the polished sporty uniform to copy daily. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, school runs, travel",
+          "Pieces: navy track jacket, dark jeans, white sneakers",
+          "Tip: one sporty piece per outfit keeps it polished."
+        ],
+        "image": "images/track-jacket-01.jpg",
+        "caption": "Navy Track Jacket With Dark Straight Jeans outfit for women this year."
+      },
+      {
+        "h": "2. Burgundy Track Jacket With Black Leggings",
+        "text": "A burgundy track jacket with black leggings and a gym bag is rich color dressing for January workouts. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: gym, January reset, walks",
+          "Pieces: burgundy track jacket, black leggings, gym bag",
+          "Tip: burgundy makes black leggings look styled, not plain."
+        ],
+        "image": "images/track-jacket-02.jpg",
+        "caption": "Burgundy Track Jacket With Black Leggings outfit for women this year."
+      },
+      {
+        "h": "3. Cream Track Jacket With a Tennis Skirt",
+        "text": "A cream track jacket with a pleated tennis skirt is preppy sporty elegance for daytime plans. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, weekends, daytime dates",
+          "Pieces: cream track jacket, tennis skirt, sneakers",
+          "Tip: cream softens sporty stripes beautifully."
+        ],
+        "image": "images/track-jacket-03.jpg",
+        "caption": "Cream Track Jacket With a Tennis Skirt outfit for women this year."
+      },
+      {
+        "h": "4. Black Track Jacket Over a Satin Midi Skirt",
+        "text": "A black track jacket over a champagne satin midi skirt mixes sporty and feminine in the way editors love now. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, city days, casual dates",
+          "Pieces: black track jacket, satin skirt, loafers",
+          "Tip: zip halfway so the satin waistband shows."
+        ],
+        "image": "images/track-jacket-04.jpg",
+        "caption": "Black Track Jacket Over a Satin Midi Skirt outfit for women this year."
+      },
+      {
+        "h": "5. Sage Green Track Jacket With White Wide-Leg Pants",
+        "text": "A sage green track jacket with white wide-leg pants is fresh, calm color dressing for spring city days. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, travel, lunch",
+          "Pieces: sage track jacket, white wide-leg pants, sneakers",
+          "Tip: sage flatters every skin tone in daylight."
+        ],
+        "image": "images/track-jacket-05.jpg",
+        "caption": "Sage Green Track Jacket With White Wide-Leg Pants outfit for women this year."
+      },
+      {
+        "h": "6. Red Track Jacket With Denim Shorts",
+        "text": "A red track jacket with denim shorts is bold retro sporty dressing for warm weekends. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: summer, weekends, city walks",
+          "Pieces: red track jacket, denim shorts, sneakers",
+          "Tip: keep the rest denim and white so red leads."
+        ],
+        "image": "images/track-jacket-06.jpg",
+        "caption": "Red Track Jacket With Denim Shorts outfit for women this year."
+      },
+      {
+        "h": "7. Chocolate Brown Track Jacket With Cream Trousers",
+        "text": "A chocolate brown track jacket with cream trousers and loafers is the expensive-looking way to wear sporty. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office casual, lunch, travel",
+          "Pieces: brown track jacket, cream trousers, loafers",
+          "Tip: loafers instead of sneakers dress it up instantly."
+        ],
+        "image": "images/track-jacket-07.jpg",
+        "caption": "Chocolate Brown Track Jacket With Cream Trousers outfit for women this year."
+      },
+      {
+        "h": "8. Ivory Track Jacket With a Silk Scarf for Women Over 40",
+        "text": "For women over 40, an ivory track jacket with a silk scarf and structured bag is comfortable ageless elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, travel, walks",
+          "Pieces: ivory track jacket, silk scarf, structured bag",
+          "Tip: a silk scarf lifts sporty fabric to quiet luxury."
+        ],
+        "image": "images/track-jacket-08.jpg",
+        "caption": "Ivory Track Jacket With a Silk Scarf for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "category": "Fashion",
+    "title": "Sequin Skirt Outfits for Women This Year: 15 Daytime Looks to Copy",
+    "excerpt": "Sequin skirt outfits for women: 15 daytime looks to copy with knit sweaters, blazers, tights, kitten heels and denim jackets this year.",
+    "intro": "Sequin skirt outfits are no longer saved for parties — women in the USA and Europe are wearing the party skirt in daylight with knit sweaters, blazers, tights and kitten heels, and January is when the formula looks freshest. A silver sequin midi with a cream knit, or a black sequin mini with an oversized blazer, turns last season's party piece into an everyday outfit. Below are the sequin skirt outfits to copy for office casual, brunch, dinner and city days.",
+    "image": "images/sequin-skirt-01.jpg",
+    "date": "Jan 1, 2027",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Silver Sequin Midi Skirt With a Cream Knit Sweater",
+        "text": "A silver sequin midi skirt with a cream knit sweater and loafers is daytime sparkle that still looks calm. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, office casual, city days",
+          "Pieces: silver sequin skirt, cream knit, loafers",
+          "Tip: matte knit next to sequins keeps it daytime."
+        ],
+        "image": "images/sequin-skirt-01.jpg",
+        "caption": "Silver Sequin Midi Skirt With a Cream Knit Sweater outfit for women this year."
+      },
+      {
+        "h": "2. Black Sequin Mini Skirt With an Oversized Blazer and Tights",
+        "text": "A black sequin mini skirt with an oversized blazer, tights and kitten heels is the street-style formula of the season. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, evenings, city days",
+          "Pieces: black sequin mini, blazer, tights, kitten heels",
+          "Tip: opaque tights make a mini skirt winter-ready."
+        ],
+        "image": "images/sequin-skirt-02.jpg",
+        "caption": "Black Sequin Mini Skirt With an Oversized Blazer and Tights outfit for women this year."
+      },
+      {
+        "h": "3. Champagne Sequin Skirt With a White Shirt",
+        "text": "A champagne sequin skirt with a crisp white shirt is glowing polish for lunch and events. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: lunch, events, daytime dates",
+          "Pieces: champagne sequin skirt, white shirt, heels",
+          "Tip: tuck the shirt fully to show the waistband."
+        ],
+        "image": "images/sequin-skirt-03.jpg",
+        "caption": "Champagne Sequin Skirt With a White Shirt outfit for women this year."
+      },
+      {
+        "h": "4. Burgundy Sequin Skirt With a Black Turtleneck",
+        "text": "A burgundy sequin skirt with a black turtleneck is rich winter color that photographs beautifully. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, parties, evenings",
+          "Pieces: burgundy sequin skirt, black turtleneck, boots",
+          "Tip: black on top lets burgundy sequins glow."
+        ],
+        "image": "images/sequin-skirt-04.jpg",
+        "caption": "Burgundy Sequin Skirt With a Black Turtleneck outfit for women this year."
+      },
+      {
+        "h": "5. Gold Sequin Skirt With a Denim Jacket",
+        "text": "A gold sequin skirt with a denim jacket is the easiest way to make sequins feel casual and cool. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, casual dates, city walks",
+          "Pieces: gold sequin skirt, denim jacket, sneakers",
+          "Tip: denim instantly dresses sequins down."
+        ],
+        "image": "images/sequin-skirt-05.jpg",
+        "caption": "Gold Sequin Skirt With a Denim Jacket outfit for women this year."
+      },
+      {
+        "h": "6. Emerald Sequin Skirt With an Ivory Blouse",
+        "text": "An emerald sequin skirt with an ivory silk blouse is jewel-tone elegance for dinner and celebrations. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, celebrations, events",
+          "Pieces: emerald sequin skirt, ivory blouse, heels",
+          "Tip: ivory silk softens emerald sparkle."
+        ],
+        "image": "images/sequin-skirt-06.jpg",
+        "caption": "Emerald Sequin Skirt With an Ivory Blouse outfit for women this year."
+      },
+      {
+        "h": "7. Rose Pink Sequin Skirt With a Grey Cardigan",
+        "text": "A rose pink sequin skirt with a grey cardigan is soft feminine sparkle for daytime plans. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, daytime dates, weekends",
+          "Pieces: rose sequin skirt, grey cardigan, ballet flats",
+          "Tip: grey calms pink sequins for daytime."
+        ],
+        "image": "images/sequin-skirt-07.jpg",
+        "caption": "Rose Pink Sequin Skirt With a Grey Cardigan outfit for women this year."
+      },
+      {
+        "h": "8. Navy Sequin Midi Skirt With a Silk Blouse for Women Over 40",
+        "text": "For women over 40, a navy sequin midi skirt with a silk blouse and structured bag is confident ageless glamour. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, dinner, events",
+          "Pieces: navy sequin skirt, silk blouse, structured bag",
+          "Tip: midi length keeps sequins sophisticated at any age."
+        ],
+        "image": "images/sequin-skirt-08.jpg",
+        "caption": "Navy Sequin Midi Skirt With a Silk Blouse for Women Over 40 outfit for women this year."
       }
     ]
   }
