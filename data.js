@@ -1,4 +1,4 @@
-/* Aurelia Luxe — article data (139 articles, 5 per category).
+/* Aurelia Luxe — article data (143 articles, 5 per category).
    Every section carries its OWN unique Unsplash image, so a Top 10
    article has 10 section images and a Top 20 has 20 — image count
    always matches the list count, with no reuse inside an article. */
@@ -13573,6 +13573,406 @@ window.ARTICLES = [
         ],
         "image": "images/sequin-skirt-08.jpg",
         "caption": "Navy Sequin Midi Skirt With a Silk Blouse for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "category": "Fashion",
+    "title": "Hate Your Arms in Sleeveless Dresses? Wear This Instead",
+    "excerpt": "Hate your arms in sleeveless dresses? Wear flutter, three-quarter and dolman sleeves instead. 15 flattering dresses for every occasion to copy.",
+    "intro": "If you hate your arms in sleeveless dresses, you do not need to skip dresses — you need a sleeve that ends at the right place, which is why women in the USA search what to wear if they hate their arms before every wedding, office party and dinner. A flutter sleeve moves over the upper arm, a three-quarter sleeve ends at the slimmest part of the forearm, and a dolman sleeve skims without clinging, while wrap shapes and structured fabrics do the rest. Below are the flattering dresses to copy for office, dinner, events and everyday elegance in New York, London and Paris.",
+    "image": "images/hate-arms-fix-01.jpg",
+    "date": "Jan 2, 2027",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Flutter Sleeve Burgundy Wrap Midi Dress",
+        "text": "A burgundy wrap midi dress with flutter sleeves moves softly over the upper arm and crosses at the smallest part of your waist. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, events, date night",
+          "Pieces: burgundy wrap dress, flutter sleeves, heels",
+          "Tip: flutter sleeves should float, never grip the arm."
+        ],
+        "image": "images/hate-arms-fix-01.jpg",
+        "caption": "Flutter Sleeve Burgundy Wrap Midi Dress outfit for women this year."
+      },
+      {
+        "h": "2. Three-Quarter Sleeve Black Sheath Dress for the Office",
+        "text": "A black sheath dress with three-quarter sleeves ends at the slimmest part of the forearm, so arms look longer and leaner. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, meetings, presentations",
+          "Pieces: black sheath dress, three-quarter sleeves, loafers",
+          "Tip: the sleeve hem should land between elbow and wrist."
+        ],
+        "image": "images/hate-arms-fix-02.jpg",
+        "caption": "Three-Quarter Sleeve Black Sheath Dress for the Office outfit for women this year."
+      },
+      {
+        "h": "3. Dolman Sleeve Emerald Midi Dress",
+        "text": "An emerald midi dress with dolman sleeves skims from shoulder to waist without clinging to the upper arm at all. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, celebrations, evenings",
+          "Pieces: emerald dolman dress, gold earrings, heels",
+          "Tip: belt a dolman dress loosely so the drape still flows."
+        ],
+        "image": "images/hate-arms-fix-03.jpg",
+        "caption": "Dolman Sleeve Emerald Midi Dress outfit for women this year."
+      },
+      {
+        "h": "4. Elbow Sleeve Cream Knit Dress",
+        "text": "A cream knit dress with elbow sleeves covers the upper arm fully and looks calm, polished and expensive in daylight. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: lunch, office casual, city days",
+          "Pieces: cream knit dress, elbow sleeves, knee boots",
+          "Tip: choose a knit with weight; thin knit clings."
+        ],
+        "image": "images/hate-arms-fix-04.jpg",
+        "caption": "Elbow Sleeve Cream Knit Dress outfit for women this year."
+      },
+      {
+        "h": "5. Sheer Long Sleeve Black Evening Dress",
+        "text": "A black evening dress with sheer long sleeves gives coverage with lightness, so arms are veiled rather than hidden. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: evenings, parties, formal dinner",
+          "Pieces: black dress, sheer sleeves, clutch",
+          "Tip: sheer sleeves look best with a structured bodice."
+        ],
+        "image": "images/hate-arms-fix-05.jpg",
+        "caption": "Sheer Long Sleeve Black Evening Dress outfit for women this year."
+      },
+      {
+        "h": "6. Structured Short Puff Sleeve Ivory Dress",
+        "text": "An ivory dress with structured short puff sleeves lifts the shoulder line, which makes the arm below look slimmer by contrast. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, daytime events, photos",
+          "Pieces: ivory puff sleeve dress, structured bag",
+          "Tip: keep the puff small and structured, not costume-big."
+        ],
+        "image": "images/hate-arms-fix-06.jpg",
+        "caption": "Structured Short Puff Sleeve Ivory Dress outfit for women this year."
+      },
+      {
+        "h": "7. Blazer Over a Sleeveless Dress",
+        "text": "A tailored blazer over the sleeveless dress you already own is the fastest arm fix, and it sharpens the whole outfit. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, dinner, travel",
+          "Pieces: blazer, sleeveless dress, pointed flats",
+          "Tip: blazer sleeves pushed to the forearm look styled."
+        ],
+        "image": "images/hate-arms-fix-07.jpg",
+        "caption": "Blazer Over a Sleeveless Dress outfit for women this year."
+      },
+      {
+        "h": "8. A-Line Midi Dress With Three-Quarter Sleeves for Women Over 40",
+        "text": "For women over 40, an A-line midi dress with three-quarter sleeves skims arms and tummy and looks elegant at every size. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, events, lunch",
+          "Pieces: A-line midi dress, three-quarter sleeves, structured bag",
+          "Tip: a soft belt at the natural waist finishes the shape."
+        ],
+        "image": "images/hate-arms-fix-08.jpg",
+        "caption": "A-Line Midi Dress With Three-Quarter Sleeves for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "category": "Fashion",
+    "title": "Wide-Leg Pants Making You Look Shorter? Style Them Like This",
+    "excerpt": "Wide-leg pants making you look shorter? Fix the hem, shoe and waist definition. 15 petite-friendly wide-leg outfits that add height to copy.",
+    "intro": "If wide-leg pants are making you look shorter, the pants are rarely the problem — it is a hem pooling at the wrong length, a flat shoe disappearing under fabric, and a top hiding your waist, which is why petite women in the USA search how to wear wide-leg pants without looking shorter. A hem that grazes the shoe, a pointed toe, and a defined high waist give the leg one long line instead of cutting it in half. Below are the wide-leg outfits to copy for office, weekends and dinner in New York, London and Berlin.",
+    "image": "images/wide-leg-shorter-fix-01.jpg",
+    "date": "Jan 2, 2027",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Full-Length Wide-Leg Pants With Pointed Heels",
+        "text": "Full-length wide-leg pants that graze the top of pointed heels make legs look longest, because the hem never breaks the line. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, dinner, events",
+          "Pieces: wide-leg pants, pointed heels, fitted top",
+          "Tip: hem should cover most of the shoe, toe peeking out."
+        ],
+        "image": "images/wide-leg-shorter-fix-01.jpg",
+        "caption": "Full-Length Wide-Leg Pants With Pointed Heels outfit for women this year."
+      },
+      {
+        "h": "2. High-Waist Wide-Leg Jeans With a Front-Tucked Top",
+        "text": "High-waist wide-leg jeans with a front-tucked top show where your waist is, so the leg starts higher and looks longer. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, weekends, brunch",
+          "Pieces: high-waist wide-leg jeans, tucked top, sneakers",
+          "Tip: always show the waistband; never hide it."
+        ],
+        "image": "images/wide-leg-shorter-fix-02.jpg",
+        "caption": "High-Waist Wide-Leg Jeans With a Front-Tucked Top outfit for women this year."
+      },
+      {
+        "h": "3. Cropped Wide-Leg Pants Showing the Ankle With Loafers",
+        "text": "Cropped wide-leg pants ending just above the ankle bone with loafers are the petite proportion that actually works. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office casual, city days, lunch",
+          "Pieces: cropped wide-leg pants, loafers, blazer",
+          "Tip: crop above the ankle bone, never mid-calf."
+        ],
+        "image": "images/wide-leg-shorter-fix-03.jpg",
+        "caption": "Cropped Wide-Leg Pants Showing the Ankle With Loafers outfit for women this year."
+      },
+      {
+        "h": "4. Monochrome Cream Wide-Leg Outfit",
+        "text": "A monochrome cream outfit with wide-leg pants makes one unbroken vertical line from shoulder to shoe. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, lunch, city days",
+          "Pieces: cream top, cream wide-leg pants, loafers",
+          "Tip: match top and pants shade exactly for height."
+        ],
+        "image": "images/wide-leg-shorter-fix-04.jpg",
+        "caption": "Monochrome Cream Wide-Leg Outfit outfit for women this year."
+      },
+      {
+        "h": "5. Wide-Leg Trousers With a Fitted Belted Blazer",
+        "text": "A fitted belted blazer over wide-leg trousers defines the waist against the volume, so proportions stay tall. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, meetings, dinner",
+          "Pieces: belted blazer, wide-leg trousers, heels",
+          "Tip: belt at the natural waist, not the hips."
+        ],
+        "image": "images/wide-leg-shorter-fix-05.jpg",
+        "caption": "Wide-Leg Trousers With a Fitted Belted Blazer outfit for women this year."
+      },
+      {
+        "h": "6. Wide-Leg Pants With Platform Sneakers",
+        "text": "Platform sneakers under wide-leg pants add hidden height while the hem stays long and clean over the shoe. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, travel, weekends",
+          "Pieces: wide-leg pants, platform sneakers, tee",
+          "Tip: the platform should hide under the hem."
+        ],
+        "image": "images/wide-leg-shorter-fix-06.jpg",
+        "caption": "Wide-Leg Pants With Platform Sneakers outfit for women this year."
+      },
+      {
+        "h": "7. Pinstripe Wide-Leg Pants for Petite Women",
+        "text": "Pinstripe wide-leg pants draw vertical lines down the leg, which is the oldest petite height trick for a reason. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, city days, presentations",
+          "Pieces: pinstripe wide-leg pants, fitted knit, pointed flats",
+          "Tip: thin stripes lengthen; wide stripes widen."
+        ],
+        "image": "images/wide-leg-shorter-fix-07.jpg",
+        "caption": "Pinstripe Wide-Leg Pants for Petite Women outfit for women this year."
+      },
+      {
+        "h": "8. Belted Ivory Blouse With Wide-Leg Pants for Women Over 40",
+        "text": "For women over 40, a belted ivory blouse tucked into wide-leg pants is tall, confident, ageless elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, office, travel",
+          "Pieces: ivory blouse, belt, wide-leg pants, structured bag",
+          "Tip: a medium belt defines the waist without squeezing."
+        ],
+        "image": "images/wide-leg-shorter-fix-08.jpg",
+        "caption": "Belted Ivory Blouse With Wide-Leg Pants for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "category": "Fashion",
+    "title": "Puddle Jeans Outfits for Women This Year: 15 Chic Looks to Copy",
+    "excerpt": "Puddle jeans outfits for women: 15 chic looks to copy with ballet flats, kitten heels, blazers, knit sweaters and sneakers this year.",
+    "intro": "Puddle jeans are the denim silhouette taking over January dressing in the USA and Europe — extra-long, relaxed jeans that gather in a soft puddle at the ankle instead of ending neatly, replacing the old skinny-versus-wide debate. The trick editors keep repeating is anchoring the volume with a neat shoe: ballet flats, kitten heels or clean sneakers, plus a fitted or tucked top so the puddle is the only drama. Below are the puddle jeans outfits to copy for office casual, brunch, dinner and city days in New York, London and Paris.",
+    "image": "images/puddle-jeans-01.jpg",
+    "date": "Jan 2, 2027",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Light Wash Puddle Jeans With Ballet Flats",
+        "text": "Light wash puddle jeans pooling over ballet flats is the soft, feminine way to wear the longest denim of the season. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, weekends, city days",
+          "Pieces: light wash puddle jeans, ballet flats, cream knit",
+          "Tip: let the hem gather; do not roll puddle jeans."
+        ],
+        "image": "images/puddle-jeans-01.jpg",
+        "caption": "Light Wash Puddle Jeans With Ballet Flats outfit for women this year."
+      },
+      {
+        "h": "2. Dark Indigo Puddle Jeans With a Cream Knit Sweater",
+        "text": "Dark indigo puddle jeans with a cream knit sweater is calm winter denim dressing that looks expensive in photos. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, lunch, travel",
+          "Pieces: dark indigo puddle jeans, cream knit, loafers",
+          "Tip: tuck the knit front so the waist shows."
+        ],
+        "image": "images/puddle-jeans-02.jpg",
+        "caption": "Dark Indigo Puddle Jeans With a Cream Knit Sweater outfit for women this year."
+      },
+      {
+        "h": "3. Black Puddle Jeans With Pointed Kitten Heels",
+        "text": "Black puddle jeans with pointed kitten heels dress the puddle up for dinner while the toe keeps the line long. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, evenings, casual dates",
+          "Pieces: black puddle jeans, kitten heels, silk camisole",
+          "Tip: a pointed toe under the puddle adds height."
+        ],
+        "image": "images/puddle-jeans-03.jpg",
+        "caption": "Black Puddle Jeans With Pointed Kitten Heels outfit for women this year."
+      },
+      {
+        "h": "4. White Puddle Jeans With a Striped Top",
+        "text": "White puddle jeans with a navy striped top is fresh January denim that hints at spring without freezing. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, lunch, daytime dates",
+          "Pieces: white puddle jeans, striped top, sneakers",
+          "Tip: stripes on top balance volume below."
+        ],
+        "image": "images/puddle-jeans-04.jpg",
+        "caption": "White Puddle Jeans With a Striped Top outfit for women this year."
+      },
+      {
+        "h": "5. Baggy Puddle Jeans With a Fitted Blazer",
+        "text": "A fitted blazer over baggy puddle jeans sharpens the slouch, so the outfit reads styled instead of sleepy. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office casual, city days, meetings",
+          "Pieces: fitted blazer, baggy puddle jeans, loafers",
+          "Tip: structure on top, puddle below: that is the formula."
+        ],
+        "image": "images/puddle-jeans-05.jpg",
+        "caption": "Baggy Puddle Jeans With a Fitted Blazer outfit for women this year."
+      },
+      {
+        "h": "6. Puddle Jeans With Chunky Sneakers",
+        "text": "Puddle jeans over chunky sneakers is the street-style anchor that keeps extra length off the pavement. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, travel, school runs",
+          "Pieces: puddle jeans, chunky sneakers, tee",
+          "Tip: a chunky sole lifts the hem just enough."
+        ],
+        "image": "images/puddle-jeans-06.jpg",
+        "caption": "Puddle Jeans With Chunky Sneakers outfit for women this year."
+      },
+      {
+        "h": "7. Burgundy Knit Sweater With Mid-Blue Puddle Jeans",
+        "text": "A burgundy knit sweater with mid-blue puddle jeans is rich winter color dressing for January city days. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, lunch, weekends",
+          "Pieces: burgundy knit, mid-blue puddle jeans, boots",
+          "Tip: burgundy makes plain denim look styled."
+        ],
+        "image": "images/puddle-jeans-07.jpg",
+        "caption": "Burgundy Knit Sweater With Mid-Blue Puddle Jeans outfit for women this year."
+      },
+      {
+        "h": "8. Puddle Jeans With a Silk Blouse for Women Over 40",
+        "text": "For women over 40, puddle jeans with a silk blouse and structured bag is relaxed, confident, ageless elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, lunch, travel",
+          "Pieces: puddle jeans, silk blouse, structured bag",
+          "Tip: silk against denim is the quiet-luxury contrast."
+        ],
+        "image": "images/puddle-jeans-08.jpg",
+        "caption": "Puddle Jeans With a Silk Blouse for Women Over 40 outfit for women this year."
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "category": "Fashion",
+    "title": "Fair Isle Sweater Outfits for Women This Year: 15 Cozy Looks to Copy",
+    "excerpt": "Fair Isle sweater outfits for women: 15 cozy looks to copy with plaid coats, pleated skirts, dark jeans, knee boots and vests this year.",
+    "intro": "Fair Isle sweater outfits are the cozy knit formula women in the USA and Europe are copying this January, with Fair Isle vests and patterned yokes surging as preppy, heritage dressing returns. The January layering formula editors love is simple: a Fair Isle knit under a plaid coat with straight jeans, or a Fair Isle vest over a white shirt, letting the pattern be the whole statement while everything else stays calm. Below are the Fair Isle sweater outfits to copy for office casual, weekends, travel and cozy city days in New York, London and Edinburgh.",
+    "image": "images/fair-isle-sweater-01.jpg",
+    "date": "Jan 2, 2027",
+    "readTime": "8 min read",
+    "sections": [
+      {
+        "h": "1. Cream Fair Isle Sweater With a Plaid Coat and Jeans",
+        "text": "A cream Fair Isle sweater under a plaid coat with straight jeans is the January layering formula to copy first. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: winter, commute, city days",
+          "Pieces: cream Fair Isle sweater, plaid coat, jeans",
+          "Tip: let the patterned yoke peek above the coat."
+        ],
+        "image": "images/fair-isle-sweater-01.jpg",
+        "caption": "Cream Fair Isle Sweater With a Plaid Coat and Jeans outfit for women this year."
+      },
+      {
+        "h": "2. Burgundy Fair Isle Vest Over a White Shirt",
+        "text": "A burgundy Fair Isle vest over a crisp white shirt is preppy polish for office casual and lunch. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office casual, lunch, weekends",
+          "Pieces: burgundy Fair Isle vest, white shirt, trousers",
+          "Tip: roll shirt sleeves to the forearm for ease."
+        ],
+        "image": "images/fair-isle-sweater-02.jpg",
+        "caption": "Burgundy Fair Isle Vest Over a White Shirt outfit for women this year."
+      },
+      {
+        "h": "3. Navy Fair Isle Sweater With a Pleated Midi Skirt",
+        "text": "A navy Fair Isle sweater with a pleated midi skirt mixes heritage knit with feminine movement beautifully. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: brunch, daytime dates, city days",
+          "Pieces: navy Fair Isle sweater, pleated skirt, loafers",
+          "Tip: front-tuck the sweater to show the waistband."
+        ],
+        "image": "images/fair-isle-sweater-03.jpg",
+        "caption": "Navy Fair Isle Sweater With a Pleated Midi Skirt outfit for women this year."
+      },
+      {
+        "h": "4. Grey Fair Isle Cardigan With Black Trousers",
+        "text": "A grey Fair Isle cardigan with black trousers is calm, polished knitwear dressing for real workdays. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: office, meetings, everyday",
+          "Pieces: grey Fair Isle cardigan, black trousers, loafers",
+          "Tip: button only the middle buttons for shape."
+        ],
+        "image": "images/fair-isle-sweater-04.jpg",
+        "caption": "Grey Fair Isle Cardigan With Black Trousers outfit for women this year."
+      },
+      {
+        "h": "5. Red Fair Isle Sweater With Dark Jeans",
+        "text": "A red Fair Isle sweater with dark jeans is bold preppy color that photographs beautifully in winter light. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: weekends, casual dates, walks",
+          "Pieces: red Fair Isle sweater, dark jeans, boots",
+          "Tip: keep denim dark so the red pattern leads."
+        ],
+        "image": "images/fair-isle-sweater-05.jpg",
+        "caption": "Red Fair Isle Sweater With Dark Jeans outfit for women this year."
+      },
+      {
+        "h": "6. Camel Fair Isle Sweater With Wide-Leg Corduroy Pants",
+        "text": "A camel Fair Isle sweater with wide-leg corduroy pants is warm, textured, heritage dressing for cold days. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday, travel, weekends",
+          "Pieces: camel Fair Isle sweater, corduroy pants, sneakers",
+          "Tip: corduroy texture loves patterned knit."
+        ],
+        "image": "images/fair-isle-sweater-06.jpg",
+        "caption": "Camel Fair Isle Sweater With Wide-Leg Corduroy Pants outfit for women this year."
+      },
+      {
+        "h": "7. Fair Isle Sweater Dress With Knee Boots",
+        "text": "A Fair Isle sweater dress with knee boots is one-piece cozy elegance for dinner and winter events. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: dinner, events, evenings",
+          "Pieces: Fair Isle sweater dress, knee boots, structured bag",
+          "Tip: a belt over the dress defines the waist."
+        ],
+        "image": "images/fair-isle-sweater-07.jpg",
+        "caption": "Fair Isle Sweater Dress With Knee Boots outfit for women this year."
+      },
+      {
+        "h": "8. Ivory Fair Isle Sweater With a Structured Bag for Women Over 40",
+        "text": "For women over 40, an ivory Fair Isle sweater with a structured bag is cozy, confident, ageless elegance. This is the formula women in the USA, UK and Europe are copying right now because it looks styled in photos and still works for a real day of walking, working and dinner. Keep the fit clean, let the hero piece lead, and finish with a structured bag and delicate gold jewelry so the whole outfit looks expensive without a logo in sight.",
+        "bullets": [
+          "Best for: everyday elegance, travel, lunch",
+          "Pieces: ivory Fair Isle sweater, structured bag, trousers",
+          "Tip: ivory softens the pattern for a refined look."
+        ],
+        "image": "images/fair-isle-sweater-08.jpg",
+        "caption": "Ivory Fair Isle Sweater With a Structured Bag for Women Over 40 outfit for women this year."
       }
     ]
   }
